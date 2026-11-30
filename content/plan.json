@@ -25,7 +25,7 @@
   "intent": "informational",
   "pillar": "when-to-go",
   "best_publish_month": "November",
-  "status": "idea"
+  "status": "published"
  },
  {
   "keyword": "best time to visit Vietnam with family",
@@ -383,7 +383,7 @@
   "intent": "informational",
   "pillar": "tips",
   "best_publish_month": "September",
-  "status": "idea"
+  "status": "published"
  },
  {
   "keyword": "travel insurance for Thailand family trip what to check",
@@ -454,5 +454,21 @@
   "pillar": "flight-money",
   "status": "published",
   "source": "Founder request 25 Nov 2026 (return-fares follow-up, 25 routes)"
+ },
+ {
+  "keyword": "Sri Lanka tour package from Bengaluru",
+  "intent": "commercial",
+  "pillar": "itineraries",
+  "best_publish_month": "January",
+  "status": "idea",
+  "source": "Search Console query 30 Nov 2026 (1 impression, 0 clicks — no matching page)"
+ },
+ {
+  "keyword": "Dubai tour package from Delhi",
+  "intent": "commercial",
+  "pillar": "itineraries",
+  "best_publish_month": "February",
+  "status": "idea",
+  "source": "Search Console query 30 Nov 2026 (1 impression, 0 clicks — only a Chennai package page exists)"
  }
 ]
