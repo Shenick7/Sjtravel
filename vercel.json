@@ -137,6 +137,10 @@
       "source": "/sponsor"
     },
     {
+      "destination": "/read/malaysia-visa-photo-requirements-for-indians.html",
+      "source": "/read/malaysia-visa-photo-requirements-for-indians"
+    },
+    {
       "source": "/contact",
       "destination": "/contact.html"
     },
