@@ -114,6 +114,15 @@ header.site{position:relative;background:var(--navy);border-bottom:1px solid var
 
 /* --- Title-bar nav --- */
 .title-bar{background:transparent}
+/* No entrance animation on the nav bar (bug check, 28 Nov 2026):
+   the inline fadeUp slides the bar 28px down on load while its
+   background is transparent (navy comes from header.site), so the
+   cream nav text slides out of the navy header onto the cream page
+   and reads as sliced in half for ~1s on /deals, /read, /flights
+   (seen live 28 Nov, reproduced on reload; resolves once the 0.95s
+   animation ends). The bar now appears instantly, no slide.
+   UNDO: delete this one rule. */
+.title-bar{animation:none}
 /* Tablet (768–1279px): the menu bar carries the 48px hamburger, so its
    legacy 13px padding makes it ~72px tall — too tall for the 300px
    header cap. 8px padding keeps the tap target and fits the cap. */
