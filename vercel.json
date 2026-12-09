@@ -215,6 +215,10 @@
     {
       "source": "/rti-drafts",
       "destination": "/rti-drafts.html"
+    },
+    {
+      "source": "/read/dubai-trip-cost-from-chennai-family-of-4",
+      "destination": "/read/dubai-trip-cost-from-chennai-family-of-4.html"
     }
   ],
   "cleanUrls": true,
@@ -275,10 +279,6 @@
       "source": "/rti-drafts",
       "destination": "/visa-help",
       "permanent": true
-    },
-    {
-      "source": "/read/dubai-trip-cost-from-chennai-family-of-4",
-      "destination": "/read/dubai-trip-cost-from-chennai-family-of-4.html"
     },
     {
       "source": "/read/feed.xml",
