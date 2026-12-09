@@ -277,6 +277,10 @@
       "permanent": true
     },
     {
+      "source": "/read/dubai-trip-cost-from-chennai-family-of-4",
+      "destination": "/read/dubai-trip-cost-from-chennai-family-of-4.html"
+    },
+    {
       "source": "/read/feed.xml",
       "destination": "/read",
       "permanent": true
