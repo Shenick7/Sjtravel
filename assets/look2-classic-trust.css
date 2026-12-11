@@ -54,11 +54,11 @@
 /* --- Base --- */
 body{background:var(--bg);color:var(--ink);line-height:1.65}
 h1,h2,h3{color:var(--heading)}
-a{color:var(--navy)}
+a:not(.gmap-link){color:var(--navy)}
 ::selection{background:var(--accent-soft)}
 /* Links in text are navy + underlined. Chrome links (nav, buttons,
    cards, footer) keep no underline. */
-main p a:not(.btn),main li a:not(.btn),.policy-body a,.faq details p a{text-decoration:underline}
+main p a:not(.btn):not(.gmap-link),main li a:not(.btn):not(.gmap-link),.policy-body a:not(.gmap-link),.faq details p a:not(.gmap-link){text-decoration:underline}
 .fs-card .fs-more{text-decoration:underline}
 /* Card headings: no underline by default, underline on hover/focus. */
 .related a{text-decoration:none}

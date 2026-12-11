@@ -108,58 +108,110 @@ a[href="/about#faq"]{min-height:44px;display:inline-flex;align-items:center}
   footer.site .wrap{grid-template-columns:1.15fr 1fr 1fr 1fr 0.8fr}
 }
 
-/* Place names that open Google Maps. Text stays the surrounding type; the pin is the affordance. */
-a.gmap-link{
+/* Place names that open Google Maps.
+   Colour always follows the surrounding text, including :visited, so a
+   navy link cannot sit on a navy card. The pin is currentColor. The SVG
+   is white so both Chromium (alpha mask) and iOS Safari / Instagram
+   WebView (luminance mask) paint it. -webkit-mask-* is required there. */
+a.gmap-link:link,
+a.gmap-link:visited,
+a.gmap-link:hover,
+a.gmap-link:focus,
+a.gmap-link:focus-visible,
+a.gmap-link:active{
   font-weight:inherit;
   font-size:inherit;
   font-style:inherit;
   line-height:inherit;
   color:inherit;
-  text-decoration:none;
-  border-bottom:1px solid transparent;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:2px;
+  text-decoration-color:currentColor;
+  text-decoration-color:color-mix(in srgb, currentColor 45%, transparent);
+  border-bottom:0;
   white-space:inherit;
 }
-main p a.gmap-link:not(.btn),
-main li a.gmap-link:not(.btn),
-main td a.gmap-link,
-main figcaption a.gmap-link,
-main .faq a.gmap-link,
-.policy-body a.gmap-link{
-  font-weight:inherit;
-  font-size:inherit;
-  font-style:inherit;
-  color:inherit;
-  text-decoration:none;
-  border-bottom:1px solid transparent;
-}
 a.gmap-link:hover,
-a.gmap-link:focus-visible,
-main p a.gmap-link:not(.btn):hover,
-main li a.gmap-link:not(.btn):hover,
-main td a.gmap-link:hover,
-main figcaption a.gmap-link:hover,
-main .faq a.gmap-link:hover,
-.policy-body a.gmap-link:hover{
-  text-decoration:none;
-  border-bottom-color:currentColor;
+a.gmap-link:focus-visible{
+  text-decoration-color:currentColor;
 }
 a.gmap-link::after{
   content:"";
   display:inline-block;
   width:0.85em;
   height:0.85em;
-  margin-left:0.2em;
+  margin-left:0.18em;
   vertical-align:-0.1em;
-  opacity:0.72;
-  background-color:var(--accent,#0A2A52);
-  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E");
-  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E");
+  opacity:0.8;
+  background-color:currentColor;
+  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E");
+  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E");
   -webkit-mask-repeat:no-repeat;
   mask-repeat:no-repeat;
   -webkit-mask-position:center;
   mask-position:center;
   -webkit-mask-size:contain;
   mask-size:contain;
+  -webkit-mask-mode:alpha;
+  mask-mode:alpha;
 }
 a.gmap-link:hover::after,
 a.gmap-link:focus-visible::after{opacity:1}
+
+/* Dark surfaces: same absolute colour for :link and :visited.
+   inherit is unreliable for :visited in WebKit, and a navy fallback
+   disappears on these backgrounds. */
+.hero-card a:link,
+.hero-card a:visited,
+.hero-card a:hover,
+.hero-card a:focus,
+.hero-card a:active,
+.hero-card a.gmap-link:link,
+.hero-card a.gmap-link:visited,
+.hero-card a.gmap-link:hover,
+.hero-card a.gmap-link:focus,
+.hero-card a.gmap-link:active{color:#fff}
+header.site a.brand:link,
+header.site a.brand:visited,
+header.site a.brand:hover,
+header.site a.brand:focus{color:var(--cream,#FBF7EE)}
+header.site .title-bar a:link,
+header.site .title-bar a:visited{color:var(--cream,#FBF7EE)}
+header.site .title-bar a.wa-link:link,
+header.site .title-bar a.wa-link:visited{color:var(--gold-light,#E8C95A)}
+.mobile-menu a:link,
+.mobile-menu a:visited{color:#fff}
+footer.site a:link,
+footer.site a:visited{color:var(--cream,#FBF7EE)}
+footer.site a:hover,
+footer.site a:focus,
+footer.site a:focus-visible{color:var(--gold-light,#E8C95A)}
+.fs-card a:not(.btn):link,
+.fs-card a:not(.btn):visited,
+.flight-form a:not(.btn):link,
+.flight-form a:not(.btn):visited{color:var(--gold-light,#E8C95A)}
+.fs-card a.btn-accent:link,
+.fs-card a.btn-accent:visited,
+.flight-form a.btn-accent:link,
+.flight-form a.btn-accent:visited{color:var(--navy,#0A2A52)}
+a.btn-accent:link,
+a.btn-accent:visited,
+a.btn-wa:link,
+a.btn-wa:visited,
+a.btn-teal:link,
+a.btn-teal:visited{color:var(--cream,#FBF7EE)}
+.tap-bar a.btn-ghost:link,
+.tap-bar a.btn-ghost:visited{color:var(--cream,#FBF7EE)}
+.tap-bar a.tap-wa:link,
+.tap-bar a.tap-wa:visited,
+a.wa-float:link,
+a.wa-float:visited{color:var(--navy,#0A2A52)}
+a.filter-btn[aria-pressed="true"]:link,
+a.filter-btn[aria-pressed="true"]:visited,
+a.visa-tab[aria-selected="true"]:link,
+a.visa-tab[aria-selected="true"]:visited,
+a.pick[aria-pressed="true"]:link,
+a.pick[aria-pressed="true"]:visited,
+a.plan-tab[aria-selected="true"]:link,
+a.plan-tab[aria-selected="true"]:visited{color:#fff}

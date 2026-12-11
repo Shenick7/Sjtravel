@@ -54,7 +54,7 @@ add(
 
 add(
     slug="jain-food-bangkok",
-    title="Jain Food in Bangkok for Indian Families | SJ Tours",
+    title="Jain Food in Bangkok for Indians | SJ Tours",
     meta="How a Jain family can order in Bangkok: the sentence to say, what a jay sign does not guarantee, and why this page names no restaurant it has not verified.",
     h1="Jain food in Bangkok",
     kicker="Food · Free guide",
@@ -102,7 +102,7 @@ add(
 
 add(
     slug="jain-food-singapore",
-    title="Jain Food in Singapore for Indian Families | SJ Tours",
+    title="Jain Food in Singapore for Indians | SJ Tours",
     meta="How to ask for Jain food in Singapore, what to repeat about onion, garlic, egg and roots, and why this page names no restaurant. Checked on 17 Nov 2026.",
     h1="Jain food in Singapore",
     kicker="Food · Free guide",
