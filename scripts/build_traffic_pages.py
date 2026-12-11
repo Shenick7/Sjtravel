@@ -667,7 +667,7 @@ def update_guides(pages: list[dict]) -> None:
         text = text.replace(faq_anchor, tool_block + "\n      " + faq_anchor, 1)
     text = text.replace(
         "Free guides from our kits — the parts travellers ask us about most. Each guide ends with the full kit for that trip (₹999) if you want the complete plan.",
-        "Free guides for Indian families — Tirumala and Tirupati, IRCTC Tatkal and waitlists, Jain food abroad, visa rules, and budgets in rupees. The country kits (₹999) are linked where a kit exists.",
+        "Free guides for Indian travellers — Tirumala and Tirupati, IRCTC Tatkal and waitlists, Jain food abroad, visa rules, and budgets in rupees. The country kits (₹999) are linked where a kit exists.",
     )
     path.write_text(text, encoding="utf-8")
 
@@ -716,7 +716,7 @@ def write_llms(pages: list[dict]) -> None:
     lines = [
         "# SJ Tours and Travels",
         "",
-        "> Travel kits, flight finding and plain-language guides for Indian families, from Ambur, Tamil Nadu. Orders and payment are handled on WhatsApp at +91 95669 77211. Shenick Jain runs the company.",
+        "> Travel kits, flight finding and plain-language guides for Indian travellers, from Ambur, Tamil Nadu. Orders and payment are handled on WhatsApp at +91 95669 77211. Shenick Jain runs the company.",
         "",
         "The public site is https://www.sjtravel.in/. Prices on the site: travel kits ₹999 each, any 3 for ₹1,999, all 6 for ₹3,999, Flight Finder ₹199. Kit budgets are the company's own planning bands for land costs and exclude flights unless a page says otherwise.",
         "",
