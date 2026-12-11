@@ -219,6 +219,10 @@
     {
       "source": "/read/dubai-trip-cost-from-chennai-family-of-4",
       "destination": "/read/dubai-trip-cost-from-chennai-family-of-4.html"
+    },
+    {
+      "source": "/read/singapore-and-malaysia-combined-7-day-family-itinerary",
+      "destination": "/read/singapore-and-malaysia-combined-7-day-family-itinerary.html"
     }
   ],
   "cleanUrls": true,
