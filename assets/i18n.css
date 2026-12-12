@@ -37,3 +37,5 @@ html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"]) :is(h1
 html:is([lang^="ta"],[lang^="kn"],[lang^="te"]) :is(h1,h2,h3,p,li,td,th,a){overflow-wrap:anywhere}
 /* link to a Travel Notes article that is still English only */
 a[data-i18n-en]::after{content:"EN";display:inline-block;margin-left:6px;padding:0 5px;border:1px solid currentColor;border-radius:4px;font:700 .62rem/1.5 system-ui,sans-serif;letter-spacing:.04em;opacity:.7;vertical-align:middle;text-transform:none}
+/* Indian scripts need taller lines than the tight English ones */
+html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"]) :is(.cookie-note p,.kicker,.crumbs,.hc-kicker,.hc-foot,.article-meta,.btn,figcaption,small){line-height:1.5!important}
