@@ -34,3 +34,22 @@ the `sjtravel` project in the Vercel dashboard (Analytics tab → Enable).
 Click tracking for WhatsApp / call / email links and Plan My Trip form
 submissions is wired to `window.va` events — no personal data is sent, and
 custom events need a Vercel Pro plan; page views work on the free plan.
+
+## Regional languages (Tamil, Kannada, Telugu, Hindi, Marathi)
+
+Translated copies live in `/ta/`, `/kn/`, `/te/`, `/hi/`, `/mr/` and are
+generated, so don't edit them by hand. English pages stay the source.
+Translations are in `scripts/i18n/strings/<lang>.json`, rules in
+`scripts/i18n/STYLE.md`, pages offered for translation in
+`scripts/i18n/pages.json`.
+
+After editing an English page that has translations, run:
+
+    python3 scripts/i18n/build.py extract
+    python3 scripts/i18n/build.py status   # what still needs translating
+    python3 scripts/i18n/build.py build
+
+A page appears in a language only when every sentence on it is
+translated; a changed English sentence takes that page out of the language
+until it is translated again. Every page gets the language bar and
+hreflang tags from the build (between `i18n:` comment markers).
