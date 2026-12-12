@@ -18,6 +18,9 @@
 .lang-bar .lang-sep{opacity:.4}
 .lang-bar .lang-ico{margin-right:4px;font-size:.95rem}
 @media (min-width:860px){.lang-bar{justify-content:flex-end;padding-right:24px}}
+/* phones: the menu button sits over the top of the header, so move it
+   below the language bar */
+@media (max-width:767px){.lang-bar{height:40px}header.site:has(> .lang-bar) .title-bar{top:40px!important}}
 @media (max-width:420px){.lang-bar{justify-content:flex-start;font-size:.82rem;padding:4px 8px}.lang-bar a,.lang-bar .lang-cur{padding:2px 6px}}
 
 /* ---------- pages in an Indian script ---------- */

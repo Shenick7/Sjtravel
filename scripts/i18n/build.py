@@ -38,7 +38,7 @@ CODES = [l[0] for l in LANGS]
 PAGES_FILE = os.path.join(HERE, "pages.json")      # pages offered for translation, in priority order
 SOURCE_FILE = os.path.join(HERE, "source.json")    # {id: english}
 STR_DIR = os.path.join(HERE, "strings")
-CSS_VER = "20261212-1"
+CSS_VER = "20261212-2"
 
 HEAD_START, HEAD_END = "<!-- i18n:head -->", "<!-- /i18n:head -->"
 BAR_START, BAR_END = "<!-- i18n:bar -->", "<!-- /i18n:bar -->"
