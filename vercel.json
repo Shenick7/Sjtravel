@@ -223,6 +223,10 @@
     {
       "source": "/read/singapore-and-malaysia-combined-7-day-family-itinerary",
       "destination": "/read/singapore-and-malaysia-combined-7-day-family-itinerary.html"
+    },
+    {
+      "source": "/read/sabarimala-virtual-q-booking-steps-first-timers",
+      "destination": "/read/sabarimala-virtual-q-booking-steps-first-timers.html"
     }
   ],
   "cleanUrls": true,
