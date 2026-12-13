@@ -227,6 +227,10 @@
     {
       "source": "/read/sabarimala-virtual-q-booking-steps-first-timers",
       "destination": "/read/sabarimala-virtual-q-booking-steps-first-timers.html"
+    },
+    {
+      "source": "/read/central-asia-11-day-itinerary-from-delhi",
+      "destination": "/read/central-asia-11-day-itinerary-from-delhi.html"
     }
   ],
   "cleanUrls": true,
