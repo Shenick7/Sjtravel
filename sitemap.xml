@@ -479,6 +479,856 @@
 
   <!-- i18n:sitemap -->
   <url>
+    <loc>https://www.sjtravel.in/ta/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/about"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/about"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/about"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/about"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/about"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/about"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/about"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/about"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/about"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/about"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/about"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/about"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/about"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/about"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/about"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/about"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/about"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/about"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/about"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/about"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/cancellation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cancellation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/cancellation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cancellation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/cancellation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cancellation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/cancellation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cancellation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/cancellation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cancellation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cancellation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/cheapest-months-chennai-dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/cheapest-months-chennai-dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/cheapest-months-chennai-dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/cheapest-months-chennai-dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/cheapest-months-chennai-dubai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/cheapest-months-chennai-dubai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/cheapest-months-chennai-dubai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/contact"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/contact"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/contact"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/contact"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/contact"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/contact"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/contact"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/contact"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/contact"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/contact"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/contact"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/contact"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/contact"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/contact"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/contact"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/contact"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/contact"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/contact"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/contact"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/contact"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/contact"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/contact"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/deals</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/deals"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/deals"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/deals"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/deals"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/deals"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/deals"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/deals</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/deals"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/deals"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/deals"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/deals"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/deals"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/deals"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/deals</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/deals"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/deals"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/deals"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/deals"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/deals"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/deals"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/deals</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/deals"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/deals"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/deals"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/deals"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/deals"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/deals"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/deals</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/deals"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/deals"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/deals"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/deals"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/deals"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/deals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/deals"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/dubai-tour-package-from-chennai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/dubai-tour-package-from-chennai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/dubai-tour-package-from-chennai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/dubai-tour-package-from-chennai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/dubai-tour-package-from-chennai</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-tour-package-from-chennai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-tour-package-from-chennai"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/dubai-travel-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-travel-kit"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/dubai-travel-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-travel-kit"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/dubai-travel-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-travel-kit"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/dubai-travel-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-travel-kit"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/dubai-travel-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/dubai-travel-kit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/dubai-travel-kit"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/family-trip-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/family-trip-budget"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/family-trip-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/family-trip-budget"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/family-trip-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/family-trip-budget"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/family-trip-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/family-trip-budget"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/family-trip-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/family-trip-budget"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/family-trip-budget"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/flight-finder</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flight-finder"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/flight-finder</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flight-finder"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/flight-finder</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flight-finder"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/flight-finder</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flight-finder"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/flight-finder</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flight-finder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flight-finder"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/flights</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flights"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flights"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flights"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flights"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flights"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flights"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/flights</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flights"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flights"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flights"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flights"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flights"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flights"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/flights</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flights"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flights"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flights"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flights"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flights"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flights"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/flights</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flights"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flights"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flights"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flights"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flights"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flights"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/flights</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/flights"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/flights"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/flights"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/flights"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/flights"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/flights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/flights"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/guides"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/guides"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/guides"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/guides"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/guides"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/guides"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/guides"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/guides"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/guides"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/guides"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/guides"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/guides"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/guides"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/guides"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/guides"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/guides"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/guides"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/guides"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/guides"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/guides"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/guides"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/guides"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/guides"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/guides"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/guides"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/guides"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/guides"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/guides"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/guides"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/guides"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/guides"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/holiday-packages</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/holiday-packages"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/holiday-packages</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/holiday-packages"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/holiday-packages</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/holiday-packages"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/holiday-packages</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/holiday-packages"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/holiday-packages</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/holiday-packages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/holiday-packages"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/irctc-tatkal-booking</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/irctc-tatkal-booking</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/irctc-tatkal-booking</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/irctc-tatkal-booking</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/irctc-tatkal-booking</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-tatkal-booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-tatkal-booking"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/irctc-waitlist-confirmation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/irctc-waitlist-confirmation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/irctc-waitlist-confirmation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/irctc-waitlist-confirmation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/irctc-waitlist-confirmation</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/irctc-waitlist-confirmation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/irctc-waitlist-confirmation"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/jain-food-bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-bangkok"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/jain-food-bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-bangkok"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/jain-food-bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-bangkok"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/jain-food-bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-bangkok"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/jain-food-bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-bangkok"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-bangkok"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/ta/jain-food-colombo</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-colombo"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/kn/jain-food-colombo</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-colombo"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/te/jain-food-colombo</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-colombo"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/hi/jain-food-colombo</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-colombo"/>
+  </url>
+  <url>
+    <loc>https://www.sjtravel.in/mr/jain-food-colombo</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/jain-food-colombo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/jain-food-colombo"/>
+  </url>
+  <url>
     <loc>https://www.sjtravel.in/ta/read</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/read"/>
     <xhtml:link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/read"/>
