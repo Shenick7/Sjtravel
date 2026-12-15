@@ -4,6 +4,7 @@
   python3 scripts/i18n/build.py extract   # write source.json + pages.json (English strings)
   python3 scripts/i18n/build.py status    # how many strings each language still needs
   python3 scripts/i18n/build.py todo LANG [PAGE ...]   # write todo-LANG.json for a translator
+  python3 scripts/i18n/build.py merge LANG FILE   # check a translated to-do file, add it to strings/LANG.json
   python3 scripts/i18n/build.py build     # write /ta/, /kn/, /te/, /hi/, /mr/ pages,
                                           # language bars + hreflang on English pages, sitemap
 
@@ -145,6 +146,25 @@ def cmd_todo(lang, only=None):
     p = os.path.join(HERE, f"todo-{lang}.json")
     save(p, out)
     print(p, len(out))
+
+
+def cmd_merge(lang, path):
+    """Check a translated to-do file and add it to strings/<lang>.json."""
+    import subprocess
+    todo = os.path.join(HERE, f"todo-{lang}.json")
+    tmpdir = os.path.join(HERE, ".check", lang)
+    os.makedirs(tmpdir, exist_ok=True)
+    out = os.path.join(tmpdir, "out.json")
+    save(out, load(path, {}))
+    r = subprocess.run([sys.executable, "-I", os.path.join(HERE, "check.py"), todo, out],
+                       capture_output=True, text=True)
+    print(r.stdout.strip())
+    if any(x in r.stdout for x in ("MISSING", "TAGS", "NUMBERS", "EXTRA")) or r.returncode:
+        sys.exit("not merged: fix the problems above")
+    st = strings(lang)
+    st.update(load(path, {}))
+    save(os.path.join(STR_DIR, lang + ".json"), dict(sorted(st.items())))
+    print(f"merged {len(load(path, {}))} strings into strings/{lang}.json")
 
 
 # ---------- build ----------
@@ -491,6 +511,8 @@ if __name__ == "__main__":
         cmd_status()
     elif cmd == "todo":
         cmd_todo(sys.argv[2], sys.argv[3:] or None)
+    elif cmd == "merge":
+        cmd_merge(sys.argv[2], sys.argv[3])
     elif cmd == "build":
         cmd_build()
     else:

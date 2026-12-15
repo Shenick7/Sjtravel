@@ -1,1 +1,3 @@
 __pycache__/
+scripts/i18n/.check/
+scripts/i18n/todo-*.json

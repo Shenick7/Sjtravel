@@ -1,0 +1,45 @@
+# Translating new or changed pages (Tamil, Kannada, Telugu, Hindi, Marathi)
+
+English pages are the source. A page appears in a language only when every
+sentence on it is translated, so an untranslated page simply stays English
+(its language buttons go to that language's Travel Notes list). Run this after
+publishing or editing any English page.
+
+## Steps
+
+1. New page? Add its file path (for example `read/my-new-article.html`) to
+   `scripts/i18n/pages.json`. Put new Travel Notes articles near the top.
+2. `python3 scripts/i18n/build.py extract`
+3. `python3 scripts/i18n/build.py status` shows what is missing per language.
+4. For each language code `ta kn te hi mr`:
+   - `python3 scripts/i18n/build.py todo LANG` writes `scripts/i18n/todo-LANG.json`
+     ({id: English HTML}).
+   - Translate every value into a new file with the same keys, for example
+     `/tmp/LANG.json`, following `scripts/i18n/STYLE.md` and the term list in
+     `scripts/i18n/glossary/LANG.md` (reuse its choices every time).
+   - `python3 scripts/i18n/build.py merge LANG /tmp/LANG.json` checks it (same
+     tags and links, same numbers, no missing keys) and adds it. Fix anything it
+     reports and run merge again.
+5. `python3 scripts/i18n/build.py build` writes the /ta /kn /te /hi /mr pages,
+   language bars, hreflang tags and sitemap.
+6. `python3 scripts/i18n/audit.py` must show no broken links or hreflang problems.
+   English left in a page is fine only for phrase cards, URLs and quotes.
+7. Commit everything (strings, built pages, sitemap) together.
+
+## Rules that matter
+
+- Keep every HTML tag and attribute exactly as in the English. Translate only
+  the visible text.
+- Keep numbers, prices, dates' digits, times, phone numbers, URLs, emails,
+  flight and train numbers, brand names and "Shenick Jain" unchanged. Western
+  digits only.
+- Natural everyday language, like a good travel blog in that language. Never
+  add, drop or change facts.
+- Kit prices: the launch-price wording ends on 31 Dec 2026. For any new sentence
+  with launch-price wording, also translate its regular-price version (the
+  English after `site-config.js` swaps the prices) so the language pages switch
+  correctly on 1 Jan 2027.
+- Messages that page scripts show after load live in `scripts/i18n/rt-source.json`
+  with translations in `scripts/i18n/rt/LANG.json` (keyed by the English text).
+  A new script message needs an entry in both.
+- Append new term choices to `scripts/i18n/glossary/LANG.md`; never rewrite it.
