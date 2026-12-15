@@ -292,9 +292,104 @@ def translate_page(f, lang, st, available, alts_abs, alts_rel, live):
     out = str(soup)
     out = re.sub(r'url\((["\']?)(?!data:|https?:|/)([^"\')]+)\1\)',
                  lambda m: f'url({m.group(1)}{absolutize(m.group(2), f)}{m.group(1)})', out)
+    rt = rt_block(f, lang, html, st)
+    if rt and "</body>" in out:
+        i = out.rindex("</body>")
+        out = out[:i] + rt + out[i:]
     head = head_block(alts_abs)
     bar = lang_bar(lang, alts_rel, live)
     return inject(out, head, bar)
+
+
+# ---------- text written by page scripts (assets/i18n-rt.js) ----------
+RT_SOURCE = os.path.join(HERE, "rt-source.json")
+RT_DIR = os.path.join(HERE, "rt")
+_price_pairs = None
+
+
+def price_pairs():
+    """Launch -> regular wording table, read from assets/site-config.js."""
+    global _price_pairs
+    if _price_pairs is None:
+        js = read("assets/site-config.js")
+        blk = js[js.index("var PRICE_SWAP"):js.index("var AMOUNTS")]
+        _price_pairs = [(json.loads('"' + a + '"'), json.loads('"' + b + '"'))
+                        for a, b in re.findall(r'\["((?:[^"\\]|\\.)*)",\s*"((?:[^"\\]|\\.)*)"\]', blk)]
+    return _price_pairs
+
+
+def price_swap(s):
+    out, done = s, []
+    for i, (a, b) in enumerate(price_pairs()):
+        if a in out:
+            ph = "\x00%d\x00" % i
+            out = out.replace(a, ph)
+            done.append((ph, b))
+    for ph, b in done:
+        out = out.replace(ph, b)
+    return out
+
+
+LAUNCH_RE = re.compile(r"[Ll]aunch pric|Prices:|prices you pay")
+
+
+def regular_variants():
+    """English strings as they read from 1 Jan 2027 (launch wording swapped)."""
+    src = load(SOURCE_FILE, {})
+    out = {}
+    for k, v in src.items():
+        if LAUNCH_RE.search(v):
+            r = price_swap(v)
+            if r != v:
+                out[sid(r)] = r
+    return out
+
+
+def rt_block(f, lang, html, st):
+    rtsrc = load(RT_SOURCE, {})
+    rtl = load(os.path.join(RT_DIR, lang + ".json"), {})
+    page = html
+    m = re.search(r'src="[^"]*assets/flight-search\.js', html)
+    if m:
+        page += read("assets/flight-search.js")
+    def present(t):
+        parts = [p for p in re.split(r"\{\d\}|<[^>]+>", t) if p.strip()]
+        key = max(parts, key=len).strip() if parts else t
+        key = key.replace("\u2026", "").replace("\u2014", "")[:40].strip()
+        return key and (key in page or key.replace("'", "\\'") in page)
+    data = {"exact": {}, "patterns": [], "fragments": {}}
+    for t in rtsrc.get("exact", []):
+        if t in rtl and present(t):
+            data["exact"][t] = rtl[t]
+    for t in rtsrc.get("patterns", []):
+        if t in rtl and present(t):
+            data["patterns"].append([t, rtl[t]])
+    if data["patterns"]:
+        for t in rtsrc.get("fragments", []):
+            if t in rtl:
+                data["fragments"][t] = rtl[t]
+    # launch prices end 31 Dec 2026: translated launch wording -> translated regular wording
+    pairs = []
+    soup = BeautifulSoup(html, "html.parser")
+    if soup.body and LAUNCH_RE.search(html):
+        for run in body_runs(soup.body):
+            src = "".join(str(n) for n in run)
+            if not LAUNCH_RE.search(src):
+                continue
+            reg = price_swap(src)
+            a, b = st.get(sid(src)), st.get(sid(reg))
+            if a and b and a != b:
+                pairs.append([a, b])
+                a2 = price_swap(a)
+                if a2 != a:
+                    pairs.append([a2, b])
+    if pairs:
+        data["prices"] = pairs
+    if not (data["exact"] or data["patterns"] or pairs):
+        return ""
+    js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return (f'<script>window.SJ_RT={js};</script>\n'
+            f'<script src="/assets/i18n-rt.js?v={CSS_VER}" defer></script>\n')
 
 
 def cmd_build():
