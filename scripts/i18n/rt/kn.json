@@ -92,5 +92,9 @@
  ", and ": " ಮತ್ತು ",
  " and ": " ಮತ್ತು ",
  "a valid 10-digit phone number": "ಸರಿಯಾದ 10 ಅಂಕಿಯ ಫೋನ್ ಸಂಖ್ಯೆ",
- "This field": "ಈ ಕ್ಷೇತ್ರ"
+ "This field": "ಈ ಕ್ಷೇತ್ರ",
+ "Select at least 1 kit to see your price": "ನಿಮ್ಮ ಬೆಲೆ ನೋಡಲು ಕನಿಷ್ಠ 1 ಕಿಟ್ ಆರಿಸಿ",
+ "{0} kit — <span class=\"amount\">{1}</span>": "{0} ಕಿಟ್ — <span class=\"amount\">{1}</span>",
+ "{0} kits — <span class=\"amount\">{1}</span>": "{0} ಕಿಟ್‌ಗಳು — <span class=\"amount\">{1}</span>",
+ "Pay {0} by UPI": "UPI ಮೂಲಕ {0} ಪಾವತಿಸಿ"
 }

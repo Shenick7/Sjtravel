@@ -38,7 +38,7 @@ CODES = [l[0] for l in LANGS]
 PAGES_FILE = os.path.join(HERE, "pages.json")      # pages offered for translation, in priority order
 SOURCE_FILE = os.path.join(HERE, "source.json")    # {id: english}
 STR_DIR = os.path.join(HERE, "strings")
-CSS_VER = "20261212-3"
+CSS_VER = "20261215-1"
 
 HEAD_START, HEAD_END = "<!-- i18n:head -->", "<!-- /i18n:head -->"
 BAR_START, BAR_END = "<!-- i18n:bar -->", "<!-- /i18n:bar -->"
@@ -292,7 +292,7 @@ def translate_page(f, lang, st, available, alts_abs, alts_rel, live):
     out = str(soup)
     out = re.sub(r'url\((["\']?)(?!data:|https?:|/)([^"\')]+)\1\)',
                  lambda m: f'url({m.group(1)}{absolutize(m.group(2), f)}{m.group(1)})', out)
-    rt = rt_block(f, lang, html, st)
+    rt = rt_block(f, lang, html, st, available)
     if rt and "</body>" in out:
         i = out.rindex("</body>")
         out = out[:i] + rt + out[i:]
@@ -302,6 +302,14 @@ def translate_page(f, lang, st, available, alts_abs, alts_rel, live):
 
 
 # ---------- text written by page scripts (assets/i18n-rt.js) ----------
+def fix_links(frag, f, lang, available):
+    """Give a translated fragment the same link targets the built page has."""
+    def rep(m):
+        v2 = absolutize(m.group(2), f)
+        return m.group(1) + localize_href(v2, lang, available) + m.group(3)
+    return re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)(")', rep, frag)
+
+
 RT_SOURCE = os.path.join(HERE, "rt-source.json")
 RT_DIR = os.path.join(HERE, "rt")
 _price_pairs = None
@@ -345,7 +353,7 @@ def regular_variants():
     return out
 
 
-def rt_block(f, lang, html, st):
+def rt_block(f, lang, html, st, available=()):
     rtsrc = load(RT_SOURCE, {})
     rtl = load(os.path.join(RT_DIR, lang + ".json"), {})
     page = html
@@ -378,11 +386,24 @@ def rt_block(f, lang, html, st):
                 continue
             reg = price_swap(src)
             a, b = st.get(sid(src)), st.get(sid(reg))
+            if a and b:
+                a, b = fix_links(a, f, lang, available), fix_links(b, f, lang, available)
             if a and b and a != b:
                 pairs.append([a, b])
                 a2 = price_swap(a)
                 if a2 != a:
                     pairs.append([a2, b])
+    for kind, el in list(head_targets(soup)):
+        v = el.string if kind == "title" else el.get("content")
+        if v and LAUNCH_RE.search(v):
+            a, b = st.get(sid(v)), st.get(sid(price_swap(v)))
+            if a and b:
+                a = BeautifulSoup(a, "html.parser").get_text()
+                b = BeautifulSoup(b, "html.parser").get_text()
+                if a != b:
+                    pairs.append([a, b])
+                    if price_swap(a) != a:
+                        pairs.append([price_swap(a), b])
     if pairs:
         data["prices"] = pairs
     if not (data["exact"] or data["patterns"] or pairs):

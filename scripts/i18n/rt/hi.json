@@ -92,5 +92,9 @@
  ", and ": " और ",
  " and ": " और ",
  "a valid 10-digit phone number": "10 अंकों वाला सही फ़ोन नंबर",
- "This field": "यह फ़ील्ड"
+ "This field": "यह फ़ील्ड",
+ "Select at least 1 kit to see your price": "अपना दाम देखने के लिए कम से कम 1 किट चुनें",
+ "{0} kit — <span class=\"amount\">{1}</span>": "{0} किट — <span class=\"amount\">{1}</span>",
+ "{0} kits — <span class=\"amount\">{1}</span>": "{0} किट — <span class=\"amount\">{1}</span>",
+ "Pay {0} by UPI": "UPI से {0} चुकाएँ"
 }

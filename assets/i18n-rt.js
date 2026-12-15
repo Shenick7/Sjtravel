@@ -91,14 +91,8 @@
   function start() {
     obs.observe(document.body, { childList: true, subtree: true, characterData: true });
     /* Text that scripts wrote before this file ran. */
-    var nodes = document.querySelectorAll("[id], .dprice, .dret, .dnone, button, small");
-    for (var i = 0; i < nodes.length; i++) {
-      var el = nodes[i];
-      if (!el.firstElementChild || el.id) {
-        var t = tr(el.innerHTML);
-        if (t != null && norm(t) !== norm(el.innerHTML)) el.innerHTML = t;
-      }
-    }
+    var nodes = document.querySelectorAll("main [id], .dprice, .dret, .dnone, button, small");
+    for (var i = 0; i < nodes.length; i++) visitEl(nodes[i]);
     /* Launch prices end 31 Dec 2026: site-config.js swaps the English wording;
        here the translated wording is swapped the same way. */
     if (RT.prices && RT.prices.length && window.SJ_PRICES && window.SJ_PRICES.isRegular()) {
@@ -110,6 +104,18 @@
           if (h2.indexOf(RT.prices[q][0]) !== -1) h2 = h2.split(RT.prices[q][0]).join(RT.prices[q][1]);
         }
         if (h2 !== h) blocks[b].innerHTML = h2;
+      }
+      var swapPlain = function (t) {
+        for (var q = 0; q < RT.prices.length; q++) {
+          if (t.indexOf(RT.prices[q][0]) !== -1) t = t.split(RT.prices[q][0]).join(RT.prices[q][1]);
+        }
+        return t;
+      };
+      document.title = swapPlain(document.title);
+      var metas = document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[property="og:title"], meta[name="twitter:title"], meta[name="twitter:description"]');
+      for (var mi = 0; mi < metas.length; mi++) {
+        var c = metas[mi].getAttribute("content");
+        if (c) metas[mi].setAttribute("content", swapPlain(c));
       }
     }
   }
