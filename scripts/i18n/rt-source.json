@@ -71,7 +71,8 @@
   "For {0}, Tatkal booking opens at <b>{1} IST on {2}</b>.",
   "{0} of {1} rows. Last checked 17 Nov 2026.",
   "{0}<span class=\"kind\">Visa-free</span>",
-  "{0}<span class=\"kind\">Visa on arrival</span>"
+  "{0}<span class=\"kind\">Visa on arrival</span>",
+  "Showing {0} of {1} travel notes"
  ],
  "fragments": [
   "January",

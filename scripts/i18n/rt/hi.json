@@ -96,5 +96,6 @@
  "Select at least 1 kit to see your price": "अपना दाम देखने के लिए कम से कम 1 किट चुनें",
  "{0} kit — <span class=\"amount\">{1}</span>": "{0} किट — <span class=\"amount\">{1}</span>",
  "{0} kits — <span class=\"amount\">{1}</span>": "{0} किट — <span class=\"amount\">{1}</span>",
- "Pay {0} by UPI": "UPI से {0} चुकाएँ"
+ "Pay {0} by UPI": "UPI से {0} चुकाएँ",
+ "Showing {0} of {1} travel notes": "{1} में से {0} ट्रैवल नोट्स दिख रहे हैं"
 }
