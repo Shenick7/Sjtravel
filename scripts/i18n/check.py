@@ -6,7 +6,7 @@ import json, re, sys, collections
 from bs4 import BeautifulSoup
 src = json.load(open(sys.argv[1], encoding="utf-8"))
 out = json.load(open(sys.argv[2], encoding="utf-8"))
-SCRIPT = {"ta": r"[஀-௿]", "kn": r"[ಀ-೿]", "te": r"[ఀ-౿]", "hi": r"[ऀ-ॿ]", "mr": r"[ऀ-ॿ]"}
+SCRIPT = {"ta": r"[஀-௿]", "kn": r"[ಀ-೿]", "te": r"[ఀ-౿]", "hi": r"[ऀ-ॿ]", "mr": r"[ऀ-ॿ]", "bn": r"[ঀ-৿]"}
 lang = sys.argv[2].replace("\\", "/").split("/")[-2]
 probs = []
 for k in src:

@@ -1,4 +1,4 @@
-# Translating new or changed pages (Tamil, Kannada, Telugu, Hindi, Marathi)
+# Translating new or changed pages (Tamil, Kannada, Telugu, Hindi, Marathi, Bangla)
 
 English pages are the source. A page appears in a language only when every
 sentence on it is translated, so an untranslated page simply stays English
@@ -11,7 +11,7 @@ publishing or editing any English page.
    `scripts/i18n/pages.json`. Put new Travel Notes articles near the top.
 2. `python3 scripts/i18n/build.py extract`
 3. `python3 scripts/i18n/build.py status` shows what is missing per language.
-4. For each language code `ta kn te hi mr`:
+4. For each language code `ta kn te hi mr bn`:
    - `python3 scripts/i18n/build.py todo LANG` writes `scripts/i18n/todo-LANG.json`
      ({id: English HTML}).
    - Translate every value into a new file with the same keys, for example
