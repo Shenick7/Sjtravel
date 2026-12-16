@@ -26,6 +26,17 @@ publishing or editing any English page.
    English left in a page is fine only for phrase cards, URLs and quotes.
 7. Commit everything (strings, built pages, sitemap) together.
 
+## Travel Notes list (read.html) — read this before editing it
+
+- Add a new article's card to the existing read.html (newest first). Never
+  rebuild read.html from an older copy: it holds the search box and every card.
+- After any change to read.html, run `python3 scripts/read_search.py`. It puts
+  back the search box if it is missing and adds a card for any read/ article not
+  yet listed. Then run the steps above.
+- Translations go into `scripts/i18n/strings/LANG.json` through the merge
+  command, not by editing the /ta /kn /te /hi /mr /bn pages by hand; `build`
+  rewrites those pages from the strings, so hand edits there are lost.
+
 ## Rules that matter
 
 - Keep every HTML tag and attribute exactly as in the English. Translate only

@@ -601,6 +601,10 @@
       .sources{font-size:.92rem;color:var(--muted);max-width:44rem}
       .sources li{margin-bottom:6px}
       .sources a{overflow-wrap:anywhere}
+      .read-search{margin:26px 0 0;max-width:36rem}
+      .read-search label{display:block;font-weight:700;font-size:.95rem;margin-bottom:8px}
+      .read-search input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:12px 16px 12px 44px;border:1.5px solid var(--line);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23667' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E") no-repeat 16px center;min-height:2.9rem;color:var(--ink)}
+      .read-search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,0,0,.06)}
       .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px}
       .filter-btn{font:inherit;font-weight:700;font-size:.9rem;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:9px 18px;cursor:pointer;min-height:2.75rem}
       .filter-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -651,20 +655,21 @@
 <link href="/assets/look2-classic-trust.css?v=20261123-4" rel="stylesheet"/>
 <script defer="" src="/_vercel/insights/script.js"></script>
 <meta content="kn_IN" property="og:locale"/><!-- i18n:head -->
-<link rel="stylesheet" href="/assets/i18n.css?v=20261215-1">
+<link rel="stylesheet" href="/assets/i18n.css?v=20261216-1">
 <link rel="alternate" hreflang="en-IN" href="https://www.sjtravel.in/read">
 <link rel="alternate" hreflang="ta-IN" href="https://www.sjtravel.in/ta/read">
 <link rel="alternate" hreflang="kn-IN" href="https://www.sjtravel.in/kn/read">
 <link rel="alternate" hreflang="te-IN" href="https://www.sjtravel.in/te/read">
 <link rel="alternate" hreflang="hi-IN" href="https://www.sjtravel.in/hi/read">
 <link rel="alternate" hreflang="mr-IN" href="https://www.sjtravel.in/mr/read">
+<link rel="alternate" hreflang="bn-IN" href="https://www.sjtravel.in/bn/read">
 <link rel="alternate" hreflang="x-default" href="https://www.sjtravel.in/read">
 <!-- /i18n:head -->
 </head>
 <body>
 <script src="/assets/site-config.js?v=20261124-1"></script>
 <header class="site" id="top">
-      <!-- i18n:bar --><nav class="lang-bar" aria-label="Language / மொழி / भाषा"><span class="lang-ico" aria-hidden="true">🌐</span><a href="/read" hreflang="en-IN" lang="en-IN">English</a><span class="lang-sep" aria-hidden="true">·</span><a href="/ta/read" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><span class="lang-sep" aria-hidden="true">·</span><span class="lang-cur" aria-current="true" lang="kn-IN">ಕನ್ನಡ</span><span class="lang-sep" aria-hidden="true">·</span><a href="/te/read" hreflang="te-IN" lang="te-IN">తెలుగు</a><span class="lang-sep" aria-hidden="true">·</span><a href="/hi/read" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><span class="lang-sep" aria-hidden="true">·</span><a href="/mr/read" hreflang="mr-IN" lang="mr-IN">मराठी</a></nav><!-- /i18n:bar -->
+      <!-- i18n:bar --><nav class="lang-bar" aria-label="Language / மொழி / भाषा"><span class="lang-ico" aria-hidden="true">🌐</span><a href="/read" hreflang="en-IN" lang="en-IN">English</a><span class="lang-sep" aria-hidden="true">·</span><a href="/ta/read" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><span class="lang-sep" aria-hidden="true">·</span><span class="lang-cur" aria-current="true" lang="kn-IN">ಕನ್ನಡ</span><span class="lang-sep" aria-hidden="true">·</span><a href="/te/read" hreflang="te-IN" lang="te-IN">తెలుగు</a><span class="lang-sep" aria-hidden="true">·</span><a href="/hi/read" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><span class="lang-sep" aria-hidden="true">·</span><a href="/mr/read" hreflang="mr-IN" lang="mr-IN">मराठी</a><span class="lang-sep" aria-hidden="true">·</span><a href="/bn/read" hreflang="bn-IN" lang="bn-IN">বাংলা</a></nav><!-- /i18n:bar -->
 <div class="wrap masthead">
 <a aria-label="SJ Tours and Travels — ಪ್ರಯಾಣ, ಈಗ ಸುಲಭ — ಮುಖಪುಟ" class="brand" href="/kn"> <span class="bname">SJ Tours and Travels</span> <span class="btag">ಪ್ರಯಾಣ, ಈಗ ಸುಲಭ.</span> </a>
 </div>
@@ -682,6 +687,10 @@
 <h1>ಪ್ರವಾಸ ಟಿಪ್ಪಣಿಗಳು</h1>
 <p class="lede">ಪ್ರತಿದಿನ ಒಂದು ಉಪಯುಕ್ತ ಪ್ರವಾಸ ಲೇಖನ — ದಿನಾಂಕದೊಂದಿಗೆ, ಹೊಸದು ಮೊದಲು — ಯಾವಾಗ ಹೋಗಬೇಕು, ವೀಸಾ ನಿಯಮಗಳು, ವಿಮಾನ ಟಿಕೆಟ್ ಮತ್ತು ಹಣ ಉಳಿಸುವ ಉಪಾಯಗಳು, ವಿದೇಶದಲ್ಲಿ ಜೈನ ಆಹಾರ, ಮತ್ತು ರೂಪಾಯಿಗಳಲ್ಲಿ ಪ್ರಾಮಾಣಿಕ ಬಜೆಟ್. ಭಾರತೀಯ ಪ್ರವಾಸಿಗರಿಗಾಗಿ ಬರೆದದ್ದು, ಅಧಿಕೃತ ಮೂಲಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ ಪರಿಶೀಲಿಸಿದ್ದು. ದಿನಾಂಕವಿಲ್ಲದ, ಯಾವಾಗಲೂ ಉಪಯೋಗವಾಗುವ ಮಾರ್ಗದರ್ಶಿಗಳಿಗಾಗಿ <a href="/kn/guides">ಪ್ರವಾಸ ಮಾರ್ಗದರ್ಶಿಗಳು</a> ನೋಡಿ.</p>
 </div>
+<div class="read-search" role="search">
+<label for="readSearch">ಪ್ರವಾಸ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಹುಡುಕಿ</label>
+<input autocomplete="off" enterkeyhint="search" id="readSearch" name="q" placeholder="ದೇಶ, ನಗರ, ವೀಸಾ, ಜೈನ ಆಹಾರ…" type="search"/>
+</div>
 <div aria-label="ವಿಷಯದ ಪ್ರಕಾರ ಲೇಖನಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ" class="filter-bar" role="group">
 <button aria-pressed="true" class="filter-btn" data-filter="all" type="button">ಎಲ್ಲಾ</button>
 <button aria-pressed="false" class="filter-btn" data-filter="When to go" type="button">ಯಾವಾಗ ಹೋಗಬೇಕು</button>
@@ -693,537 +702,550 @@
 <button aria-pressed="false" class="filter-btn" data-filter="Tips" type="button">ಸಲಹೆಗಳು</button>
 </div>
 <div class="read-list" id="readList">
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="sri lanka south coast guide: colombo to galle one night in colombo, then a south-coast base. stays, vegetarian food, the expressway and the airport driving licence. itineraries · 16 december 2026 sri lanka south coast guide colombo to galle">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 16 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/sri-lanka-south-coast-guide-colombo-to-galle">ಶ್ರೀಲಂಕಾ ದಕ್ಷಿಣ ಕರಾವಳಿ ಮಾರ್ಗದರ್ಶಿ: ಕೊಲಂಬೊದಿಂದ ಗಾಲೆ</a></h3>
 <p>ಕೊಲಂಬೊದಲ್ಲಿ ಒಂದು ರಾತ್ರಿ, ನಂತರ ದಕ್ಷಿಣ ಕರಾವಳಿ ತಂಗು ಜಾಗ. ತಂಗು ಜಾಗಗಳು, ಸಸ್ಯಾಹಾರಿ ಊಟ, ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಮತ್ತು ಏರ್‌ಪೋರ್ಟ್ ಡ್ರೈವಿಂಗ್ ಲೈಸೆನ್ಸ್.</p>
 <p><a href="/kn/read/sri-lanka-south-coast-guide-colombo-to-galle">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="upi in singapore: where it works for indian travellers upi works at select singapore outlets: ask for the nets qr, or scan the hitpay or liquid group upi qr. upi-paynow is a different thing. flights &amp; money · 16 december 2026 upi in singapore where it works">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 16 ಡಿಸೆಂಬರ್ 2026</p>
-<h3><a href="/kn/read/upi-in-singapore-where-it-works">ಸಿಂಗಾಪುರದಲ್ಲಿ UPI: ಭಾರತೀಯ ಪ್ರವಾಸಿಗರಿಗೆ ಅದು ಎಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ</a></h3>
-<p>ಆಯ್ದ ಸಿಂಗಾಪುರ ಮಳಿಗೆಗಳಲ್ಲಿ UPI ಕೆಲಸ ಮಾಡುತ್ತದೆ: NETS QR ಕೇಳಿ, ಅಥವಾ HitPay ಅಥವಾ Liquid Group UPI QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. UPI-PayNow ಬೇರೆ ವಿಷಯ.</p>
+<h3><a href="/kn/read/upi-in-singapore-where-it-works">ಸಿಂಗಾಪುರದಲ್ಲಿ UPI: ಭಾರತೀಯ ಪ್ರವಾಸಿಗರಿಗೆ ಎಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ</a></h3>
+<p>ಸಿಂಗಾಪುರದ ಆಯ್ದ ಅಂಗಡಿಗಳಲ್ಲಿ UPI ಕೆಲಸ ಮಾಡುತ್ತದೆ: NETS QR ಕೇಳಿ, ಅಥವಾ HitPay ಅಥವಾ Liquid Group UPI QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. UPI-PayNow ಬೇರೆಯೇ ವಿಷಯ.</p>
 <p><a href="/kn/read/upi-in-singapore-where-it-works">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="thailand tdac for children: do kids need the form? yes, every child and infant needs a thailand tdac. one free family submission holds up to 10 travellers, filed within 3 days of landing. visa &amp; entry · 15 december 2026 thailand tdac for children do kids need the form">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 15 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/thailand-tdac-for-children-do-kids-need-the-form">ಮಕ್ಕಳಿಗೆ ಥಾಯ್ಲೆಂಡ್ TDAC: ಮಕ್ಕಳಿಗೂ ಈ ಫಾರ್ಮ್ ಬೇಕೇ?</a></h3>
 <p>ಹೌದು, ಪ್ರತಿ ಮಗು ಮತ್ತು ಶಿಶುವಿಗೂ ಥಾಯ್ಲೆಂಡ್ TDAC ಬೇಕು. ಒಂದು ಉಚಿತ ಕುಟುಂಬ ಸಲ್ಲಿಕೆಯಲ್ಲಿ 10 ಪ್ರಯಾಣಿಕರವರೆಗೆ ಸೇರಿಸಬಹುದು; ಇಳಿಯುವ 3 ದಿನಗಳೊಳಗೆ ಸಲ್ಲಿಸಬೇಕು.</p>
 <p><a href="/kn/read/thailand-tdac-for-children-do-kids-need-the-form">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit vietnam with family late february to april suits most of vietnam. rain by month for hanoi, da nang and ho chi minh city, tet dates and the e-visa cost in rupees. when to go · 14 december 2026 best time to visit vietnam with family">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 14 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-vietnam-with-family">ಕುಟುಂಬದೊಂದಿಗೆ ವಿಯೆಟ್ನಾಂಗೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ವಿಯೆಟ್ನಾಂನ ಹೆಚ್ಚಿನ ಭಾಗಗಳಿಗೆ ಫೆಬ್ರವರಿ ಕೊನೆಯಿಂದ ಏಪ್ರಿಲ್ ಸೂಕ್ತ. ಹನೋಯ್, ಡಾ ನಾಂಗ್ ಮತ್ತು ಹೋ ಚಿ ಮಿನ್ಹ್ ಸಿಟಿಯ ತಿಂಗಳುವಾರು ಮಳೆ, ಟೆಟ್ ಹಬ್ಬದ ದಿನಾಂಕಗಳು ಮತ್ತು ರೂಪಾಯಿಗಳಲ್ಲಿ ಇ-ವೀಸಾ ಶುಲ್ಕ.</p>
 <p><a href="/kn/read/best-time-to-visit-vietnam-with-family">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="central asia in 11 days from delhi: uzbekistan, kazakhstan and kyrgyzstan on one flight one delhi–tashkent return flight, then rail, bus and a short flight through almaty and bishkek. visas, qazeta, costs and a january winter warning, confirmed 13 december 2026. itineraries · 13 december 2026 central asia 11 day itinerary from delhi">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 13 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/central-asia-11-day-itinerary-from-delhi">ದೆಹಲಿಯಿಂದ 11 ದಿನಗಳಲ್ಲಿ ಮಧ್ಯ ಏಷ್ಯಾ: ಒಂದೇ ವಿಮಾನ ಟಿಕೆಟ್‌ನಲ್ಲಿ ಉಜ್ಬೇಕಿಸ್ತಾನ್, ಕಜಕಸ್ತಾನ್ ಮತ್ತು ಕಿರ್ಗಿಸ್ತಾನ್</a></h3>
 <p>ಒಂದೇ ದೆಹಲಿ–ತಾಷ್ಕೆಂಟ್ ರಿಟರ್ನ್ ವಿಮಾನ, ನಂತರ ಅಲ್ಮಾಟಿ ಮತ್ತು ಬಿಷ್ಕೆಕ್ ಮೂಲಕ ರೈಲು, ಬಸ್ ಮತ್ತು ಒಂದು ಸಣ್ಣ ವಿಮಾನ ಪ್ರಯಾಣ. ವೀಸಾಗಳು, QazETA, ಖರ್ಚುಗಳು ಮತ್ತು ಜನವರಿಯ ಚಳಿಗಾಲದ ಎಚ್ಚರಿಕೆ, 13 ಡಿಸೆಂಬರ್ 2026 ರಂದು ಖಚಿತಪಡಿಸಲಾಗಿದೆ.</p>
 <p><a href="/kn/read/central-asia-11-day-itinerary-from-delhi">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Pilgrimage">
+<article class="article-card" data-cat="Pilgrimage" data-q="sabarimala virtual-q booking steps for first-timers free booking on the official portal — and after the 10 december court order, no pass means no darshan. steps, id proof, spot booking and season dates. pilgrimage · 12 december 2026 sabarimala virtual q booking steps first timers">
 <p class="meta">ತೀರ್ಥಯಾತ್ರೆ · 12 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/sabarimala-virtual-q-booking-steps-first-timers">ಮೊದಲ ಬಾರಿ ಹೋಗುವವರಿಗೆ ಶಬರಿಮಲೆ ವರ್ಚುವಲ್-ಕ್ಯೂ ಬುಕಿಂಗ್ ಹಂತಗಳು</a></h3>
 <p>ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಉಚಿತ ಬುಕಿಂಗ್ — 10 ಡಿಸೆಂಬರ್‌ನ ಕೋರ್ಟ್ ಆದೇಶದ ನಂತರ ಪಾಸ್ ಇಲ್ಲದಿದ್ದರೆ ದರ್ಶನ ಇಲ್ಲ. ಹಂತಗಳು, ಗುರುತಿನ ದಾಖಲೆ, ಸ್ಪಾಟ್ ಬುಕಿಂಗ್ ಮತ್ತು ಸೀಸನ್ ದಿನಾಂಕಗಳು.</p>
 <p><a href="/kn/read/sabarimala-virtual-q-booking-steps-first-timers">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="uae (dubai, abu dhabi &amp; sharjah): pure veg food, shopping &amp; things to do for indians uae for indian travellers — 23 verified pure-veg kitchens in dubai, abu dhabi and sharjah, where to shop, 2026 prices, and visa, gold and upi rules. food · 11 december 2026 uae pure veg shopping things to do">
+<p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
+<h3><a href="/kn/read/uae-pure-veg-shopping-things-to-do">UAE (ದುಬೈ, ಅಬುಧಾಬಿ ಮತ್ತು ಶಾರ್ಜಾ): ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
+<p>ದುಬೈ, ಅಬುಧಾಬಿ ಮತ್ತು ಶಾರ್ಜಾದಲ್ಲಿ 23 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಅಡುಗೆಮನೆಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, 2026 ರ ಬೆಲೆಗಳು, ಮತ್ತು ವೀಸಾ, ಚಿನ್ನ ಹಾಗೂ UPI ನಿಯಮಗಳು.</p>
+<p><a href="/kn/read/uae-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
+</article>
+<article class="article-card" data-cat="Food" data-q="thailand: pure veg food, shopping &amp; things to do for indians thailand for indian travellers — 40 verified pure-veg kitchens in bangkok, phuket, pattaya, chiang mai and krabi, where to shop, 2026 attraction prices, and the 30-day visa-free rules. food · 11 december 2026 thailand pure veg shopping things to do">
+<p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
+<h3><a href="/kn/read/thailand-pure-veg-shopping-things-to-do">ಥಾಯ್ಲೆಂಡ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
+<p>ಬ್ಯಾಂಕಾಕ್, ಫುಕೆಟ್, ಪಟ್ಟಾಯ, ಚಿಯಾಂಗ್ ಮಾಯ್ ಮತ್ತು ಕ್ರಾಬಿಯಲ್ಲಿ 40 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಅಡುಗೆಮನೆಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, 2026 ರ ಪ್ರವಾಸಿ ತಾಣಗಳ ಟಿಕೆಟ್ ಬೆಲೆಗಳು ಮತ್ತು 30 ದಿನಗಳ ವೀಸಾ-ಮುಕ್ತ ನಿಯಮಗಳು.</p>
+<p><a href="/kn/read/thailand-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
+</article>
+<article class="article-card" data-cat="Food" data-q="seychelles: pure veg food, shopping &amp; things to do for indians honest hard-country guide: no confirmed pure-veg restaurant open today — the self-catering jain plan, coco de mer legal rules, and 12 things to do. food · 11 december 2026 seychelles pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/seychelles-pure-veg-shopping-things-to-do">ಸೀಶೆಲ್ಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಪ್ಯೂರ್ ವೆಜ್‌ಗೆ ಕಷ್ಟದ ದೇಶದ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: ಇಂದು ತೆರೆದಿರುವ ಖಚಿತ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್ ಒಂದೂ ಇಲ್ಲ — ನೀವೇ ಅಡುಗೆ ಮಾಡಿಕೊಳ್ಳುವ ಜೈನ ಯೋಜನೆ, ಕೋಕೋ ಡಿ ಮೆರ್ ಕುರಿತ ಕಾನೂನು ನಿಯಮಗಳು ಮತ್ತು ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/seychelles-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="usa: pure veg food, shopping &amp; things to do for indians 38 verified pure-veg kitchens across 10 city areas with dedicated jain menus — plus outlet traps, sales-tax rules, and the 12 best things to do. food · 11 december 2026 usa pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/usa-pure-veg-shopping-things-to-do">ಅಮೆರಿಕ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>10 ನಗರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಜೈನ ಮೆನುಗಳೊಂದಿಗೆ 38 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಜೊತೆಗೆ ಔಟ್‌ಲೆಟ್ ಮಳಿಗೆಗಳ ಮೋಸಗಳು, ಸೇಲ್ಸ್ ಟ್ಯಾಕ್ಸ್ ನಿಯಮಗಳು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/usa-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="uk: pure veg food, shopping &amp; things to do for indians 7 verified pure-veg kitchens — london jain anchors cooking without onion/garlic by default, leicester and edinburgh too. shopping, free museums, 12 things to do. food · 11 december 2026 uk pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/uk-pure-veg-shopping-things-to-do">ಯುಕೆ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>7 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಲಂಡನ್‌ನಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿಯೇ ಈರುಳ್ಳಿ/ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲದೆ ಅಡುಗೆ ಮಾಡುವ ನಂಬಬಹುದಾದ ಜೈನ ಆಯ್ಕೆಗಳು, ಲೆಸ್ಟರ್ ಮತ್ತು ಎಡಿನ್‌ಬರ್ಗ್‌ನಲ್ಲೂ. ಶಾಪಿಂಗ್, ಉಚಿತ ಮ್ಯೂಸಿಯಂಗಳು, ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/uk-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="france: pure veg food, shopping &amp; things to do for indians 12 verified pure-veg places in paris and lyon, jain on request at saravanaa bhavan — nice honestly has none. shopping and the 12 best things to do. food · 11 december 2026 france pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/france-pure-veg-shopping-things-to-do">ಫ್ರಾನ್ಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಪ್ಯಾರಿಸ್ ಮತ್ತು ಲಿಯಾನ್‌ನಲ್ಲಿ 12 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, Saravanaa Bhavan ನಲ್ಲಿ ಕೇಳಿದರೆ ಜೈನ ಊಟ — ನೀಸ್‌ನಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೂ ಇಲ್ಲ. ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/france-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="italy: pure veg food, shopping &amp; things to do for indians 10 verified vegan kitchens across rome, milan, florence and venice — plus leather and murano traps, shopping, and the 12 best things to do. food · 11 december 2026 italy pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/italy-pure-veg-shopping-things-to-do">ಇಟಲಿ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ರೋಮ್, ಮಿಲಾನ್, ಫ್ಲಾರೆನ್ಸ್ ಮತ್ತು ವೆನಿಸ್‌ನಲ್ಲಿ 10 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಜೊತೆಗೆ ಲೆದರ್ ಮತ್ತು ಮುರಾನೋ ಮೋಸಗಳು, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/italy-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="spain: pure veg food, shopping &amp; things to do for indians 8 pure-veg kitchens in detail across madrid and barcelona — seville, valencia and granada honestly have none verified. shopping and 12 things to do. food · 11 december 2026 spain pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/spain-pure-veg-shopping-things-to-do">ಸ್ಪೇನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಮ್ಯಾಡ್ರಿಡ್ ಮತ್ತು ಬಾರ್ಸಿಲೋನಾದ 8 ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳ ವಿವರ — ಸೆವಿಲ್, ವೆಲೆನ್ಸಿಯಾ ಮತ್ತು ಗ್ರಾನಡಾದಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಪರಿಶೀಲಿಸಿದ ಜಾಗ ಒಂದೂ ಇಲ್ಲ. ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/spain-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="switzerland: pure veg food, shopping &amp; things to do for indians 7 verified pure-veg places — and why famous hiltl and tibits fail the egg test. mountain passes, shopping, and the 12 best things to do. food · 11 december 2026 switzerland pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/switzerland-pure-veg-shopping-things-to-do">ಸ್ವಿಟ್ಜರ್ಲೆಂಡ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>7 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಪ್ರಸಿದ್ಧ Hiltl ಮತ್ತು tibits ಮೊಟ್ಟೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಯಾಕೆ ಫೇಲ್ ಆಗುತ್ತವೆ ಎಂಬುದೂ. ಪರ್ವತ ಪಾಸ್‌ಗಳು, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/switzerland-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="germany: pure veg food, shopping &amp; things to do for indians 10 verified vegan kitchens in berlin, munich, hamburg and cologne — cash culture, sunday closures, shopping, and the 12 best things to do. food · 11 december 2026 germany pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/germany-pure-veg-shopping-things-to-do">ಜರ್ಮನಿ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಬರ್ಲಿನ್, ಮ್ಯೂನಿಕ್, ಹ್ಯಾಂಬರ್ಗ್ ಮತ್ತು ಕಲೋನ್‌ನಲ್ಲಿ 10 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ನಗದು ಬಳಕೆಯ ಸಂಸ್ಕೃತಿ, ಭಾನುವಾರ ಮುಚ್ಚುವ ಅಂಗಡಿಗಳು, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/germany-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="netherlands: pure veg food, shopping &amp; things to do for indians 9 strict pure-veg kitchens in amsterdam plus rotterdam and utrecht — jain dishes at kailash parbat. shopping and the 12 best things to do. food · 11 december 2026 netherlands pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/netherlands-pure-veg-shopping-things-to-do">ನೆದರ್ಲ್ಯಾಂಡ್ಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಆಮ್‌ಸ್ಟರ್‌ಡ್ಯಾಮ್, ಜೊತೆಗೆ ರಾಟರ್‌ಡ್ಯಾಮ್ ಮತ್ತು ಯುಟ್ರೆಕ್ಟ್‌ನಲ್ಲಿ 9 ಕಟ್ಟುನಿಟ್ಟಾದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — Kailash Parbat ನಲ್ಲಿ ಜೈನ ಖಾದ್ಯಗಳು. ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/netherlands-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="canada: pure veg food, shopping &amp; things to do for indians 9 verified pure-veg kitchens in toronto/gta and surrey with sattvic and jain menus — shopping and the 12 best things to do. food · 11 december 2026 canada pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/canada-pure-veg-shopping-things-to-do">ಕೆನಡಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಟೊರೊಂಟೊ/GTA ಮತ್ತು ಸರ್ರೆಯಲ್ಲಿ ಸಾತ್ವಿಕ ಮತ್ತು ಜೈನ ಮೆನು ಇರುವ 9 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/canada-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="taiwan: pure veg food, shopping &amp; things to do for indians 12 verified vegan kitchens — buddhist no-pungent cooking that suits jain families. night markets, shopping, and the 12 best things to do. food · 11 december 2026 taiwan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/taiwan-pure-veg-shopping-things-to-do">ತೈವಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>12 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಜೈನ ಕುಟುಂಬಗಳಿಗೆ ಹೊಂದುವ, ಈರುಳ್ಳಿ-ಬೆಳ್ಳುಳ್ಳಿಯಂತಹ ಘಾಟು ಪದಾರ್ಥಗಳಿಲ್ಲದ ಬೌದ್ಧ ಅಡುಗೆ. ನೈಟ್ ಮಾರ್ಕೆಟ್‌ಗಳು, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/taiwan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="philippines: pure veg food, shopping &amp; things to do for indians 8 verified pure-veg places in metro manila and el nido with a jain anchor in quezon city — shopping and the 12 best things to do. food · 11 december 2026 philippines pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/philippines-pure-veg-shopping-things-to-do">ಫಿಲಿಪ್ಪೀನ್ಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಮೆಟ್ರೋ ಮನಿಲಾ ಮತ್ತು ಎಲ್ ನಿಡೋದಲ್ಲಿ 8 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಕ್ವೆಜಾನ್ ಸಿಟಿಯಲ್ಲಿ ಒಂದು ನಂಬಬಹುದಾದ ಜೈನ ಆಯ್ಕೆ — ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/philippines-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="cambodia: pure veg food, shopping &amp; things to do for indians 7 verified pure-veg kitchens in siem reap and phnom penh with jain-tagged dishes — angkor, shopping, and the 12 best things to do. food · 11 december 2026 cambodia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/cambodia-pure-veg-shopping-things-to-do">ಕಾಂಬೋಡಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಸೀಮ್ ರೀಪ್ ಮತ್ತು ನಾಮ್ ಪೆನ್‌ನಲ್ಲಿ ಜೈನ ಎಂದು ಗುರುತಿಸಿದ ಖಾದ್ಯಗಳಿರುವ 7 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಅಂಕೋರ್, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/cambodia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="mauritius: pure veg food, shopping &amp; things to do for indians 10 verified pure-veg places, but geography matters — the west coast honestly has none. base choice, shopping, and 12 things to do. food · 11 december 2026 mauritius pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/mauritius-pure-veg-shopping-things-to-do">ಮಾರಿಷಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>10 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಆದರೆ ದ್ವೀಪದ ಯಾವ ಭಾಗದಲ್ಲಿ ಉಳಿಯುತ್ತೀರಿ ಎಂಬುದು ಮುಖ್ಯ — ಪಶ್ಚಿಮ ಕರಾವಳಿಯಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೂ ಇಲ್ಲ. ಎಲ್ಲಿ ಉಳಿಯಬೇಕು ಎಂಬ ಆಯ್ಕೆ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/mauritius-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="south africa: pure veg food, shopping &amp; things to do for indians 14 verified pure-veg listings across durban, johannesburg and cape town — safari jain reality, shopping, and the 12 best things to do. food · 11 december 2026 south africa pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/south-africa-pure-veg-shopping-things-to-do">ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಡರ್ಬನ್, ಜೊಹಾನ್ಸ್‌ಬರ್ಗ್ ಮತ್ತು ಕೇಪ್ ಟೌನ್‌ನಲ್ಲಿ 14 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಆಯ್ಕೆಗಳು — ಸಫಾರಿಯಲ್ಲಿ ಜೈನ ಊಟದ ನಿಜ ಸ್ಥಿತಿ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/south-africa-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="kenya: pure veg food, shopping &amp; things to do for indians 9 verified pure-veg brands in nairobi and mombasa with baps no-onion/garlic anchors — safari fees, shopping, and 12 things to do. food · 11 december 2026 kenya pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/kenya-pure-veg-shopping-things-to-do">ಕೀನ್ಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ನೈರೋಬಿ ಮತ್ತು ಮೊಂಬಾಸಾದಲ್ಲಿ 9 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಬ್ರ್ಯಾಂಡ್‌ಗಳು, ಈರುಳ್ಳಿ/ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲದ BAPS ನ ನಂಬಬಹುದಾದ ಆಯ್ಕೆಗಳೊಂದಿಗೆ — ಸಫಾರಿ ಶುಲ್ಕ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/kenya-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="greece: pure veg food, shopping &amp; things to do for indians 14 verified vegan kitchens, athens-led — santorini and corfu honestly have none. shopping and the 12 best things to do. food · 11 december 2026 greece pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/greece-pure-veg-shopping-things-to-do">ಗ್ರೀಸ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>14 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಹೆಚ್ಚಿನವು ಅಥೆನ್ಸ್‌ನಲ್ಲಿ — ಸ್ಯಾಂಟೊರಿನಿ ಮತ್ತು ಕಾರ್ಫುವಿನಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೂ ಇಲ್ಲ. ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/greece-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="georgia: pure veg food, shopping &amp; things to do for indians 7 verified pure-veg kitchens in tbilisi and batumi, jain on request at livin cafe — kutaisi and kazbegi honestly have none. food · 11 december 2026 georgia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/georgia-pure-veg-shopping-things-to-do">ಜಾರ್ಜಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಟಿಬಿಲಿಸಿ ಮತ್ತು ಬಟುಮಿಯಲ್ಲಿ 7 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, Livin Cafe ನಲ್ಲಿ ಕೇಳಿದರೆ ಜೈನ ಊಟ — ಕುಟೈಸಿ ಮತ್ತು ಕಜ್ಬೆಗಿಯಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೂ ಇಲ್ಲ.</p>
 <p><a href="/kn/read/georgia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="armenia: pure veg food, shopping &amp; things to do for indians honest yerevan-only guide: 3 verified vegan kitchens, all in the capital — survival plan, shopping, and the 12 best things to do. food · 11 december 2026 armenia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/armenia-pure-veg-shopping-things-to-do">ಅರ್ಮೇನಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಯೆರೆವಾನ್‌ಗೆ ಮಾತ್ರ ಸೀಮಿತವಾದ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: 3 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಎಲ್ಲವೂ ರಾಜಧಾನಿಯಲ್ಲೇ — ಸರ್ವೈವಲ್ ಪ್ಲಾನ್, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/armenia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="egypt: pure veg food, shopping &amp; things to do for indians honest cairo-only guide: 1 full-menu vegan restaurant plus koshary houses — luxor and aswan have none verified. survival plan inside. food · 11 december 2026 egypt pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/egypt-pure-veg-shopping-things-to-do">ಈಜಿಪ್ಟ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಕೈರೋಗೆ ಮಾತ್ರ ಸೀಮಿತವಾದ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: ಪೂರ್ಣ ಮೆನು ಇರುವ 1 ವೀಗನ್ ರೆಸ್ಟೋರೆಂಟ್ ಮತ್ತು ಕೊಶರಿ ಅಂಗಡಿಗಳು — ಲಕ್ಸರ್ ಮತ್ತು ಅಸ್ವಾನ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿದ ಜಾಗ ಒಂದೂ ಇಲ್ಲ. ಒಳಗೆ ಸರ್ವೈವಲ್ ಪ್ಲಾನ್ ಇದೆ.</p>
 <p><a href="/kn/read/egypt-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="morocco: pure veg food, shopping &amp; things to do for indians honest city-by-city guide: 5 verified vegan names — fes, rabat and chefchaouen have none. souks, survival plan, 12 things to do. food · 11 december 2026 morocco pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/morocco-pure-veg-shopping-things-to-do">ಮೊರಾಕೊ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ನಗರದಿಂದ ನಗರಕ್ಕೆ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: 5 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ಹೆಸರುಗಳು — ಫೆಸ್, ರಬಾತ್ ಮತ್ತು ಶೆಫ್‌ಶಾವೆನ್‌ನಲ್ಲಿ ಒಂದೂ ಇಲ್ಲ. ಸೂಕ್ ಮಾರುಕಟ್ಟೆಗಳು, ಸರ್ವೈವಲ್ ಪ್ಲಾನ್, ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/morocco-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="china: pure veg food, shopping &amp; things to do for indians 22 verified pure-veg places across guangzhou, shanghai, beijing, chengdu and xi'an — jain anchors in guangzhou, alipay setup before you fly, shopping and the 12 best things to do. food · 11 december 2026 china pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/china-pure-veg-shopping-things-to-do">ಚೀನಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಗುವಾಂಗ್‌ಝೌ, ಶಾಂಘೈ, ಬೀಜಿಂಗ್, ಚೆಂಗ್ಡು ಮತ್ತು ಶಿಯಾನ್‌ನಲ್ಲಿ 22 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಗುವಾಂಗ್‌ಝೌನಲ್ಲಿ ನಂಬಬಹುದಾದ ಜೈನ ಆಯ್ಕೆಗಳು, ವಿಮಾನ ಹತ್ತುವ ಮೊದಲೇ Alipay ಸೆಟಪ್, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/china-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="hong kong: pure veg food, shopping &amp; things to do for indians 11 verified pure-veg kitchens with jain menus in tsim sha tsui — plus gold shopping, the octopus card, and the 12 best things to do. food · 11 december 2026 hong kong pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/hong-kong-pure-veg-shopping-things-to-do">ಹಾಂಗ್ ಕಾಂಗ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಸಿಮ್ ಶಾ ಸುಯಿಯಲ್ಲಿ ಜೈನ ಮೆನು ಇರುವ 11 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಜೊತೆಗೆ ಚಿನ್ನದ ಶಾಪಿಂಗ್, Octopus ಕಾರ್ಡ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/hong-kong-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="australia: pure veg food, shopping &amp; things to do for indians 23 verified pure-veg kitchens across sydney, melbourne, brisbane and perth — plus opal traps, strict biosecurity rules, and the 12 best things to do. food · 11 december 2026 australia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/australia-pure-veg-shopping-things-to-do">ಆಸ್ಟ್ರೇಲಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಸಿಡ್ನಿ, ಮೆಲ್ಬರ್ನ್, ಬ್ರಿಸ್ಬೇನ್ ಮತ್ತು ಪರ್ತ್‌ನಲ್ಲಿ 23 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಜೊತೆಗೆ ಓಪಲ್ ಖರೀದಿಯ ಮೋಸಗಳು, ಕಟ್ಟುನಿಟ್ಟಾದ ಬಯೋಸೆಕ್ಯುರಿಟಿ ನಿಯಮಗಳು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/australia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="new zealand: pure veg food, shopping &amp; things to do for indians 22 verified pure-veg places in auckland, wellington and christchurch — queenstown honestly has just one. manuka honey, pounamu, and the 12 best things to do. food · 11 december 2026 new zealand pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/new-zealand-pure-veg-shopping-things-to-do">ನ್ಯೂಜಿಲೆಂಡ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಆಕ್ಲೆಂಡ್, ವೆಲ್ಲಿಂಗ್ಟನ್ ಮತ್ತು ಕ್ರೈಸ್ಟ್‌ಚರ್ಚ್‌ನಲ್ಲಿ 22 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಕ್ವೀನ್ಸ್‌ಟೌನ್‌ನಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೇ ಒಂದು. ಮನುಕಾ ಜೇನು, ಪೌನಮು ಕಲ್ಲು, ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/new-zealand-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="russia: pure veg food, shopping &amp; things to do for indians 12 verified pure-veg kitchens in moscow and st petersburg with jain anchors — read the travel warnings and cash-only money rules first, plus shopping and 12 things to do. food · 11 december 2026 russia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/russia-pure-veg-shopping-things-to-do">ರಷ್ಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಮಾಸ್ಕೋ ಮತ್ತು ಸೇಂಟ್ ಪೀಟರ್ಸ್‌ಬರ್ಗ್‌ನಲ್ಲಿ ನಂಬಬಹುದಾದ ಜೈನ ಆಯ್ಕೆಗಳೊಂದಿಗೆ 12 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಮೊದಲು ಪ್ರಯಾಣ ಎಚ್ಚರಿಕೆಗಳು ಮತ್ತು ನಗದು ಮಾತ್ರ ನಡೆಯುವ ಹಣದ ನಿಯಮಗಳನ್ನು ಓದಿ, ಜೊತೆಗೆ ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ 12 ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/russia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="kazakhstan: pure veg food, shopping &amp; things to do for indians almaty-led pure-veg guide: sattvic govinda's, jain food at pakwaan, and astana honestly has just one verified place. shopping and the 12 best things to do. food · 11 december 2026 kazakhstan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/kazakhstan-pure-veg-shopping-things-to-do">ಕಜಕಿಸ್ತಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಅಲ್ಮಾಟಿ ಕೇಂದ್ರಿತ ಪ್ಯೂರ್ ವೆಜ್ ಮಾರ್ಗದರ್ಶಿ: ಸಾತ್ವಿಕ Govinda's, Pakwaan ನಲ್ಲಿ ಜೈನ ಆಹಾರ, ಮತ್ತು ಅಸ್ತಾನಾದಲ್ಲಿ ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಪರಿಶೀಲಿಸಿದ ಜಾಗ ಒಂದೇ ಒಂದು. ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/kazakhstan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="azerbaijan: pure veg food, shopping &amp; things to do for indians honest hard-country guide: only 2 strict pure-veg kitchens in baku and none verified outside it — survival plan, shopping, and the 12 best things to do. food · 11 december 2026 azerbaijan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/azerbaijan-pure-veg-shopping-things-to-do">ಅಜರ್‌ಬೈಜಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಪ್ಯೂರ್ ವೆಜ್‌ಗೆ ಕಷ್ಟದ ದೇಶದ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: ಬಾಕುವಿನಲ್ಲಿ ಕೇವಲ 2 ಕಟ್ಟುನಿಟ್ಟಾದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಅದರ ಹೊರಗೆ ಪರಿಶೀಲಿಸಿದ್ದು ಒಂದೂ ಇಲ್ಲ — ಸರ್ವೈವಲ್ ಪ್ಲಾನ್, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/azerbaijan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="uzbekistan: pure veg food, shopping &amp; things to do for indians honest hard-country guide: tashkent has 2 strict pure-veg kitchens, bukhara and khiva none — survival plan, shopping, and the 12 best things to do. food · 11 december 2026 uzbekistan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/uzbekistan-pure-veg-shopping-things-to-do">ಉಜ್ಬೇಕಿಸ್ತಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಪ್ಯೂರ್ ವೆಜ್‌ಗೆ ಕಷ್ಟದ ದೇಶದ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದರ್ಶಿ: ತಾಷ್ಕೆಂಟ್‌ನಲ್ಲಿ 2 ಕಟ್ಟುನಿಟ್ಟಾದ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಬುಖಾರಾ ಮತ್ತು ಖಿವಾದಲ್ಲಿ ಒಂದೂ ಇಲ್ಲ — ಸರ್ವೈವಲ್ ಪ್ಲಾನ್, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/uzbekistan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="kuwait: pure veg food, shopping &amp; things to do for indians 10 verified pure-veg places across kuwait city, salmiya and fahaheel, plus a fully vegan diner — where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 kuwait pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/kuwait-pure-veg-shopping-things-to-do">ಕುವೈತ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಕುವೈತ್ ಸಿಟಿ, ಸಾಲ್ಮಿಯಾ ಮತ್ತು ಫಹಾಹೀಲ್‌ನಲ್ಲಿ 10 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಜೊತೆಗೆ ಸಂಪೂರ್ಣ ವೀಗನ್ ಡೈನರ್ ಒಂದು — ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/kuwait-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="turkey: pure veg food, shopping &amp; things to do for indians 11 verified vegan places in istanbul and antalya — plus the honest cappadocia note, where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 turkey pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/turkey-pure-veg-shopping-things-to-do">ಟರ್ಕಿ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಇಸ್ತಾಂಬುಲ್ ಮತ್ತು ಅಂಟಾಲ್ಯಾದಲ್ಲಿ 11 ಪರಿಶೀಲಿಸಿದ ವೀಗನ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಕಪಡೋಸಿಯಾ ಬಗ್ಗೆ ಪ್ರಾಮಾಣಿಕ ಟಿಪ್ಪಣಿ, ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/turkey-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jordan: pure veg food, shopping &amp; things to do for indians 5 verified pure-veg places in amman and aqaba, plus a stay-only lodge in dana — and the honest petra note, where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 jordan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jordan-pure-veg-shopping-things-to-do">ಜೋರ್ಡಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಅಮ್ಮಾನ್ ಮತ್ತು ಅಕಾಬಾದಲ್ಲಿ 5 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಜೊತೆಗೆ ದಾನಾದಲ್ಲಿ ಅಲ್ಲೇ ಉಳಿಯುವವರಿಗೆ ಮಾತ್ರ ಇರುವ ಒಂದು ಲಾಡ್ಜ್ — ಪೆಟ್ರಾ ಬಗ್ಗೆ ಪ್ರಾಮಾಣಿಕ ಟಿಪ್ಪಣಿ, ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/jordan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="bahrain: pure veg food, shopping &amp; things to do for indians 16 verified pure-veg places across manama and riffa — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 bahrain pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/bahrain-pure-veg-shopping-things-to-do">ಬಹ್ರೇನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಮನಾಮಾ ಮತ್ತು ರಿಫಾದಲ್ಲಿ 16 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/bahrain-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="saudi arabia: pure veg food, shopping &amp; things to do for indians 8 verified pure-veg places in riyadh, jeddah and dammam, plus the one meat-free snack shop found in makkah — shopping, what to buy, and the 12 best things to do. food · 11 december 2026 saudi arabia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/saudi-arabia-pure-veg-shopping-things-to-do">ಸೌದಿ ಅರೇಬಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ರಿಯಾದ್, ಜೆದ್ದಾ ಮತ್ತು ದಮ್ಮಾಮ್‌ನಲ್ಲಿ 8 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಜೊತೆಗೆ ಮಕ್ಕಾದಲ್ಲಿ ಸಿಕ್ಕ ಮಾಂಸರಹಿತ ಏಕೈಕ ಸ್ನ್ಯಾಕ್ ಅಂಗಡಿ — ಶಾಪಿಂಗ್, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/saudi-arabia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="oman: pure veg food, shopping &amp; things to do for indians 12 verified pure-veg places in muscat and salalah, including govinda'ss, the sattvic no-onion no-garlic kitchen — plus shopping and the 12 best things to do. food · 11 december 2026 oman pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/oman-pure-veg-shopping-things-to-do">ಒಮಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಮಸ್ಕತ್ ಮತ್ತು ಸಲಾಲಾದಲ್ಲಿ 12 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು, ಈರುಳ್ಳಿ-ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲದ ಸಾತ್ವಿಕ ಅಡುಗೆಯ Govinda'ss ಸೇರಿ — ಜೊತೆಗೆ ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/oman-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="qatar: pure veg food, shopping &amp; things to do for indians 7 verified pure-veg names across doha, al wakra and al khor — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 qatar pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/qatar-pure-veg-shopping-things-to-do">ಕತಾರ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ದೋಹಾ, ಅಲ್ ವಕ್ರಾ ಮತ್ತು ಅಲ್ ಖೋರ್‌ನಲ್ಲಿ 7 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಹೆಸರುಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/qatar-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="south korea: pure veg food, shopping &amp; things to do for indians 12 verified pure-veg places in seoul and busan, temple food included — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 south korea pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/south-korea-pure-veg-shopping-things-to-do">ದಕ್ಷಿಣ ಕೊರಿಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಸಿಯೋಲ್ ಮತ್ತು ಬುಸಾನ್‌ನಲ್ಲಿ ದೇವಾಲಯದ ಊಟವೂ ಸೇರಿ 12 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/south-korea-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="japan: pure veg food, shopping &amp; things to do for indians 18 verified pure-veg places across tokyo, kyoto and osaka, shojin temple food included — plus shopping, what to buy, and the 12 best things to do. food · 11 december 2026 japan pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/japan-pure-veg-shopping-things-to-do">ಜಪಾನ್: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಟೋಕಿಯೋ, ಕ್ಯೋಟೋ ಮತ್ತು ಒಸಾಕಾದಲ್ಲಿ ಶೋಜಿನ್ ದೇವಾಲಯದ ಊಟವೂ ಸೇರಿ 18 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಶಾಪಿಂಗ್, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/japan-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="nepal: pure veg food, shopping &amp; things to do for indians 10 verified pure-veg places across kathmandu and pokhara (nine core, plus rajwadi), jain on request — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 nepal pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/nepal-pure-veg-shopping-things-to-do">ನೇಪಾಳ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಕಠ್ಮಂಡು ಮತ್ತು ಪೋಖರಾದಲ್ಲಿ 10 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು (ಮುಖ್ಯವಾದ ಒಂಬತ್ತು, ಜೊತೆಗೆ Rajwadi), ಕೇಳಿದರೆ ಜೈನ ಊಟ — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/nepal-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="indonesia: pure veg food, shopping &amp; things to do for indians 21 verified pure-veg places across ubud, seminyak, canggu, uluwatu, benoa, kintamani and jakarta — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 indonesia pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/indonesia-pure-veg-shopping-things-to-do">ಇಂಡೋನೇಷ್ಯಾ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಉಬುದ್, ಸೆಮಿನ್ಯಾಕ್, ಚಾಂಗು, ಉಲುವಾಟು, ಬೆನೋವಾ, ಕಿಂತಾಮಣಿ ಮತ್ತು ಜಕಾರ್ತಾದಲ್ಲಿ 21 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/indonesia-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="vietnam: pure veg food, shopping &amp; things to do for indians 25 verified pure-veg places across hanoi, ho chi minh city, da nang and hoi an — plus where to shop, what to buy, and the 12 best things to do. food · 11 december 2026 vietnam pure veg shopping things to do">
 <p class="meta">ಆಹಾರ · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/vietnam-pure-veg-shopping-things-to-do">ವಿಯೆಟ್ನಾಂ: ಭಾರತೀಯರಿಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ, ಶಾಪಿಂಗ್ ಮತ್ತು ಮಾಡಬೇಕಾದ ಚಟುವಟಿಕೆಗಳು</a></h3>
 <p>ಹನೋಯ್, ಹೋ ಚಿ ಮಿನ್ ಸಿಟಿ, ಡಾ ನಾಂಗ್ ಮತ್ತು ಹೊಯ್ ಆನ್‌ನಲ್ಲಿ 25 ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಜಾಗಗಳು — ಜೊತೆಗೆ ಎಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡಬೇಕು, ಏನು ಖರೀದಿಸಬೇಕು ಮತ್ತು ಮಾಡಲೇಬೇಕಾದ 12 ಅತ್ಯುತ್ತಮ ಚಟುವಟಿಕೆಗಳು.</p>
 <p><a href="/kn/read/vietnam-pure-veg-shopping-things-to-do">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="singapore and malaysia combined: 7-day family itinerary with budget four days in singapore, three in kuala lumpur, one bus ride between them — with flights, visas, hotels and tickets in rupees. about ₹3.1 lakh for a family of 4. itineraries · 11 december 2026 singapore and malaysia combined 7 day family itinerary">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 11 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/singapore-and-malaysia-combined-7-day-family-itinerary">ಸಿಂಗಾಪುರ ಮತ್ತು ಮಲೇಷ್ಯಾ ಒಟ್ಟಿಗೆ: ಬಜೆಟ್ ಸಹಿತ 7 ದಿನಗಳ ಕುಟುಂಬ ಪ್ರವಾಸ ಯೋಜನೆ</a></h3>
 <p>ಸಿಂಗಾಪುರದಲ್ಲಿ ನಾಲ್ಕು ದಿನ, ಕೌಲಾಲಂಪುರದಲ್ಲಿ ಮೂರು ದಿನ, ನಡುವೆ ಒಂದು ಬಸ್ ಪ್ರಯಾಣ — ವಿಮಾನ, ವೀಸಾ, ಹೋಟೆಲ್ ಮತ್ತು ಟಿಕೆಟ್‌ಗಳ ಖರ್ಚು ರೂಪಾಯಿಗಳಲ್ಲಿ. 4 ಜನರ ಕುಟುಂಬಕ್ಕೆ ಸುಮಾರು ₹3.1 ಲಕ್ಷ.</p>
 <p><a href="/kn/read/singapore-and-malaysia-combined-7-day-family-itinerary">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="pure veg food in sri lanka: where to eat all over the island pure-veg restaurants from colombo to jaffna — 32 verified places, the one jain-by-default kitchen in kandy, and the honest gaps in bentota and polonnaruwa. food · 10 december 2026 pure veg food in sri lanka">
 <p class="meta">ಆಹಾರ · 10 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/pure-veg-food-in-sri-lanka">ಶ್ರೀಲಂಕಾದಲ್ಲಿ ಪ್ಯೂರ್ ವೆಜ್ ಊಟ: ದ್ವೀಪದಾದ್ಯಂತ ಎಲ್ಲಿ ತಿನ್ನಬೇಕು</a></h3>
 <p>ಕೊಲಂಬೊದಿಂದ ಜಾಫ್ನಾವರೆಗೆ ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — 32 ಪರಿಶೀಲಿಸಿದ ಜಾಗಗಳು, ಕ್ಯಾಂಡಿಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿಯೇ ಜೈನ ಅಡುಗೆ ಮಾಡುವ ಏಕೈಕ ರೆಸ್ಟೋರೆಂಟ್, ಮತ್ತು ಬೆಂಟೋಟಾ ಹಾಗೂ ಪೊಲೊನ್ನರುವಾದಲ್ಲಿರುವ ಕೊರತೆಗಳ ಪ್ರಾಮಾಣಿಕ ಮಾಹಿತಿ.</p>
 <p><a href="/kn/read/pure-veg-food-in-sri-lanka">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in colombo: where to eat pure-veg and jain-friendly restaurants in colombo, from wellawatte to pettah — what to ask for, and what a meal costs in rupees. jain food · 10 december 2026 jain food in colombo">
 <p class="meta">ಜೈನ ಆಹಾರ · 10 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jain-food-in-colombo">ಕೊಲಂಬೊದಲ್ಲಿ ಜೈನ ಆಹಾರ: ಎಲ್ಲಿ ತಿನ್ನಬೇಕು</a></h3>
 <p>ಕೊಲಂಬೊದಲ್ಲಿ ವೆಲ್ಲವತ್ತೆಯಿಂದ ಪೆಟ್ಟಾವರೆಗೆ ಪ್ಯೂರ್ ವೆಜ್ ಮತ್ತು ಜೈನರಿಗೆ ಹೊಂದುವ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಏನು ಕೇಳಬೇಕು, ಮತ್ತು ಒಂದು ಊಟಕ್ಕೆ ರೂಪಾಯಿಗಳಲ್ಲಿ ಎಷ್ಟು ಖರ್ಚು.</p>
 <p><a href="/kn/read/jain-food-in-colombo">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="dubai trip cost from chennai for a family of 4 a 5-day dubai trip for a family of 4 costs about ₹2.73 lakh in december, flights included — and about ₹2.31 lakh in february. every line in rupees. flights &amp; money · 9 december 2026 dubai trip cost from chennai family of 4">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 9 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/dubai-trip-cost-from-chennai-family-of-4">ಚೆನ್ನೈನಿಂದ 4 ಜನರ ಕುಟುಂಬಕ್ಕೆ ದುಬೈ ಪ್ರವಾಸದ ಖರ್ಚು</a></h3>
 <p>4 ಜನರ ಕುಟುಂಬಕ್ಕೆ 5 ದಿನಗಳ ದುಬೈ ಪ್ರವಾಸಕ್ಕೆ ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ವಿಮಾನ ಸೇರಿ ಸುಮಾರು ₹2.73 ಲಕ್ಷ ಆಗುತ್ತದೆ — ಫೆಬ್ರವರಿಯಲ್ಲಿ ಸುಮಾರು ₹2.31 ಲಕ್ಷ. ಪ್ರತಿಯೊಂದು ಖರ್ಚೂ ರೂಪಾಯಿಗಳಲ್ಲಿ.</p>
 <p><a href="/kn/read/dubai-trip-cost-from-chennai-family-of-4">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="dubai transit visa for indians: do you need one? only if you leave the airport. the 48-hour visa is about ₹927 via emirates — when you need one, how to apply, and the 96-hour option. visa &amp; entry · 8 december 2026 dubai transit visa for indians do you need one">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 8 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/dubai-transit-visa-for-indians-do-you-need-one">ಭಾರತೀಯರಿಗೆ ದುಬೈ ಟ್ರಾನ್ಸಿಟ್ ವೀಸಾ: ನಿಮಗೆ ಬೇಕೇ?</a></h3>
 <p>ನೀವು ಏರ್‌ಪೋರ್ಟ್‌ನಿಂದ ಹೊರಗೆ ಹೋದರೆ ಮಾತ್ರ. Emirates ಮೂಲಕ 48 ಗಂಟೆಗಳ ವೀಸಾಗೆ ಸುಮಾರು ₹927 — ಯಾವಾಗ ಬೇಕು, ಹೇಗೆ ಅರ್ಜಿ ಹಾಕಬೇಕು, ಮತ್ತು 96 ಗಂಟೆಗಳ ಆಯ್ಕೆ.</p>
 <p><a href="/kn/read/dubai-transit-visa-for-indians-do-you-need-one">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Pilgrimage">
+<article class="article-card" data-cat="Pilgrimage" data-q="tirumala with kids: what to carry kids under 12 go free, babies under 1 get supadam darshan, and phones stay in lockers — the full packing list for darshan day, plus the 20–21 december warning. pilgrimage · 5 december 2026 tirumala with kids what to carry">
 <p class="meta">ತೀರ್ಥಯಾತ್ರೆ · 5 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/tirumala-with-kids-what-to-carry">ಮಕ್ಕಳೊಂದಿಗೆ ತಿರುಮಲ: ಏನೇನು ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕು</a></h3>
 <p>12 ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗೆ ಉಚಿತ, 1 ವರ್ಷದೊಳಗಿನ ಶಿಶುಗಳಿಗೆ ಸುಪದಂ ದರ್ಶನ, ಮತ್ತು ಫೋನ್‌ಗಳು ಲಾಕರ್‌ನಲ್ಲೇ ಇರಬೇಕು — ದರ್ಶನದ ದಿನಕ್ಕೆ ಪೂರ್ತಿ ಪ್ಯಾಕಿಂಗ್ ಪಟ್ಟಿ, ಜೊತೆಗೆ 20–21 ಡಿಸೆಂಬರ್‌ನ ಎಚ್ಚರಿಕೆ.</p>
 <p><a href="/kn/read/tirumala-with-kids-what-to-carry">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="singapore with toddlers: 4-day easy itinerary a slow 4-day singapore plan for toddlers — one paid attraction a day, free mrt for little ones, and the full trip cost in rupees. itineraries · 4 december 2026 singapore with toddlers 4 day easy itinerary">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 4 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/singapore-with-toddlers-4-day-easy-itinerary">ಪುಟ್ಟ ಮಕ್ಕಳೊಂದಿಗೆ ಸಿಂಗಾಪುರ: 4 ದಿನಗಳ ಸುಲಭ ಪ್ರವಾಸ ಯೋಜನೆ</a></h3>
 <p>ಪುಟ್ಟ ಮಕ್ಕಳಿಗಾಗಿ ನಿಧಾನಗತಿಯ 4 ದಿನಗಳ ಸಿಂಗಾಪುರ ಯೋಜನೆ — ದಿನಕ್ಕೆ ಟಿಕೆಟ್ ಇರುವ ಒಂದೇ ಆಕರ್ಷಣೆ, ಚಿಕ್ಕ ಮಕ್ಕಳಿಗೆ ಉಚಿತ MRT, ಮತ್ತು ಪೂರ್ತಿ ಪ್ರವಾಸದ ಖರ್ಚು ರೂಪಾಯಿಗಳಲ್ಲಿ.</p>
 <p><a href="/kn/read/singapore-with-toddlers-4-day-easy-itinerary">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in kuala lumpur: where to eat seven verified pure-veg and jain-friendly restaurants in kuala lumpur, from brickfields to bangsar — what to ask for, and what a meal costs in rupees. jain food · 3 december 2026 jain food in kuala lumpur">
 <p class="meta">ಜೈನ ಆಹಾರ · 3 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jain-food-in-kuala-lumpur">ಕೌಲಾಲಂಪುರದಲ್ಲಿ ಜೈನ ಆಹಾರ: ಎಲ್ಲಿ ತಿನ್ನಬೇಕು</a></h3>
 <p>ಕೌಲಾಲಂಪುರದಲ್ಲಿ ಬ್ರಿಕ್‌ಫೀಲ್ಡ್ಸ್‌ನಿಂದ ಬಾಂಗ್ಸಾರ್‌ವರೆಗೆ ಏಳು ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಮತ್ತು ಜೈನರಿಗೆ ಹೊಂದುವ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಏನು ಕೇಳಬೇಕು, ಮತ್ತು ಒಂದು ಊಟಕ್ಕೆ ರೂಪಾಯಿಗಳಲ್ಲಿ ಎಷ್ಟು ಖರ್ಚು.</p>
 <p><a href="/kn/read/jain-food-in-kuala-lumpur">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="upi in dubai: where it works for indian travellers upi works in dubai at dubai duty free, lulu hypermarket and thousands of shops — switch it on before you fly, and still carry a card for the metro and taxis. flights &amp; money · 2 december 2026 upi in dubai where it works for indian travellers">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 2 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/upi-in-dubai-where-it-works-for-indian-travellers">ದುಬೈನಲ್ಲಿ UPI: ಭಾರತೀಯ ಪ್ರವಾಸಿಗರಿಗೆ ಎಲ್ಲಿ ನಡೆಯುತ್ತದೆ</a></h3>
 <p>ದುಬೈನಲ್ಲಿ Dubai Duty Free, LuLu Hypermarket ಮತ್ತು ಸಾವಿರಾರು ಅಂಗಡಿಗಳಲ್ಲಿ UPI ನಡೆಯುತ್ತದೆ — ಹೊರಡುವ ಮೊದಲೇ ಅದನ್ನು ಆನ್ ಮಾಡಿ, ಆದರೂ ಮೆಟ್ರೋ ಮತ್ತು ಟ್ಯಾಕ್ಸಿಗಳಿಗಾಗಿ ಒಂದು ಕಾರ್ಡ್ ಇಟ್ಟುಕೊಳ್ಳಿ.</p>
 <p><a href="/kn/read/upi-in-dubai-where-it-works-for-indian-travellers">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="malaysia visa photo requirements for indians: size, rules and mistakes to avoid applications open 1 december 2026 — the photo must be 35 × 50 mm on a plain white background, and a wrong one can cost you the ₹3,500 fee. visa &amp; entry · 1 december 2026 malaysia visa photo requirements for indians">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 1 ಡಿಸೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/malaysia-visa-photo-requirements-for-indians">ಭಾರತೀಯರಿಗೆ ಮಲೇಷ್ಯಾ ವೀಸಾ ಫೋಟೋ ನಿಯಮಗಳು: ಅಳತೆ, ನಿಯಮಗಳು ಮತ್ತು ತಪ್ಪಿಸಬೇಕಾದ ತಪ್ಪುಗಳು</a></h3>
 <p>ಅರ್ಜಿಗಳು 1 ಡಿಸೆಂಬರ್ 2026 ರಿಂದ ಆರಂಭ — ಫೋಟೋ ಸಾದಾ ಬಿಳಿ ಹಿನ್ನೆಲೆಯಲ್ಲಿ 35 × 50 mm ಇರಬೇಕು, ತಪ್ಪಾದ ಫೋಟೋದಿಂದ ₹3,500 ಶುಲ್ಕ ವ್ಯರ್ಥವಾಗಬಹುದು.</p>
 <p><a href="/kn/read/malaysia-visa-photo-requirements-for-indians">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit sri lanka from chennai december to march is the best time for the south and west coasts — february is driest. the east coast is best may to september, and the eta is free for indians. when to go · 30 november 2026 best time to visit sri lanka from chennai">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 30 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-sri-lanka-from-chennai">ಚೆನ್ನೈನಿಂದ ಶ್ರೀಲಂಕಾಗೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ದಕ್ಷಿಣ ಮತ್ತು ಪಶ್ಚಿಮ ಕರಾವಳಿಗೆ ಡಿಸೆಂಬರ್‌ನಿಂದ ಮಾರ್ಚ್ ಉತ್ತಮ ಸಮಯ — ಫೆಬ್ರವರಿಯಲ್ಲಿ ಮಳೆ ಅತ್ಯಂತ ಕಡಿಮೆ. ಪೂರ್ವ ಕರಾವಳಿಗೆ ಮೇ ಯಿಂದ ಸೆಪ್ಟೆಂಬರ್ ಉತ್ತಮ, ಮತ್ತು ಭಾರತೀಯರಿಗೆ ETA ಉಚಿತ.</p>
 <p><a href="/kn/read/best-time-to-visit-sri-lanka-from-chennai">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Tips">
+<article class="article-card" data-cat="Tips" data-q="first international trip from chennai: documents checklist first trip abroad from chennai? passport, visa, arrival cards, forex and tickets — the documents checklist, checked 29 november 2026. tips · 29 november 2026 first international trip from chennai documents checklist">
 <p class="meta">ಸಲಹೆಗಳು · 29 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/first-international-trip-from-chennai-documents-checklist">ಚೆನ್ನೈನಿಂದ ಮೊದಲ ವಿದೇಶ ಪ್ರವಾಸ: ದಾಖಲೆಗಳ ಚೆಕ್‌ಲಿಸ್ಟ್</a></h3>
 <p>ಚೆನ್ನೈನಿಂದ ಮೊದಲ ಬಾರಿ ವಿದೇಶಕ್ಕೆ ಹೋಗುತ್ತಿದ್ದೀರಾ? ಪಾಸ್‌ಪೋರ್ಟ್, ವೀಸಾ, ಅರೈವಲ್ ಕಾರ್ಡ್, ಫಾರೆಕ್ಸ್ ಮತ್ತು ಟಿಕೆಟ್‌ಗಳು — ದಾಖಲೆಗಳ ಚೆಕ್‌ಲಿಸ್ಟ್, 29 ನವೆಂಬರ್ 2026 ರಂದು ಪರಿಶೀಲಿಸಲಾಗಿದೆ.</p>
 <p><a href="/kn/read/first-international-trip-from-chennai-documents-checklist">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Pilgrimage">
+<article class="article-card" data-cat="Pilgrimage" data-q="tirumala with parents: senior citizen darshan steps free darshan for parents aged 65+: the 3 pm slot, how to book it online, the documents to carry, and the ₹300 backup if the quota is full. pilgrimage · 28 november 2026 tirumala with parents senior citizen darshan steps">
 <p class="meta">ತೀರ್ಥಯಾತ್ರೆ · 28 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/tirumala-with-parents-senior-citizen-darshan-steps">ತಂದೆ-ತಾಯಿಯೊಂದಿಗೆ ತಿರುಮಲ: ಹಿರಿಯ ನಾಗರಿಕರ ದರ್ಶನದ ಹಂತಗಳು</a></h3>
 <p>65+ ವಯಸ್ಸಿನ ತಂದೆ-ತಾಯಿಗೆ ಉಚಿತ ದರ್ಶನ: ಮಧ್ಯಾಹ್ನ 3 ಗಂಟೆಯ ಸ್ಲಾಟ್, ಅದನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಬುಕ್ ಮಾಡುವುದು ಹೇಗೆ, ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕಾದ ದಾಖಲೆಗಳು, ಮತ್ತು ಕೋಟಾ ತುಂಬಿದ್ದರೆ ₹300 ರ ಬ್ಯಾಕಪ್ ಆಯ್ಕೆ.</p>
 <p><a href="/kn/read/tirumala-with-parents-senior-citizen-darshan-steps">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="dubai with parents: slow 5-day itinerary for seniors five slow days with elderly parents — burj khalifa, dubai frame, miracle garden, a desert camp without the dune bashing, and the full rupee budget. itineraries · 27 november 2026 dubai with parents slow 5 day itinerary seniors">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 27 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/dubai-with-parents-slow-5-day-itinerary-seniors">ತಂದೆ-ತಾಯಿಯೊಂದಿಗೆ ದುಬೈ: ಹಿರಿಯರಿಗಾಗಿ ನಿಧಾನಗತಿಯ 5 ದಿನಗಳ ಪ್ರವಾಸ ಯೋಜನೆ</a></h3>
 <p>ವಯಸ್ಸಾದ ತಂದೆ-ತಾಯಿಯೊಂದಿಗೆ ನಿಧಾನವಾಗಿ ಕಳೆಯುವ ಐದು ದಿನ — ಬುರ್ಜ್ ಖಲೀಫಾ, ದುಬೈ ಫ್ರೇಮ್, ಮಿರಾಕಲ್ ಗಾರ್ಡನ್, ಡ್ಯೂನ್ ಬ್ಯಾಷಿಂಗ್ ಇಲ್ಲದ ಮರುಭೂಮಿ ಕ್ಯಾಂಪ್, ಮತ್ತು ರೂಪಾಯಿಗಳಲ್ಲಿ ಪೂರ್ತಿ ಬಜೆಟ್.</p>
 <p><a href="/kn/read/dubai-with-parents-slow-5-day-itinerary-seniors">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in bangkok: pure veg restaurants seven verified pure-veg and jain-friendly restaurants in bangkok — sukhumvit, pratunam and pahurat — plus the jay phrase and the vjml flight meal. jain food · 26 november 2026 jain food in bangkok pure veg restaurants">
 <p class="meta">ಜೈನ ಆಹಾರ · 26 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jain-food-in-bangkok-pure-veg-restaurants">ಬ್ಯಾಂಕಾಕ್‌ನಲ್ಲಿ ಜೈನ ಆಹಾರ: ಪ್ಯೂರ್ ವೆಜ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು</a></h3>
 <p>ಬ್ಯಾಂಕಾಕ್‌ನಲ್ಲಿ ಏಳು ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಮತ್ತು ಜೈನರಿಗೆ ಹೊಂದುವ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಸುಖುಮ್ವಿಟ್, ಪ್ರಾತುನಾಮ್ ಮತ್ತು ಪಹುರತ್ — ಜೊತೆಗೆ ‘ಜೇ’ (jay) ಎಂಬ ಪದ ಮತ್ತು VJML ವಿಮಾನ ಊಟ.</p>
 <p><a href="/kn/read/jain-food-in-bangkok-pure-veg-restaurants">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="cheap domestic return flights india: 25 routes in the next 30 days direct return fares, next 30 days, seen 25 nov 2026: delhi–jaipur cheapest at ₹6,923, chennai–delhi dearest at ₹20,848. flights &amp; money · 25 november 2026 cheap domestic return flights india next 30 days">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 25 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/cheap-domestic-return-flights-india-next-30-days">ಭಾರತದಲ್ಲಿ ಅಗ್ಗದ ದೇಶೀಯ ರಿಟರ್ನ್ ವಿಮಾನಗಳು: ಮುಂದಿನ 30 ದಿನಗಳಲ್ಲಿ 25 ಮಾರ್ಗಗಳು</a></h3>
 <p>ನೇರ ರಿಟರ್ನ್ ದರಗಳು, ಮುಂದಿನ 30 ದಿನಗಳು, 25 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ್ದು: ದೆಹಲಿ–ಜೈಪುರ ಅತಿ ಅಗ್ಗ ₹6,923, ಚೆನ್ನೈ–ದೆಹಲಿ ಅತಿ ದುಬಾರಿ ₹20,848.</p>
 <p><a href="/kn/read/cheap-domestic-return-flights-india-next-30-days">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="cheap domestic flights india: 10 routes in the next 30 days direct domestic fares, next 30 days, seen 25 nov 2026: bengaluru–mumbai cheapest at ₹4,155, chennai–delhi dearest at ₹10,403. flights &amp; money · 25 november 2026 cheap domestic flights india next 30 days">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 25 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/cheap-domestic-flights-india-next-30-days">ಭಾರತದಲ್ಲಿ ಅಗ್ಗದ ದೇಶೀಯ ವಿಮಾನಗಳು: ಮುಂದಿನ 30 ದಿನಗಳಲ್ಲಿ 10 ಮಾರ್ಗಗಳು</a></h3>
 <p>ನೇರ ದೇಶೀಯ ದರಗಳು, ಮುಂದಿನ 30 ದಿನಗಳು, 25 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ್ದು: ಬೆಂಗಳೂರು–ಮುಂಬೈ ಅತಿ ಅಗ್ಗ ₹4,155, ಚೆನ್ನೈ–ದೆಹಲಿ ಅತಿ ದುಬಾರಿ ₹10,403.</p>
 <p><a href="/kn/read/cheap-domestic-flights-india-next-30-days">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="flights from india to uae price: 10 cities compared dubai one-way fares from 10 indian metros, seen 25 nov 2026: ahmedabad cheapest (₹11,899), kolkata dearest (₹20,149). december is the cheapest month. flights &amp; money · 25 november 2026 flights india to uae price all year">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 25 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/flights-india-to-uae-price-all-year">ಭಾರತದಿಂದ ಯುಎಇಗೆ ವಿಮಾನ ದರ: 10 ನಗರಗಳ ಹೋಲಿಕೆ</a></h3>
 <p>10 ಭಾರತೀಯ ಮಹಾನಗರಗಳಿಂದ ದುಬೈಗೆ ಒನ್-ವೇ ದರಗಳು, 25 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ್ದು: ಅಹಮದಾಬಾದ್ ಅತಿ ಅಗ್ಗ (₹11,899), ಕೋಲ್ಕತ್ತಾ ಅತಿ ದುಬಾರಿ (₹20,149). ಡಿಸೆಂಬರ್ ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳು.</p>
 <p><a href="/kn/read/flights-india-to-uae-price-all-year">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="how much cash to carry to thailand from india carry thb 40,000 in cash per family — the amount thai immigration can ask to see. upi does not work in thailand; use a forex card. flights &amp; money · 25 november 2026 how much cash to carry to thailand from india">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 25 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/how-much-cash-to-carry-to-thailand-from-india">ಭಾರತದಿಂದ ಥಾಯ್ಲೆಂಡ್‌ಗೆ ಎಷ್ಟು ನಗದು ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕು</a></h3>
 <p>ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ THB 40,000 ನಗದು ಇಟ್ಟುಕೊಳ್ಳಿ — ಥಾಯ್ ಇಮಿಗ್ರೇಷನ್ ತೋರಿಸಲು ಕೇಳಬಹುದಾದ ಮೊತ್ತ ಇದು. ಥಾಯ್ಲೆಂಡ್‌ನಲ್ಲಿ UPI ನಡೆಯುವುದಿಲ್ಲ; ಫಾರೆಕ್ಸ್ ಕಾರ್ಡ್ ಬಳಸಿ.</p>
 <p><a href="/kn/read/how-much-cash-to-carry-to-thailand-from-india">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in singapore: where to eat seven verified pure-veg and jain-friendly restaurants, from little india to holland village — what to ask for, and what a meal costs in rupees. jain food · 25 november 2026 jain food in singapore where to eat">
 <p class="meta">ಜೈನ ಆಹಾರ · 25 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jain-food-in-singapore-where-to-eat">ಸಿಂಗಾಪುರದಲ್ಲಿ ಜೈನ ಆಹಾರ: ಎಲ್ಲಿ ತಿನ್ನಬೇಕು</a></h3>
 <p>ಲಿಟಲ್ ಇಂಡಿಯಾದಿಂದ ಹಾಲೆಂಡ್ ವಿಲೇಜ್‌ವರೆಗೆ ಏಳು ಪರಿಶೀಲಿಸಿದ ಪ್ಯೂರ್ ವೆಜ್ ಮತ್ತು ಜೈನರಿಗೆ ಹೊಂದುವ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು — ಏನು ಕೇಳಬೇಕು, ಮತ್ತು ಒಂದು ಊಟಕ್ಕೆ ರೂಪಾಯಿಗಳಲ್ಲಿ ಎಷ್ಟು ಖರ್ಚು.</p>
 <p><a href="/kn/read/jain-food-in-singapore-where-to-eat">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="dubai in december with family: is it worth it? dubai in december with family: early december is cheap and festive, late december is peak prices. weather, dsf dates, fares and what to book early. when to go · 24 november 2026 dubai in december with family is it worth it">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/dubai-in-december-with-family-is-it-worth-it">ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಕುಟುಂಬದೊಂದಿಗೆ ದುಬೈ: ಹೋಗುವುದು ಸರಿಯೇ?</a></h3>
 <p>ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಕುಟುಂಬದೊಂದಿಗೆ ದುಬೈ: ಡಿಸೆಂಬರ್ ಆರಂಭದಲ್ಲಿ ಅಗ್ಗ ಮತ್ತು ಹಬ್ಬದ ವಾತಾವರಣ, ಡಿಸೆಂಬರ್ ಕೊನೆಯಲ್ಲಿ ಗರಿಷ್ಠ ದರಗಳು. ಹವಾಮಾನ, DSF ದಿನಾಂಕಗಳು, ವಿಮಾನ ದರಗಳು ಮತ್ತು ಮೊದಲೇ ಏನು ಬುಕ್ ಮಾಡಬೇಕು.</p>
 <p><a href="/kn/read/dubai-in-december-with-family-is-it-worth-it">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="vietnam e-visa for indians: how long it takes indian passport holders get no visa-free entry to vietnam. the e-visa costs usd 25 or usd 50, is valid 90 days, and takes 3 working days officially. visa &amp; entry · 24 november 2026 vietnam e visa for indians how long it takes">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/vietnam-e-visa-for-indians-how-long-it-takes">ಭಾರತೀಯರಿಗೆ ವಿಯೆಟ್ನಾಂ ಇ-ವೀಸಾ: ಎಷ್ಟು ದಿನ ಬೇಕು</a></h3>
 <p>ಭಾರತೀಯ ಪಾಸ್‌ಪೋರ್ಟ್ ಇರುವವರಿಗೆ ವಿಯೆಟ್ನಾಂಗೆ ವೀಸಾ-ಮುಕ್ತ ಪ್ರವೇಶ ಇಲ್ಲ. ಇ-ವೀಸಾ ಶುಲ್ಕ USD 25 ಅಥವಾ USD 50, 90 ದಿನ ಮಾನ್ಯ, ಮತ್ತು ಅಧಿಕೃತವಾಗಿ 3 ಕೆಲಸದ ದಿನಗಳು ಬೇಕು.</p>
 <p><a href="/kn/read/vietnam-e-visa-for-indians-how-long-it-takes">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit malaysia with parents january and february are the driest months for parents on the west coast. november is the month to avoid — and the visa changes on 1 january 2027. when to go · 24 november 2026 best time to visit malaysia with parents">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-malaysia-with-parents">ತಂದೆ-ತಾಯಿಯೊಂದಿಗೆ ಮಲೇಷ್ಯಾಗೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ಪಶ್ಚಿಮ ಕರಾವಳಿಯಲ್ಲಿ ತಂದೆ-ತಾಯಿಗೆ ಜನವರಿ ಮತ್ತು ಫೆಬ್ರವರಿ ಅತ್ಯಂತ ಒಣ ತಿಂಗಳುಗಳು. ನವೆಂಬರ್ ತಪ್ಪಿಸಬೇಕಾದ ತಿಂಗಳು — ಮತ್ತು 1 ಜನವರಿ 2027 ರಂದು ವೀಸಾ ನಿಯಮ ಬದಲಾಗುತ್ತದೆ.</p>
 <p><a href="/kn/read/best-time-to-visit-malaysia-with-parents">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="cheapest month to fly bengaluru to dubai december is the cheapest month — from ₹13,754 one-way, seen 24 november 2026. early december is cheapest; january is dearest. flights &amp; money · 24 november 2026 cheapest month to fly bengaluru dubai">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/cheapest-month-to-fly-bengaluru-dubai">ಬೆಂಗಳೂರಿನಿಂದ ದುಬೈಗೆ ಹಾರಲು ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳು</a></h3>
 <p>ಡಿಸೆಂಬರ್ ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳು — ಒನ್-ವೇ ₹13,754 ರಿಂದ, 24 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ್ದು. ಡಿಸೆಂಬರ್ ಆರಂಭ ಅತಿ ಅಗ್ಗ; ಜನವರಿ ಅತಿ ದುಬಾರಿ.</p>
 <p><a href="/kn/read/cheapest-month-to-fly-bengaluru-dubai">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="malaysia evisa for indians: steps to apply visa-free entry ends 31 december 2026. from 1 january 2027 you need a visa — apply on myvisa from 1 december, about ₹3,500, 2–7 working days. visa &amp; entry · 24 november 2026 malaysia evisa for indians steps">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/malaysia-evisa-for-indians-steps">ಭಾರತೀಯರಿಗೆ ಮಲೇಷ್ಯಾ ಇ-ವೀಸಾ: ಅರ್ಜಿ ಹಾಕುವ ಹಂತಗಳು</a></h3>
 <p>ವೀಸಾ-ಮುಕ್ತ ಪ್ರವೇಶ 31 ಡಿಸೆಂಬರ್ 2026 ಕ್ಕೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ. 1 ಜನವರಿ 2027 ರಿಂದ ವೀಸಾ ಬೇಕು — 1 ಡಿಸೆಂಬರ್‌ನಿಂದ MyVISA ನಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ, ಸುಮಾರು ₹3,500, 2–7 ಕೆಲಸದ ದಿನಗಳು.</p>
 <p><a href="/kn/read/malaysia-evisa-for-indians-steps">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit singapore with kids from bengaluru february to april is the driest, sunniest stretch; march is best. december has the cheapest fares but the wettest weather. when to go · 24 november 2026 best time to visit singapore with kids from bengaluru">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-singapore-with-kids-from-bengaluru">ಬೆಂಗಳೂರಿನಿಂದ ಮಕ್ಕಳೊಂದಿಗೆ ಸಿಂಗಾಪುರಕ್ಕೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ಫೆಬ್ರವರಿಯಿಂದ ಏಪ್ರಿಲ್‌ವರೆಗೆ ಅತ್ಯಂತ ಒಣ, ಬಿಸಿಲಿನ ಅವಧಿ; ಮಾರ್ಚ್ ಅತ್ಯುತ್ತಮ. ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ವಿಮಾನ ದರ ಅತಿ ಕಡಿಮೆ, ಆದರೆ ಮಳೆ ಅತಿ ಹೆಚ್ಚು.</p>
 <p><a href="/kn/read/best-time-to-visit-singapore-with-kids-from-bengaluru">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="chennai to bangkok flights: best day to book tuesday departures are cheapest, from ₹12,992 one-way; thursday dearest. book early, fly midweek — fares seen 24 november 2026. flights &amp; money · 24 november 2026 chennai to bangkok flights best day to book">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/chennai-to-bangkok-flights-best-day-to-book">ಚೆನ್ನೈನಿಂದ ಬ್ಯಾಂಕಾಕ್ ವಿಮಾನಗಳು: ಬುಕ್ ಮಾಡಲು ಉತ್ತಮ ದಿನ</a></h3>
 <p>ಮಂಗಳವಾರ ಹೊರಡುವ ವಿಮಾನಗಳು ಅತಿ ಅಗ್ಗ, ಒನ್-ವೇ ₹12,992 ರಿಂದ; ಗುರುವಾರ ಅತಿ ದುಬಾರಿ. ಬೇಗ ಬುಕ್ ಮಾಡಿ, ವಾರದ ಮಧ್ಯೆ ಪ್ರಯಾಣಿಸಿ — 24 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ ದರಗಳು.</p>
 <p><a href="/kn/read/chennai-to-bangkok-flights-best-day-to-book">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="singapore visa for indians: how to apply ₹3,400 per person through an authorised agent, 3–5 working days, form 14a and the free sg arrival card — checked on the official mission pages. visa &amp; entry · 24 november 2026 singapore visa for indian family">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 24 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/singapore-visa-for-indian-family">ಭಾರತೀಯರಿಗೆ ಸಿಂಗಾಪುರ ವೀಸಾ: ಅರ್ಜಿ ಹಾಕುವುದು ಹೇಗೆ</a></h3>
 <p>ಅಧಿಕೃತ ಏಜೆಂಟ್ ಮೂಲಕ ಪ್ರತಿ ವ್ಯಕ್ತಿಗೆ ₹3,400, 3–5 ಕೆಲಸದ ದಿನಗಳು, Form 14A ಮತ್ತು ಉಚಿತ SG Arrival Card — ಅಧಿಕೃತ ರಾಯಭಾರ ಕಚೇರಿಯ ಪುಟಗಳಲ್ಲಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.</p>
 <p><a href="/kn/read/singapore-visa-for-indian-family">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit dubai with family from chennai november to march is the best window — dry days, cool nights and the winter parks open. weather by month and fares seen 23 november 2026. when to go · 23 november 2026 best time to visit dubai family">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 23 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-dubai-family">ಚೆನ್ನೈನಿಂದ ಕುಟುಂಬದೊಂದಿಗೆ ದುಬೈಗೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ನವೆಂಬರ್‌ನಿಂದ ಮಾರ್ಚ್ ಅತ್ಯುತ್ತಮ ಸಮಯ — ಒಣ ಹಗಲು, ತಂಪಾದ ರಾತ್ರಿಗಳು ಮತ್ತು ಚಳಿಗಾಲದ ಪಾರ್ಕ್‌ಗಳು ತೆರೆದಿರುತ್ತವೆ. ತಿಂಗಳುವಾರು ಹವಾಮಾನ ಮತ್ತು 23 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ ವಿಮಾನ ದರಗಳು.</p>
 <p><a href="/kn/read/best-time-to-visit-dubai-family">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Tips">
+<article class="article-card" data-cat="Tips" data-q="sim card for thailand: which to buy at bangkok airport ais vs true tourist sim prices, esim or physical sim, and the passport rule — prices from the operators' own sites, seen 22 november 2026. tips · 22 november 2026 sim card for thailand bangkok airport">
 <p class="meta">ಸಲಹೆಗಳು · 22 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/sim-card-for-thailand-bangkok-airport">ಥಾಯ್ಲೆಂಡ್‌ಗೆ SIM ಕಾರ್ಡ್: ಬ್ಯಾಂಕಾಕ್ ಏರ್‌ಪೋರ್ಟ್‌ನಲ್ಲಿ ಯಾವುದನ್ನು ಖರೀದಿಸಬೇಕು</a></h3>
 <p>AIS vs True ಟೂರಿಸ್ಟ್ SIM ದರಗಳು, eSIM ಅಥವಾ ಫಿಸಿಕಲ್ SIM, ಮತ್ತು ಪಾಸ್‌ಪೋರ್ಟ್ ನಿಯಮ — ಆಪರೇಟರ್‌ಗಳ ಸ್ವಂತ ವೆಬ್‌ಸೈಟ್‌ಗಳ ದರಗಳು, 22 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ್ದು.</p>
 <p><a href="/kn/read/sim-card-for-thailand-bangkok-airport">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Pilgrimage">
+<article class="article-card" data-cat="Pilgrimage" data-q="tirumala one-day trip from chennai: timings and budget chennai to tirupati by the morning train, darshan and back by night — timings, the ₹300 ticket and a rupee budget. pilgrimage · 21 november 2026 tirumala one day trip from chennai timings budget">
 <p class="meta">ತೀರ್ಥಯಾತ್ರೆ · 21 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/tirumala-one-day-trip-from-chennai-timings-budget">ಚೆನ್ನೈನಿಂದ ತಿರುಮಲ ಒಂದು ದಿನದ ಪ್ರವಾಸ: ಸಮಯ ಮತ್ತು ಬಜೆಟ್</a></h3>
 <p>ಬೆಳಗಿನ ರೈಲಿನಲ್ಲಿ ಚೆನ್ನೈನಿಂದ ತಿರುಪತಿಗೆ, ದರ್ಶನ ಮುಗಿಸಿ ರಾತ್ರಿಯೊಳಗೆ ವಾಪಸ್ — ಸಮಯಗಳು, ₹300 ಟಿಕೆಟ್ ಮತ್ತು ರೂಪಾಯಿಗಳಲ್ಲಿ ಬಜೆಟ್.</p>
 <p><a href="/kn/read/tirumala-one-day-trip-from-chennai-timings-budget">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="thailand honeymoon itinerary: 6 days with budget three nights in bangkok, two in phuket, for two people flying from chennai — with a rupee budget from fares seen 20 november 2026. itineraries · 20 november 2026 thailand honeymoon itinerary 6 days budget">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 20 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/thailand-honeymoon-itinerary-6-days-budget">ಥಾಯ್ಲೆಂಡ್ ಹನಿಮೂನ್ ಪ್ರವಾಸ ಯೋಜನೆ: ಬಜೆಟ್ ಸಹಿತ 6 ದಿನಗಳು</a></h3>
 <p>ಚೆನ್ನೈನಿಂದ ಹಾರುವ ಇಬ್ಬರಿಗೆ ಬ್ಯಾಂಕಾಕ್‌ನಲ್ಲಿ ಮೂರು ರಾತ್ರಿ, ಫುಕೆಟ್‌ನಲ್ಲಿ ಎರಡು ರಾತ್ರಿ — 20 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ ದರಗಳ ಆಧಾರದ ರೂಪಾಯಿ ಬಜೆಟ್‌ನೊಂದಿಗೆ.</p>
 <p><a href="/kn/read/thailand-honeymoon-itinerary-6-days-budget">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in phuket: where to eat patong's pure-veg indian restaurants that cook jain meals, thai jay food, and the exact words to order with. food · 19 november 2026 jain food in phuket where to eat">
 <p class="meta">ಆಹಾರ · 19 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/jain-food-in-phuket-where-to-eat">ಫುಕೆಟ್‌ನಲ್ಲಿ ಜೈನ ಆಹಾರ: ಎಲ್ಲಿ ತಿನ್ನಬೇಕು</a></h3>
 <p>ಜೈನ ಊಟ ಮಾಡಿಕೊಡುವ ಪಟಾಂಗ್‌ನ ಪ್ಯೂರ್ ವೆಜ್ ಭಾರತೀಯ ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು, ಥಾಯ್ ‘ಜೇ’ (jay) ಆಹಾರ, ಮತ್ತು ಆರ್ಡರ್ ಮಾಡಲು ಹೇಳಬೇಕಾದ ನಿಖರ ಪದಗಳು.</p>
 <p><a href="/kn/read/jain-food-in-phuket-where-to-eat">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="cheapest month to fly chennai to singapore february is the cheapest month — returns from ₹20,424, and ₹18,956 on scoot. december costs the most. fares seen 18 november 2026. flights &amp; money · 18 november 2026 cheapest month to fly chennai singapore">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 18 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/cheapest-month-to-fly-chennai-singapore">ಚೆನ್ನೈನಿಂದ ಸಿಂಗಾಪುರಕ್ಕೆ ಹಾರಲು ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳು</a></h3>
 <p>ಫೆಬ್ರವರಿ ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳು — ರಿಟರ್ನ್ ಟಿಕೆಟ್ ₹20,424 ರಿಂದ, Scoot ನಲ್ಲಿ ₹18,956. ಡಿಸೆಂಬರ್ ಅತಿ ದುಬಾರಿ. 18 ನವೆಂಬರ್ 2026 ರಂದು ನೋಡಿದ ದರಗಳು.</p>
 <p><a href="/kn/read/cheapest-month-to-fly-chennai-singapore">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="dubai visa for indians: documents and cost the documents you need, the official government fees in rupees, and who can skip the queue with a visa on arrival. visa &amp; entry · 17 november 2026 dubai visa for indians documents cost">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 17 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/dubai-visa-for-indians-documents-cost">ಭಾರತೀಯರಿಗೆ ದುಬೈ ವೀಸಾ: ದಾಖಲೆಗಳು ಮತ್ತು ಖರ್ಚು</a></h3>
 <p>ಬೇಕಾದ ದಾಖಲೆಗಳು, ರೂಪಾಯಿಗಳಲ್ಲಿ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಶುಲ್ಕಗಳು, ಮತ್ತು ವೀಸಾ ಆನ್ ಅರೈವಲ್ ಪಡೆದು ಯಾರು ಮುಂಚಿತ ವೀಸಾದ ಸರತಿಯನ್ನು ತಪ್ಪಿಸಬಹುದು.</p>
 <p><a href="/kn/read/dubai-visa-for-indians-documents-cost">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="When to go">
+<article class="article-card" data-cat="When to go" data-q="best time to visit thailand with family from chennai december to february is the best time to visit thailand with family from chennai — dry days, cool nights, calm seas. weather by month and a ₹ budget. when to go · 16 november 2026 best time to visit thailand family">
 <p class="meta">ಯಾವಾಗ ಹೋಗಬೇಕು · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/read/best-time-to-visit-thailand-family">ಚೆನ್ನೈನಿಂದ ಕುಟುಂಬದೊಂದಿಗೆ ಥಾಯ್ಲೆಂಡ್‌ಗೆ ಹೋಗಲು ಸೂಕ್ತ ಸಮಯ</a></h3>
 <p>ಚೆನ್ನೈನಿಂದ ಕುಟುಂಬದೊಂದಿಗೆ ಥಾಯ್ಲೆಂಡ್‌ಗೆ ಹೋಗಲು ಡಿಸೆಂಬರ್‌ನಿಂದ ಫೆಬ್ರವರಿ ಉತ್ತಮ ಸಮಯ — ಒಣ ಹಗಲು, ತಂಪಾದ ರಾತ್ರಿಗಳು, ಶಾಂತ ಸಮುದ್ರ. ತಿಂಗಳುವಾರು ಹವಾಮಾನ ಮತ್ತು ₹ ಬಜೆಟ್.</p>
 <p><a href="/kn/read/best-time-to-visit-thailand-family">ಲೇಖನ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Food">
+<article class="article-card" data-cat="Food" data-q="jain food in dubai where to eat, the exact words to order, and the traps to avoid food · 16 november 2026 jain food dubai">
 <p class="meta">ಆಹಾರ · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/jain-food-dubai">ದುಬೈನಲ್ಲಿ ಜೈನ ಆಹಾರ</a></h3>
 <p>ಎಲ್ಲಿ ತಿನ್ನಬೇಕು, ಆರ್ಡರ್ ಮಾಡಲು ನಿಖರ ಪದಗಳು, ಮತ್ತು ತಪ್ಪಿಸಬೇಕಾದ ಮೋಸಗಳು</p>
 <p><a href="/kn/jain-food-dubai">ಮಾರ್ಗದರ್ಶಿ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="thailand’s 30-day visa-free rule for indians 30 days, the free tdac form, and what immigration can ask for visa &amp; entry · 16 november 2026 visa free countries indian passport">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/visa-free-countries-indian-passport">ಭಾರತೀಯರಿಗೆ ಥಾಯ್ಲೆಂಡ್‌ನ 30 ದಿನಗಳ ವೀಸಾ-ಮುಕ್ತ ನಿಯಮ</a></h3>
 <p>30 ದಿನಗಳು, ಉಚಿತ TDAC ಫಾರ್ಮ್, ಮತ್ತು ಇಮಿಗ್ರೇಷನ್‌ನಲ್ಲಿ ಏನು ಕೇಳಬಹುದು</p>
 <p><a href="/kn/visa-free-countries-indian-passport">ಮಾರ್ಗದರ್ಶಿ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Flights &amp; money">
+<article class="article-card" data-cat="Flights &amp; money" data-q="cheapest months to fly chennai to dubai when fares are usually lowest, and how to check the real price flights &amp; money · 16 november 2026 cheapest months chennai dubai">
 <p class="meta">ವಿಮಾನ ಮತ್ತು ಹಣ · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/cheapest-months-chennai-dubai">ಚೆನ್ನೈನಿಂದ ದುಬೈಗೆ ಹಾರಲು ಅತ್ಯಂತ ಅಗ್ಗದ ತಿಂಗಳುಗಳು</a></h3>
 <p>ಸಾಮಾನ್ಯವಾಗಿ ದರಗಳು ಯಾವಾಗ ಕಡಿಮೆ ಇರುತ್ತವೆ, ಮತ್ತು ನಿಜವಾದ ಬೆಲೆಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸುವುದು</p>
 <p><a href="/kn/cheapest-months-chennai-dubai">ಮಾರ್ಗದರ್ಶಿ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Itineraries">
+<article class="article-card" data-cat="Itineraries" data-q="singapore in 5 days with family day-by-day plan from little india, paced for elders and children itineraries · 16 november 2026 singapore 5 days family">
 <p class="meta">ಪ್ರವಾಸ ಯೋಜನೆಗಳು · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/singapore-5-days-family">ಕುಟುಂಬದೊಂದಿಗೆ 5 ದಿನಗಳಲ್ಲಿ ಸಿಂಗಾಪುರ</a></h3>
 <p>ಲಿಟಲ್ ಇಂಡಿಯಾದಿಂದ ಆರಂಭವಾಗುವ ದಿನದಿಂದ ದಿನದ ಯೋಜನೆ, ಹಿರಿಯರು ಮತ್ತು ಮಕ್ಕಳಿಗೆ ಹೊಂದುವ ವೇಗದಲ್ಲಿ</p>
 <p><a href="/kn/singapore-5-days-family">ಮಾರ್ಗದರ್ಶಿ ಓದಿ →</a></p>
 </article>
-<article class="article-card" data-cat="Visa &amp; entry">
+<article class="article-card" data-cat="Visa &amp; entry" data-q="sri lanka entry steps for indians the free eta, documents to carry, and fake-website warning visa &amp; entry · 16 november 2026 sri lanka entry steps">
 <p class="meta">ವೀಸಾ ಮತ್ತು ಪ್ರವೇಶ · 16 ನವೆಂಬರ್ 2026</p>
 <h3><a href="/kn/sri-lanka-entry-steps">ಭಾರತೀಯರಿಗೆ ಶ್ರೀಲಂಕಾ ಪ್ರವೇಶದ ಹಂತಗಳು</a></h3>
 <p>ಉಚಿತ ETA, ತೆಗೆದುಕೊಂಡು ಹೋಗಬೇಕಾದ ದಾಖಲೆಗಳು, ಮತ್ತು ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳ ಎಚ್ಚರಿಕೆ</p>
 <p><a href="/kn/sri-lanka-entry-steps">ಮಾರ್ಗದರ್ಶಿ ಓದಿ →</a></p>
 </article>
 </div>
-<p class="pager">88 ರಲ್ಲಿ 88 ಲೇಖನಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ · 1 ರಲ್ಲಿ 1 ನೇ ಪುಟ</p>
+<p aria-live="polite" class="pager" id="readPager"></p>
 <p class="empty-note" hidden="">ಈ ವಿಭಾಗದಲ್ಲಿ ಇನ್ನೂ ಲೇಖನಗಳಿಲ್ಲ — ಸ್ವಲ್ಪ ದಿನದ ನಂತರ ಮತ್ತೆ ನೋಡಿ.</p>
+<p class="empty-note" hidden="" id="searchEmpty">ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದುವ ಲೇಖನಗಳಿಲ್ಲ. ಬೇರೆ ಪದದಿಂದ ಹುಡುಕಿ, ಅಥವಾ ‘ಎಲ್ಲಾ’ ಒತ್ತಿ.</p>
 <p class="verified">ಹೊಸದು ಮೊದಲು.</p>
 </div>
 </section>
@@ -1241,27 +1263,47 @@
         (function () {
           var btns = document.querySelectorAll(".filter-btn");
           var cards = document.querySelectorAll(".article-card");
-          var pager = document.querySelector(".pager");
-          var emptyNote = document.querySelector(".empty-note");
-          var total = cards.length;
-          function updatePager() {
-            var shown = 0;
-            cards.forEach(function (c) { if (!c.hidden) shown++; });
-            if (pager) pager.textContent = "Showing " + shown + " of " + total + " articles · Page 1 of 1";
-            if (emptyNote) emptyNote.hidden = shown !== 0;
+          var pager = document.getElementById("readPager");
+          var catEmpty = document.querySelector(".empty-note:not(#searchEmpty)");
+          var searchEmpty = document.getElementById("searchEmpty");
+          var box = document.getElementById("readSearch");
+          var total = cards.length, cat = "all";
+          function fold(t) {
+            t = String(t || "").toLowerCase();
+            if (t.normalize) t = t.normalize("NFD").replace(/[̀-ͯ]/g, "");
+            return t.replace(/[’']/g, "").replace(/&/g, " and ");
           }
-          updatePager();
+          var hay = [];
+          cards.forEach(function (c) { hay.push(fold(c.textContent + " " + (c.getAttribute("data-q") || ""))); });
+          function apply() {
+            var q = box ? fold(box.value).trim() : "";
+            var words = q ? q.split(/\s+/) : [];
+            var shown = 0;
+            cards.forEach(function (c, i) {
+              var ok = cat === "all" || c.getAttribute("data-cat") === cat;
+              for (var w = 0; ok && w < words.length; w++) if (hay[i].indexOf(words[w]) === -1) ok = false;
+              c.hidden = !ok;
+              if (ok) shown++;
+            });
+            if (pager) pager.textContent = "Showing " + shown + " of " + total + " travel notes";
+            if (searchEmpty) searchEmpty.hidden = !(shown === 0 && words.length);
+            if (catEmpty) catEmpty.hidden = !(shown === 0 && !words.length);
+          }
           btns.forEach(function (btn) {
             btn.addEventListener("click", function () {
               btns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
               btn.setAttribute("aria-pressed", "true");
-              var f = btn.getAttribute("data-filter");
-              cards.forEach(function (c) {
-                c.hidden = !(f === "all" || c.getAttribute("data-cat") === f);
-              });
-              updatePager();
+              cat = btn.getAttribute("data-filter");
+              apply();
             });
           });
+          if (box) {
+            try { var q0 = new URLSearchParams(location.search).get("q"); if (q0) box.value = q0; } catch (e) {}
+            box.addEventListener("input", apply);
+            box.addEventListener("search", apply);
+            box.addEventListener("keydown", function (e) { if (e.key === "Escape") { box.value = ""; apply(); } });
+          }
+          apply();
         })();
       </script>
 <section class="block"><div class="wrap"><div class="sec-head"><h2>ಆಂಬೂರಿನಿಂದ ತೀರ್ಥಯಾತ್ರೆಗಳು</h2>
@@ -1447,6 +1489,6 @@
 </div>
 <script defer="" src="/assets/defer-analytics.js"></script>
 <script>window.SJ_RT={"exact": {"Install app": "ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ", "Check": "ಪರಿಶೀಲಿಸಿ", "return": "ರಿಟರ್ನ್", "Mon": "ಸೋಮ", "Tue": "ಮಂಗಳ", "Thu": "ಗುರು", "Sat": "ಶನಿ", "Sun": "ಭಾನು", "Visa-free": "ವೀಸಾ-ಮುಕ್ತ"}, "patterns": [["{0} kits — <span class=\"amount\">{1}<\/span>", "{0} ಕಿಟ್‌ಗಳು — <span class=\"amount\">{1}<\/span>"], ["{0} kit — <span class=\"amount\">{1}<\/span>", "{0} ಕಿಟ್ — <span class=\"amount\">{1}<\/span>"], ["{0}<span class=\"kind\">Visa-free<\/span>", "{0}<span class=\"kind\">ವೀಸಾ-ಮುಕ್ತ<\/span>"], ["Showing {0} of {1} travel notes", "{1} ಪ್ರವಾಸ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ {0} ತೋರಿಸಲಾಗುತ್ತಿದೆ"]], "fragments": {"January": "ಜನವರಿ", "February": "ಫೆಬ್ರವರಿ", "March": "ಮಾರ್ಚ್", "April": "ಏಪ್ರಿಲ್", "May": "ಮೇ", "June": "ಜೂನ್", "July": "ಜುಲೈ", "August": "ಆಗಸ್ಟ್", "September": "ಸೆಪ್ಟೆಂಬರ್", "October": "ಅಕ್ಟೋಬರ್", "November": "ನವೆಂಬರ್", "December": "ಡಿಸೆಂಬರ್", "Jan": "ಜನ", "Feb": "ಫೆಬ್ರ", "Mar": "ಮಾರ್ಚ್", "Apr": "ಏಪ್ರಿ", "Jun": "ಜೂನ್", "Jul": "ಜುಲೈ", "Aug": "ಆಗ", "Sep": "ಸೆಪ್ಟೆಂ", "Oct": "ಅಕ್ಟೋ", "Nov": "ನವೆಂ", "Dec": "ಡಿಸೆಂ", "return fare": "ರಿಟರ್ನ್ ದರ", "one-way": "ಒನ್-ವೇ", ", and ": " ಮತ್ತು ", " and ": " ಮತ್ತು ", "a valid 10-digit phone number": "ಸರಿಯಾದ 10 ಅಂಕಿಯ ಫೋನ್ ಸಂಖ್ಯೆ", "This field": "ಈ ಕ್ಷೇತ್ರ"}, "prices": [["<a href=\"/kn/travel-kits\">ಟ್ರಾವೆಲ್ ಕಿಟ್‌ಗಳು — ₹999 — 31 ಡಿಸೆಂಬರ್ 2026 ರವರೆಗೆ ಲಾಂಚ್ ಬೆಲೆ. 1 ಜನವರಿ 2027 ರಿಂದ ₹1,499 ಆಗುತ್ತದೆ.<\/a>", "<a href=\"/kn/travel-kits\">ಟ್ರಾವೆಲ್ ಕಿಟ್‌ಗಳು — ₹1,499.<\/a>"], ["<a href=\"/kn/travel-kits\">ಟ್ರಾವೆಲ್ ಕಿಟ್‌ಗಳು — ₹1,499 — 31 ಡಿಸೆಂಬರ್ 2026 ರವರೆಗೆ ಲಾಂಚ್ ಬೆಲೆ. 1 ಜನವರಿ 2027 ರಿಂದ ₹1,499 ಆಗುತ್ತದೆ.<\/a>", "<a href=\"/kn/travel-kits\">ಟ್ರಾವೆಲ್ ಕಿಟ್‌ಗಳು — ₹1,499.<\/a>"], ["<a href=\"/kn/travel-kits#bundles\">ಬಂಡಲ್‌ಗಳು — 31 ಡಿಸೆಂಬರ್‌ವರೆಗೆ ಲಾಂಚ್ ಬೆಲೆಗಳು: 3 ಕಿಟ್ ₹1,999 · 5 ಕಿಟ್ ₹3,499 · ಎಲ್ಲಾ 6 ಕಿಟ್ ₹3,999<\/a>", "<a href=\"/kn/travel-kits#bundles\">ಬಂಡಲ್‌ಗಳು — ಬೆಲೆಗಳು: 3 ಕಿಟ್ ₹2,999 · 5 ಕಿಟ್ ₹4,999 · ಎಲ್ಲಾ 6 ಕಿಟ್ ₹5,499<\/a>"], ["<a href=\"/kn/travel-kits#bundles\">ಬಂಡಲ್‌ಗಳು — 31 ಡಿಸೆಂಬರ್‌ವರೆಗೆ ಲಾಂಚ್ ಬೆಲೆಗಳು: 3 ಕಿಟ್ ₹2,999 · 5 ಕಿಟ್ ₹4,999 · ಎಲ್ಲಾ 6 ಕಿಟ್ ₹5,499<\/a>", "<a href=\"/kn/travel-kits#bundles\">ಬಂಡಲ್‌ಗಳು — ಬೆಲೆಗಳು: 3 ಕಿಟ್ ₹2,999 · 5 ಕಿಟ್ ₹4,999 · ಎಲ್ಲಾ 6 ಕಿಟ್ ₹5,499<\/a>"]]};</script>
-<script src="/assets/i18n-rt.js?v=20261215-1" defer></script>
+<script src="/assets/i18n-rt.js?v=20261216-1" defer></script>
 </body>
 </html>
