@@ -301,6 +301,13 @@
   "status": "idea"
  },
  {
+  "keyword": "Sri Lanka south coast guide Colombo to Galle",
+  "intent": "informational",
+  "pillar": "itineraries",
+  "best_publish_month": "December",
+  "status": "published"
+ },
+ {
   "keyword": "Vietnam with parents 6-day easy pace itinerary",
   "intent": "informational",
   "pillar": "itineraries",

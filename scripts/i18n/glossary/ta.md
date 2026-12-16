@@ -121,3 +121,5 @@ Foreign phrases to say to staff (Vietnamese, Turkish, German, Gujarati, Hindi, E
 Central Asia / Kyrgyzstan / Bishkek / Tet (chunk 130) = மத்திய ஆசியா / கிர்கிஸ்தான் / பிஷ்கெக் / டெட் பண்டிகை; QazETA kept as is
 Central Asia loop (chunks 131-133): தாஷ்கெண்ட், சமர்கந்த், அல்மாட்டி, அல்மாட்டி-2, பிஷ்கெக், ஹஸ்த் இமாம், கோக் டோபே, சைரான் பேருந்து நிலையம், அலா-டூ சதுக்கம், ஓஷ் பஜார், அலா-அர்ச்சா தேசியப் பூங்கா, இசிக்-குல், மனாஸ் விமான நிலையம், ஷிம்கென்ட், கிஷ்ட்குப்ரிக்; double entry = இருமுறை நுழைவு; Kyrgyz som = கிர்கிஸ் சோம்; Afrosiyob kept in English; gondola = கேபிள் கார்; Uzbekistan Railways = உஸ்பெகிஸ்தான் ரயில்வே
 Thailand Immigration Bureau = (தாய்லாந்து) குடிவரவுப் பணியகம்; TDAC family submission = குடும்பச் சமர்ப்பிப்பு; Update Arrival Card kept in English; Hat Yai = ஹாட் யாய்; Lunar New Year (Tet) = சந்திரப் புத்தாண்டு; mm (rain) = மிமீ
+
+South coast guide (Dec 2026): Unawatuna = உனவட்டுனா; Mirissa = மிரிஸ்ஸா; Weligama = வெலிகம; Ahangama = அஹங்கமா; Hiriketiya = ஹிரிகெட்டியா; Dalawella = டலவெல்லா; Yala = யாலா; Galle Face = காலி ஃபேஸ்; Galle Fort = காலி கோட்டை
