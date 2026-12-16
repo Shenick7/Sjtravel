@@ -100,3 +100,5 @@ Vietnam = వియత్నాం; Hanoi = హనోయ్; Ho Chi Minh City = 
 Central Asia / Kyrgyzstan / Bishkek / Tet (te 130) = మధ్య ఆసియా / కిర్గిస్తాన్ / బిష్కెక్ / టెట్ పండుగ; QazETA stays English
 Central Asia loop (te 131): Afrosiyob = అఫ్రోసియాబ్; Registan = రెజిస్తాన్; Gur-e-Amir = గుర్-ఎ-అమీర్; Shah-i-Zinda = షా-ఇ-జిందా; Chorsu Bazaar = చోర్సు బజార్; Kok Tobe = కోక్ టోబే; Medeu = మెడెయు; Shymbulak = షింబులాక్; Sayran bus station = సైరన్ బస్ స్టేషన్; Ala-Archa = ఆలా-ఆర్చా; Issyk-Kul = ఇస్సిక్-కుల్; Manas airport = మనాస్ ఎయిర్‌పోర్ట్; Uzbekistan Railways kept in English; Day N (in running text) = Nవ రోజు
 Thailand TDAC (te 132-133): Immigration Bureau = ఇమ్మిగ్రేషన్ బ్యూరో; Update Arrival Card / No Fees Required kept in English; Hat Yai = హాట్ యాయ్; Ninh Binh = నిన్ బిన్; Mekong Delta = మెకాంగ్ డెల్టా; WMO = ప్రపంచ వాతావరణ సంస్థ (World Meteorological Organization)
+
+South coast guide (Dec 2026): Unawatuna = ఉనవటునా; Mirissa = మిరిస్సా; Weligama = వెలిగమ; Ahangama = అహంగమ; Hiriketiya = హిరికెటియా; Dalawella = డలవెల్లా; Yala = యాలా; Galle Face = గాలె ఫేస్; Galle Fort = గాలె కోట
