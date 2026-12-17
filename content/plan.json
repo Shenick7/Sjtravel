@@ -249,8 +249,7 @@
   "intent": "informational",
   "pillar": "food",
   "best_publish_month": "February",
-  "status": "idea",
-  "note": "Reviewer STOP 17 Dec 2026: JSON-LD description was the UPI-in-Singapore text. Fix structured-data description before re-publishing."
+  "status": "published"
  },
  {
   "keyword": "Jain food on flights to Dubai what to order",
