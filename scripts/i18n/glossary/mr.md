@@ -141,5 +141,4 @@ Bundle prices (from 1 Jan 2027) "Prices: 3 for ₹2,999 · 5 for ₹4,999 · all
 Central Asia / Kyrgyzstan / Bishkek / Tet = मध्य आशिया / किर्गिझस्तान / बिश्केक / टेट सण; QazETA kept in English
 Central Asia loop: Kok Tobe = कोक टोबे; Sayran bus station = सायरान बस स्टेशन; Ala-Archa = आला-आर्चा; Ala-Too Square = आला-तू स्क्वेअर; Osh Bazaar = ओश बाजार; Issyk-Kul = इसिक-कुल; Manas airport = मानास विमानतळ; Khast Imam = खास्त इमाम; Gishtkuprik = गिश्तकुप्रिक; Shymkent = शिमकेंट; Uzbekistan Railways = उझबेकिस्तान रेल्वे; double entry = डबल एंट्री; entry class (train) = सर्वात साधा क्लास
 Thailand Immigration Bureau = (थायलंडचा) इमिग्रेशन ब्युरो; Hat Yai = हात याई; Tet / Lunar New Year = टेट / चांद्र नववर्ष; Hue = ह्वे; rainfall "NN mm" kept as "NN mm"
-
-South coast guide (Dec 2026): Unawatuna = उनावटुना; Mirissa = मिरिस्सा; Weligama = वेलिगमा; Ahangama = अहंगमा; Hiriketiya = हिरिकेटिया; Dalawella = डलवेल्ला; Yala = याळा; Galle Face = गाले फेस; Galle Fort = गाले किल्ला
+Malaysia honeymoon article: Kuala Lumpur = क्वालालंपूर; Langkawi = लंकावी; Batu Caves = बातू गुहा; Petronas Twin Towers = पेट्रोनास ट्विन टॉवर्स; Bukit Bintang = बुकित बिंतांग; Pantai Cenang = पांताई चेनांग; Penang = पेनांग; Genting = गेंटिंग; Don Mueang = डॉन मुआंग; Dabolim = दाबोलिम; KL Sentral = केएल सेंट्रल; honeymoon = हनिमून

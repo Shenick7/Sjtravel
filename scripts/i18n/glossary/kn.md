@@ -131,5 +131,4 @@ Turkey (kn 107-108) = ಟರ್ಕಿ ; Istanbul / Cappadocia / Antalya / Pamukk
 Central Asia / Kyrgyzstan / Bishkek / Tet (kn 130) = ಮಧ್ಯ ಏಷ್ಯಾ / ಕಿರ್ಗಿಸ್ತಾನ್ / ಬಿಷ್ಕೆಕ್ / ಟೆಟ್ ಹಬ್ಬ ; QazETA stays English
 Central Asia loop (kn 131-133) = ತಾಷ್ಕೆಂಟ್ / ಸಮರ್‌ಕಂಡ್ / ಅಲ್ಮಾಟಿ / ಅಲ್ಮಾಟಿ-2 / ಬಿಷ್ಕೆಕ್ / ಖಾಸ್ತ್ ಇಮಾಮ್ / ಕೋಕ್ ಟೋಬೆ / ಸೈರಾನ್ ಬಸ್ ನಿಲ್ದಾಣ / ಅಲಾ-ಟೂ ಸ್ಕ್ವೇರ್ / ಓಶ್ ಬಜಾರ್ / ಅಲಾ-ಅರ್ಚಾ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ / ಇಸಿಕ್-ಕುಲ್ / ಮನಾಸ್ ವಿಮಾನ ನಿಲ್ದಾಣ / ಶಿಮ್ಕೆಂಟ್ / ಗಿಶ್ಟ್‌ಕುಪ್ರಿಕ್ ; double entry = ಡಬಲ್ ಎಂಟ್ರಿ ; Kyrgyz som = ಕಿರ್ಗಿಸ್ ಸೋಮ್ ; Afrosiyob stays English ; gondola = ಕೇಬಲ್ ಕಾರ್
 Thailand Immigration Bureau = ಇಮಿಗ್ರೇಷನ್ ಬ್ಯೂರೋ ; TDAC family submission = ಕುಟುಂಬ ಸಲ್ಲಿಕೆ ; Update Arrival Card stays English ; Hat Yai / Don Mueang = ಹಾತ್ ಯಾಯ್ / ಡಾನ್ ಮುವಾಂಗ್ ; Ninh Binh / Hue / Mekong Delta = ನಿನ್ಹ್ ಬಿನ್ಹ್ / ಹ್ಯೂ / ಮೆಕಾಂಗ್ ಡೆಲ್ಟಾ ; Lunar New Year = ಚಾಂದ್ರಮಾನ ಹೊಸ ವರ್ಷ ; mm (rain) = ಮಿಮೀ
-
-South coast guide (Dec 2026): Unawatuna = ಉನವಟುನಾ; Mirissa = ಮಿರಿಸ್ಸಾ; Weligama = ವೆಲಿಗಮ; Ahangama = ಅಹಂಗಮ; Hiriketiya = ಹಿರಿಕೆಟಿಯಾ; Dalawella = ಡಲವೆಲ್ಲಾ; Yala = ಯಾಲಾ; Galle Face = ಗಾಲೆ ಫೇಸ್; Galle Fort = ಗಾಲೆ ಕೋಟೆ
+Malaysia honeymoon (kn, 18 Dec 2026) = ಮಲೇಷ್ಯಾ / ಲಂಗ್ಕಾವಿ / ಬಟು ಗುಹೆಗಳು / ಪೆಟ್ರೋನಾಸ್ ಟ್ವಿನ್ ಟವರ್ಸ್ / ಪೆನಾಂಗ್ / ಗೆಂಟಿಂಗ್ / ಪಂತಾಯ್ ಚೆನಾಂಗ್ / ಬುಕಿಟ್ ಬಿಂಟಾಂಗ್ / ದಬೋಲಿಮ್ ; SkyCab / SkyBridge stay English ; visa-free = ವೀಸಾ-ಮುಕ್ತ
