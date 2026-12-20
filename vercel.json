@@ -231,6 +231,26 @@
     {
       "source": "/read/central-asia-11-day-itinerary-from-delhi",
       "destination": "/read/central-asia-11-day-itinerary-from-delhi.html"
+    },
+    {
+      "destination": "/international-tour-packages-from-chennai.html",
+      "source": "/international-tour-packages-from-chennai"
+    },
+    {
+      "destination": "/international-tour-packages-from-bengaluru.html",
+      "source": "/international-tour-packages-from-bengaluru"
+    },
+    {
+      "destination": "/travel-agency-vellore-tirupattur.html",
+      "source": "/travel-agency-vellore-tirupattur"
+    },
+    {
+      "destination": "/pure-veg-international-tours-india.html",
+      "source": "/pure-veg-international-tours-india"
+    },
+    {
+      "destination": "/corporate-group-flight-bookings-india.html",
+      "source": "/corporate-group-flight-bookings-india"
     }
   ],
   "cleanUrls": true,
