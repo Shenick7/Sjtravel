@@ -83,7 +83,8 @@ FOOTER = """<footer class="site">
 
 EXTRA_CSS = """<style>
 .tr-widget{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:8px}
-.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+@media (min-width:900px){.tr-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tr-field label{display:block;font-size:0.86rem;font-weight:700;color:var(--ink);margin-bottom:6px}
 .tr-field select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
 .tr-band{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 18px;margin-top:16px}
@@ -123,7 +124,7 @@ def wa_url(msg: str) -> str:
     return f"{WA_BASE}?text={quote(msg)}"
 
 
-def widget_html(default_dest: str, default_city: str, default_group: str = "couple", default_meal: str = "pure_veg") -> str:
+def widget_html(default_dest: str, default_city: str, default_group: str = "couple", default_meal: str = "pure_veg", blurb: str = "") -> str:
     def opts(items: list[tuple[str, str]], selected: str) -> str:
         return "".join(
             f'<option value="{esc(k)}"{" selected" if k == selected else ""}>{esc(v)}</option>'
@@ -138,12 +139,12 @@ def widget_html(default_dest: str, default_city: str, default_group: str = "coup
         ("vietnam", "Vietnam (Phu Quoc / Da Nang / Hanoi)"),
         ("srilanka", "Sri Lanka"),
         ("india_pilgrimage", "India Holiday / Pilgrimage"),
-        ("corporate_group", "Corporate / Group Flights (6+)"),
+        ("corporate_group", "Corporate / Group Flights"),
     ]
     cities = [
         ("chennai", "Chennai (MAA)"),
         ("bengaluru", "Bengaluru (BLR)"),
-        ("ambur_vellore", "Ambur / Vellore / Tirupattur (via MAA/BLR)"),
+        ("ambur_vellore", "Ambur / Vellore / Tirupattur"),
         ("hyderabad", "Hyderabad (HYD)"),
         ("mumbai", "Mumbai (BOM)"),
         ("delhi", "Delhi (DEL)"),
@@ -154,7 +155,7 @@ def widget_html(default_dest: str, default_city: str, default_group: str = "coup
         ("couple", "Couple (2 adults)"),
         ("family_kids", "Family with kids / toddlers"),
         ("family_seniors", "Family with senior citizens"),
-        ("group", "Group / Corporate (6+ travellers)"),
+        ("group", "Group / Corporate (6+)"),
     ]
     meals = [
         ("pure_veg", "Pure-Veg"),
@@ -172,7 +173,7 @@ def widget_html(default_dest: str, default_city: str, default_group: str = "coup
   <div class="wrap">
     <div class="sec-head">
       <h2>Trip Readiness &amp; Budget Estimator</h2>
-      <p>Skip generic brochures. Pick your route, departure city, group type and pure-veg preference to get an instant readiness checklist, ballpark rupee band, and a pre-filled WhatsApp brief.</p>
+      <p>{esc(blurb or "Pick your route, departure city, group type and pure-veg preference to get an instant readiness checklist, ballpark rupee band, and a pre-filled WhatsApp brief.")}</p>
     </div>
     <div class="tr-widget" data-trip-readiness>
       <form novalidate>
@@ -255,28 +256,14 @@ def related_html(links: list[tuple[str, str, str]]) -> str:
 
 def json_ld(page: dict) -> str:
     url = f"https://www.sjtravel.in/{page['slug']}"
+    crumb_name, crumb_path = page.get("crumb", ("Holiday Packages", "/holiday-packages"))
     crumbs = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sjtravel.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Holiday Packages", "item": "https://www.sjtravel.in/holiday-packages"},
+            {"@type": "ListItem", "position": 2, "name": crumb_name, "item": f"https://www.sjtravel.in{crumb_path}"},
             {"@type": "ListItem", "position": 3, "name": page["h1"], "item": url},
-        ],
-    }
-    faq = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": q,
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a),
-                },
-            }
-            for q, a in page["faqs"]
         ],
     }
     business = {
@@ -319,7 +306,6 @@ def json_ld(page: dict) -> str:
     }
     return (
         f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>'
-        f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>'
         f'<script type="application/ld+json">{json.dumps(business, ensure_ascii=False)}</script>'
     )
 
@@ -355,6 +341,13 @@ PAGES = [
         "areas": ["Chennai", "Ambur", "Vellore", "Tamil Nadu", "India"],
         "wa_msg": "Hi SJ Tours, I am looking for an international tour package from Chennai (MAA).",
         "widget": ("dubai", "chennai", "family_kids", "pure_veg"),
+        "widget_blurb": "Start with a Chennai (MAA) departure: pick Dubai, Thailand, Singapore, Malaysia, Vietnam or Sri Lanka, then send the rupee band on WhatsApp.",
+        "proof": [
+            ("Direct MAA family routing", "We shortlist non-stop Chennai flights first, then add hotel, visa lead time and pure-veg pins around that arrival window."),
+            ("After-tax rupee quotes", "Chennai package quotes are shared as final after-tax amounts, with live fares flagged until ticketing."),
+            ("WhatsApp planning with Shenick Jain", "Most Chennai clients confirm dates, meals and transfers on WhatsApp (+91 95669 77211) without visiting the Ambur office."),
+            ("Tools before you commit", "Use the estimator on this page, the [Rupee Budget Calculator](/family-trip-budget), or a ₹999 [Country Travel Kit](/travel-kits) before locking a full package."),
+        ],
         "blocks": [
             {
                 "h2": "Which international destinations work best directly from Chennai (MAA)?",
@@ -426,6 +419,13 @@ PAGES = [
         "areas": ["Bengaluru", "Karnataka", "Hosur", "Ambur", "India"],
         "wa_msg": "Hi SJ Tours, I am looking for an international tour package from Bengaluru (BLR).",
         "widget": ("singapore", "bengaluru", "couple", "pure_veg"),
+        "widget_blurb": "Start with a Bengaluru (BLR) departure, including red-eye options, then compare the rupee band before you message us.",
+        "proof": [
+            ("BLR timing built in", "We add Kempegowda traffic buffers and early-arrival hotel notes so a late-night departure does not waste the first morning."),
+            ("MAA vs BLR fare check", "If you live in Hosur, Vellore or Ambur, we compare both airports before locking the itinerary."),
+            ("Land-only planning", "Already holding BLR tickets from points or vouchers? We can plan hotels, visas, transfers and pure-veg maps around those flights."),
+            ("Clear optional extras", "Private cabs and attraction tickets stay listed separately, so the headline rupee figure stays honest."),
+        ],
         "blocks": [
             {
                 "h2": "Best short-haul & mid-haul international routes from Bengaluru (BLR)",
@@ -494,7 +494,15 @@ PAGES = [
         "lede": "Looking for a reliable local travel agency in Vellore, Tirupattur, Vaniyambadi, Gudiyatham or Ranipet? SJ Tours and Travels operates from 85/T Bypass Road, Ambur (NH-48) — use our [Trip Readiness Estimator](#trip-readiness) or WhatsApp us directly for after-tax rupee quotes.",
         "areas": ["Vellore", "Tirupattur", "Vaniyambadi", "Ambur", "Gudiyatham", "Ranipet", "Arcot", "Jolarpettai", "Pernambut"],
         "wa_msg": "Hi SJ Tours, I am enquiring from Vellore / Tirupattur district about travel planning.",
+        "crumb": ("Travel Agent in Ambur", "/travel-agent-ambur"),
         "widget": ("india_pilgrimage", "ambur_vellore", "family_seniors", "pure_veg"),
+        "widget_blurb": "Planning from Vellore, Tirupattur or nearby towns? Start with a pilgrimage or holiday checklist, then WhatsApp the Ambur office.",
+        "proof": [
+            ("Office on NH-48 in Ambur", "Walk-in or WhatsApp planning from 85/T Bypass Road, between Vellore and Tirupattur, Monday to Saturday, 10:00 AM – 8:00 PM IST."),
+            ("MAA or BLR, whichever drive is kinder", "We compare Chennai and Bengaluru departures for Vellore, Vaniyambadi, Tirupattur, Gudiyatham and Ranipet families."),
+            ("Tirumala and train help", "Darshan slot timing, one-day plans, and IRCTC Tatkal clocks are part of local trip planning, not an afterthought."),
+            ("Digital tickets, local backup", "E-tickets and vouchers arrive on WhatsApp, with the option to meet at the Ambur office when you prefer."),
+        ],
         "blocks": [
             {
                 "h2": "Services we handle for Vellore & Tirupattur district families",
@@ -548,7 +556,7 @@ PAGES = [
         ],
         "related": [
             ("/travel-agent-ambur", "Travel Agent in Ambur", "Dedicated page for our Ambur Bypass Road office and local services."),
-            ("/tirupati-from-chennai-bengaluru-vellore", "Tirupati from Chennai, Bengaluru & Vellore", "Routes, timings and planning tips for Tirumala trips."),
+            ("/tirumala-darshan-tickets", "Tirumala darshan tickets", "Official TTD booking notes, the Rs. 300 special-entry ticket, and allotted time slots."),
             ("/international-tour-packages-from-chennai", "International Tours from Chennai (MAA)", "Direct international packages flying out of Chennai."),
             ("/international-tour-packages-from-bengaluru", "International Tours from Bengaluru (BLR)", "Direct international packages flying out of Bengaluru."),
         ],
@@ -563,6 +571,13 @@ PAGES = [
         "areas": ["India", "Chennai", "Bengaluru", "Mumbai", "Delhi", "Tamil Nadu"],
         "wa_msg": "Hi SJ Tours, I want to plan a pure-veg / Jain-friendly international holiday from India.",
         "widget": ("dubai", "chennai", "family_seniors", "jain"),
+        "widget_blurb": "Choose a destination and Strict Jain or Pure-Veg, then review dining neighbourhoods and airline meal codes before you enquire.",
+        "proof": [
+            ("Neighbourhood-first hotel picks", "We place the hotel near verified pure-veg and Jain kitchens so seniors and kids are not hunting for dinner after sightseeing."),
+            ("VGML and VJML locked early", "Eligible airlines get vegetarian or Jain meal codes at least 48 hours before departure, with low-cost meal rules explained up front."),
+            ("Pay-as-you-eat dining pins", "Restaurant maps stay optional, with approximate meal costs, so the package price is not inflated by a fixed buffet."),
+            ("Country food guides", "Use the Jain food pages for Dubai, Singapore, Kuala Lumpur, Bangkok, Colombo and Vietnam alongside this checklist."),
+        ],
         "blocks": [
             {
                 "h2": "Best international destinations for pure-veg & Jain Indian travellers",
@@ -625,7 +640,15 @@ PAGES = [
         "lede": "Coordinating flights for a company team, touring artist crew, wedding guests or family group of 6+ travellers? SJ Tours and Travels handles multi-city Indian and international group flights with transparent after-tax rupee totals and per-PNR e-tickets — start with our [Trip Readiness Estimator](#trip-readiness).",
         "areas": ["India", "Chennai", "Bengaluru", "Mumbai", "Delhi", "Hyderabad", "Ambur"],
         "wa_msg": "Hi SJ Tours, I need help with a corporate / group flight booking in India.",
+        "crumb": ("Flights", "/flights"),
         "widget": ("corporate_group", "chennai", "group", "pure_veg"),
+        "widget_blurb": "Use the group-flight defaults below, then send passenger count, dates and veg-meal remarks on WhatsApp for a ticketing brief.",
+        "proof": [
+            ("Same-flight PNR grouping", "Travellers on the same flight and fare class stay together, while different routes are split so one change does not risk the whole team."),
+            ("Add-ons checked before issue", "Seats, extra bags and VGML/VJML meals are confirmed first; if a remark cannot be honoured, we flag it before ticketing."),
+            ("Two document packs", "Travellers get price-free itineraries and e-tickets; the coordinator gets the consolidated rupee summary."),
+            ("Travel-day schedule watch", "When domestic sectors shift times or gates, we alert the coordinator instead of leaving the group to discover it at the airport."),
+        ],
         "blocks": [
             {
                 "h2": "Why group & touring-team flight bookings break on self-serve portals",
@@ -694,7 +717,7 @@ def render_page(page: dict) -> str:
     body = "\n".join([
         "<main>",
         '<section class="block"><div class="wrap">',
-        f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/holiday-packages">Holiday Packages</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(page["h1"])}</span></nav>',
+        f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="{esc(page.get("crumb", ("Holiday Packages", "/holiday-packages"))[1])}">{esc(page.get("crumb", ("Holiday Packages", "/holiday-packages"))[0])}</a> <span aria-hidden="true">/</span> <span aria-current="page">{esc(page["h1"])}</span></nav>',
         '<div class="page-head">',
         f'<p class="kicker">{esc(page["kicker"])}</p>',
         f'<h1>{esc(page["h1"])}</h1>',
@@ -704,9 +727,9 @@ def render_page(page: dict) -> str:
         f'<a class="btn btn-wa" data-track="whatsapp_click" href="{esc(wa_href)}" target="_blank" rel="noopener">WhatsApp Shenick Jain</a>'
         "</div>",
         "</div></div></section>",
-        widget_html(d_dest, d_city, d_group, d_meal),
+        widget_html(d_dest, d_city, d_group, d_meal, page.get("widget_blurb", "")),
         blocks_html(page["blocks"]),
-        proof_html(COMMON_PROOF),
+        proof_html(page.get("proof", COMMON_PROOF)),
         faq_html(page["faqs"]),
         related_html(page["related"]),
         f'<section class="block"><div class="wrap prose"><p class="aff-note">Last reviewed: {TODAY_HUMAN}. Business details verified for SJ Tours and Travels, 85/T Bypass Road, Ambur, Tamil Nadu 635802. Visa rules and live airfares change frequently — confirm final rules and live fares on WhatsApp before paying.</p></div></section>',
@@ -756,7 +779,7 @@ def render_page(page: dict) -> str:
     {FOOTER}
     <a class="wa-float" data-track="whatsapp_click" href="{esc(wa_href)}" target="_blank" rel="noopener" aria-label="WhatsApp SJ Tours"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg><span>WhatsApp Us</span></a>
     <script src="/assets/site.js?v=20261117-1"></script>
-    <script src="/assets/trip-readiness.js?v=20261220-1"></script>
+    <script src="/assets/trip-readiness.js?v=20261221-1"></script>
   </body>
 </html>
 """

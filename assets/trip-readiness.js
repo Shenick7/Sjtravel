@@ -10,7 +10,8 @@
       landPerAdult: [38000, 62000],
       flightPerAdult: [20000, 34000],
       vegTip: "Bur Dubai, Karama and Meena Bazaar have dozens of dedicated pure-veg and Jain restaurants; book hotel rooms with breakfast or room-only near Karama/Bur Dubai.",
-      localTip: "Use an NOL card for Dubai Metro, or pre-book private airport and city transfers for families with seniors or toddlers."
+      localTip: "Use an NOL card for Dubai Metro, or pre-book private airport and city transfers for families with seniors or toddlers.",
+      bandNote: "land + return flights"
     },
     thailand: {
       label: "Thailand (Bangkok / Phuket / Krabi)",
@@ -19,7 +20,8 @@
       landPerAdult: [32000, 54000],
       flightPerAdult: [16000, 28000],
       vegTip: "Central Bangkok (Sukhumvit / Pratunam) and Patong/Phuket Town have reliable pure-veg and Jain Indian restaurants; carry dry snacks for island day-tours.",
-      localTip: "Keep 10,000 THB per person (or 20,000 THB per family) equivalent cash on arrival as per Thai immigration norms."
+      localTip: "Keep 10,000 THB per person (or 20,000 THB per family) equivalent cash on arrival as per Thai immigration norms.",
+      bandNote: "land + return flights"
     },
     singapore: {
       label: "Singapore",
@@ -28,7 +30,8 @@
       landPerAdult: [45000, 72000],
       flightPerAdult: [18000, 30000],
       vegTip: "Little India (Serangoon Road / Mustafa area) is ideal for pure-veg South Indian, North Indian and Jain meals; MRT connects directly to Sentosa and Marina Bay.",
-      localTip: "Pre-book Universal Studios, Night Safari and Gardens by the Bay slots to avoid peak-hour queues."
+      localTip: "Pre-book Universal Studios, Night Safari and Gardens by the Bay slots to avoid peak-hour queues.",
+      bandNote: "land + return flights"
     },
     malaysia: {
       label: "Malaysia (Kuala Lumpur / Langkawi)",
@@ -37,7 +40,8 @@
       landPerAdult: [28000, 48000],
       flightPerAdult: [14000, 25000],
       vegTip: "Brickfields (Little India) and Bukit Bintang in KL have wide pure-veg and Jain-friendly dining options; Langkawi has select Indian pure-veg kitchens near Pantai Cenang.",
-      localTip: "Use Grab for transparent point-to-point cab fares across KL and Penang."
+      localTip: "Use Grab for transparent point-to-point cab fares across KL and Penang.",
+      bandNote: "land + return flights"
     },
     vietnam: {
       label: "Vietnam (Phu Quoc / Da Nang / Hanoi / Sa Pa)",
@@ -46,7 +50,8 @@
       landPerAdult: [42000, 82000],
       flightPerAdult: [22000, 38000],
       vegTip: "Hanoi Old Quarter, Da Nang and Phu Quoc have established Indian pure-veg restaurants and Buddhist vegetarian kitchens; confirm no-onion/no-garlic requests in advance for Jain meals.",
-      localTip: "Include internal domestic flights (Hanoi–Da Nang–Phu Quoc) early — fares jump sharply within 3 weeks of travel."
+      localTip: "Include internal domestic flights (Hanoi–Da Nang–Phu Quoc) early — fares jump sharply within 3 weeks of travel.",
+      bandNote: "land + return flights"
     },
     srilanka: {
       label: "Sri Lanka (Colombo / Kandy / Bentota / Galle)",
@@ -55,7 +60,8 @@
       landPerAdult: [26000, 46000],
       flightPerAdult: [12000, 22000],
       vegTip: "Colombo, Kandy and Nuwara Eliya have plenty of South Indian and North Indian pure-veg restaurants; local rice-and-curry veg thalis are widely available.",
-      localTip: "Hire a dedicated air-conditioned vehicle with driver for the hill-country and south-coast loop."
+      localTip: "Hire a dedicated air-conditioned vehicle with driver for the hill-country and south-coast loop.",
+      bandNote: "land + return flights"
     },
     india_pilgrimage: {
       label: "India Holiday / Pilgrimage (Tirumala, Rajasthan, Nakoda Ji, South India)",
@@ -64,7 +70,8 @@
       landPerAdult: [8000, 22000],
       flightPerAdult: [4000, 14000],
       vegTip: "Pure-veg and Jain meals are easy to arrange across Tamil Nadu, Andhra Pradesh, Karnataka and Rajasthan temple circuits.",
-      localTip: "Book Tirumala Rs. 300 Special Entry Darshan slots as soon as the monthly TTD quota opens; check IRCTC Tatkal timings (10:00 AC / 11:00 non-AC) if travelling by train."
+      localTip: "Book Tirumala Rs. 300 Special Entry Darshan slots as soon as the monthly TTD quota opens; check IRCTC Tatkal timings (10:00 AC / 11:00 non-AC) if travelling by train.",
+      bandNote: "land + typical trains or flights"
     },
     corporate_group: {
       label: "Corporate / Artist / Group Flight Bookings (6+ travellers)",
@@ -72,8 +79,9 @@
       visa: "Confirm matching passport/ID spelling for every traveller before ticketing; group/corporate fare rules differ from retail tickets.",
       landPerAdult: [12000, 35000],
       flightPerAdult: [9000, 26000],
-      vegTip: "Pre-book VGML (vegetarian) or VJML (Jain) airline meals on every PNR at least 48 hours before departure.",
-      localTip: "Keep travellers on the same flight and fare class in one PNR where possible, with seat and baggage add-ons locked before issue."
+      vegTip: "Airline meals are the main food control on travel day.",
+      localTip: "Name one coordinator for travel-morning schedule changes, and keep seat plus baggage add-ons locked before tickets are issued.",
+      bandNote: "group flights + typical ground add-ons"
     }
   };
 
@@ -86,10 +94,10 @@
   };
 
   var WINDOWS = {
-    urgent: { label: "Within 30 days", mult: 1.18, tip: "Short-notice flights cost more — prioritise visa-free destinations (Thailand, Sri Lanka, Malaysia) or domestic trips unless visas are already held." },
-    soon: { label: "1–3 months away", mult: 1.0, tip: "Sweet spot for pre-arranged e-visas (Dubai, Singapore, Vietnam) and reasonable return fares from Chennai or Bengaluru." },
-    planned: { label: "3–6 months away", mult: 0.94, tip: "Best window to lock low-fare flight buckets and preferred family rooms." },
-    peak: { label: "Peak season (Dec–Jan / Diwali / May)", mult: 1.25, tip: "Peak holiday dates sell out hotels and direct flights fast — lock flights 60–90 days ahead." }
+    urgent: { label: "Within 30 days", mult: 1.18 },
+    soon: { label: "1–3 months away", mult: 1.0 },
+    planned: { label: "3–6 months away", mult: 0.94 },
+    peak: { label: "Peak season (Dec–Jan / Diwali / May)", mult: 1.25 }
   };
 
   var MEALS = {
@@ -101,16 +109,68 @@
   var CITIES = {
     chennai: "Chennai (MAA)",
     bengaluru: "Bengaluru (BLR)",
-    ambur_vellore: "Ambur / Vellore / Tirupattur (via MAA or BLR)",
+    ambur_vellore: "Ambur / Vellore / Tirupattur",
     hyderabad: "Hyderabad (HYD)",
     mumbai: "Mumbai (BOM)",
     delhi: "Delhi (DEL)",
     other: "Other Indian city"
   };
 
+  function escHtml(value) {
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
   function fmtInr(n) {
     var rounded = Math.round(n / 1000) * 1000;
     return "₹" + rounded.toLocaleString("en-IN");
+  }
+
+  function timingTip(destKey, winKey) {
+    if (destKey === "india_pilgrimage") {
+      if (winKey === "urgent") return "Tirumala darshan slots and trains sell out quickly — check the monthly TTD quota and IRCTC Tatkal clocks before you lock dates.";
+      if (winKey === "peak") return "Festival and school-holiday pilgrimage dates fill hotels near Tirumala and major junctions — book rooms as soon as darshan slots are confirmed.";
+      if (winKey === "planned") return "A 3–6 month window is enough to align darshan slots, train Tatkal plans and family rooms without last-minute fare jumps.";
+      return "One to three months ahead is a practical window for Tirumala, Nakoda Ji and South India temple circuits.";
+    }
+    if (destKey === "corporate_group") {
+      if (winKey === "urgent") return "Inside 30 days, group seats split across fare buckets quickly — send names and dates immediately so the team can stay on one PNR.";
+      if (winKey === "peak") return "Peak domestic dates sell out preferred timings first — lock group seats 60–90 days ahead where the airline allows.";
+      if (winKey === "planned") return "A 3–6 month window is the cleanest time to hold group seats, bags and veg-meal remarks before fare buckets move.";
+      return "One to three months ahead is usually enough to compare group timings and keep colleagues on the same flight.";
+    }
+    if (destKey === "thailand" || destKey === "srilanka" || destKey === "malaysia") {
+      if (winKey === "urgent") return "These routes are useful for short-notice trips — still re-check current arrival-card or entry rules before you pay.";
+      if (winKey === "peak") return "Peak holiday dates sell out direct flights and family rooms first — lock this route 60–90 days ahead.";
+      if (winKey === "planned") return "A 3–6 month window is the best time to lock lower fare buckets and preferred family rooms.";
+      return "One to three months ahead is a comfortable window for this route, with time to re-check current entry rules.";
+    }
+    if (winKey === "urgent") return "Short-notice flights cost more — only proceed if the visa or e-visa can still be issued before departure.";
+    if (winKey === "peak") return "Peak holiday dates sell out hotels and direct flights fast — lock flights 60–90 days ahead.";
+    if (winKey === "planned") return "Best window to lock low-fare flight buckets and preferred family rooms, with time for e-visa queries.";
+    return "Sweet spot for pre-arranged e-visas and reasonable return fares from Chennai or Bengaluru.";
+  }
+
+  function mealNote(destKey, meal) {
+    if (destKey === "corporate_group") {
+      if (meal === MEALS.jain) return "Request VJML Jain meals on every PNR at least 48 hours before departure.";
+      if (meal === MEALS.flexible_veg) return "Request vegetarian meals on every PNR and confirm low-cost carrier meal rules before check-in.";
+      return "Request VGML vegetarian meals on every PNR at least 48 hours before departure.";
+    }
+    return meal.note;
+  }
+
+  function groupNote(destKey, group) {
+    if (destKey === "corporate_group") {
+      return "Keep travellers on the same flight and fare class in one PNR where possible, with seat and baggage add-ons locked before issue.";
+    }
+    if (destKey === "india_pilgrimage" && group === GROUPS.family_seniors) {
+      return "Prefer slower pacing, confirmed darshan slots, and hotel rooms with lifts when travelling with senior citizens.";
+    }
+    return group.note;
   }
 
   function initWidget(root) {
@@ -125,7 +185,8 @@
     var winEl = form.querySelector("[name='window']");
 
     function render() {
-      var d = DESTINATIONS[destEl.value] || DESTINATIONS.dubai;
+      var destKey = destEl.value;
+      var d = DESTINATIONS[destKey] || DESTINATIONS.dubai;
       var g = GROUPS[groupEl.value] || GROUPS.couple;
       var w = WINDOWS[winEl.value] || WINDOWS.soon;
       var m = MEALS[mealEl.value] || MEALS.pure_veg;
@@ -148,21 +209,21 @@
 
       out.innerHTML =
         '<div class="tr-band">' +
-          '<p class="tr-band-kicker">Estimated planning band (' + g.label + ' · ' + d.nights + ')</p>' +
-          '<p class="tr-band-num">' + fmtInr(low) + ' – ' + fmtInr(high) + '</p>' +
-          '<p class="tr-band-note">Planning range only (land + return flights from ' + cityLabel + '). Live fares and hotel rates are confirmed on WhatsApp at the time of booking — all SJ Tours quotes are shared as final after-tax amounts.</p>' +
-        '</div>' +
+          '<p class="tr-band-kicker">Estimated planning band (' + escHtml(g.label) + " · " + escHtml(d.nights) + ")</p>" +
+          '<p class="tr-band-num">' + escHtml(fmtInr(low) + " – " + fmtInr(high)) + "</p>" +
+          '<p class="tr-band-note">Planning range only (' + escHtml(d.bandNote) + " from " + escHtml(cityLabel) + "). " + escHtml(destKey === "corporate_group" ? "Live group fares are confirmed on WhatsApp at ticketing — all SJ Tours quotes are shared as final after-tax amounts." : "Live fares and hotel rates are confirmed on WhatsApp at the time of booking — all SJ Tours quotes are shared as final after-tax amounts.") + "</p>" +
+        "</div>" +
         '<ul class="tr-checklist">' +
-          '<li><strong>Visa &amp; entry:</strong> ' + d.visa + '</li>' +
-          '<li><strong>Pure-veg / Jain dining:</strong> ' + d.vegTip + ' ' + m.note + '</li>' +
-          '<li><strong>Group &amp; comfort tip:</strong> ' + g.note + '</li>' +
-          '<li><strong>Timing note:</strong> ' + w.tip + '</li>' +
-          '<li><strong>On-ground logistics:</strong> ' + d.localTip + '</li>' +
-        '</ul>' +
+          "<li><strong>Visa &amp; entry:</strong> " + escHtml(d.visa) + "</li>" +
+          "<li><strong>Pure-veg / Jain dining:</strong> " + escHtml((d.vegTip + " " + mealNote(destKey, m)).trim()) + "</li>" +
+          "<li><strong>Group &amp; comfort tip:</strong> " + escHtml(groupNote(destKey, g)) + "</li>" +
+          "<li><strong>Timing note:</strong> " + escHtml(timingTip(destKey, winEl.value)) + "</li>" +
+          "<li><strong>On-ground logistics:</strong> " + escHtml(d.localTip) + "</li>" +
+        "</ul>" +
         '<div class="buy-row" style="margin-top:16px">' +
           '<a class="btn btn-wa" data-track="whatsapp_click" href="' + waHref + '" target="_blank" rel="noopener">Send this trip brief on WhatsApp</a>' +
           '<a class="btn btn-ghost" href="/family-trip-budget">Open detailed rupee calculator</a>' +
-        '</div>';
+        "</div>";
     }
 
     form.addEventListener("change", render);
