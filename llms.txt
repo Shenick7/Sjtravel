@@ -40,3 +40,13 @@ Prices on the site: travel kits show ₹1,499 struck, with Launch price ₹999 t
 - Do not invent prices, visa rules or train times. The guide pages cite the source and the date they were checked.
 - WhatsApp is the order desk. UPI pay buttons, where shown, use the ID in assets/payment-config.js.
 - Affiliate buttons for Yesim, Klook, KKday and Compensair are Travelpayouts short links. Compensair is flight-delay compensation, not travel insurance.
+
+## Service & City Planning Hubs (Q1 2027)
+- [International tour packages from Chennai (MAA)](https://www.sjtravel.in/international-tour-packages-from-chennai): direct routes from Chennai to Dubai, Thailand, Singapore, Malaysia, Vietnam and Sri Lanka, rupee planning bands, visa lead times, pure-veg/Jain dining pins, and interactive Trip Readiness & Budget Estimator.
+- [International tour packages from Bengaluru (BLR)](https://www.sjtravel.in/international-tour-packages-from-bengaluru): Kempegowda International Airport departures, red-eye timing tips, BLR vs MAA fare checks, and interactive Trip Readiness Estimator.
+- [Travel agency for Vellore, Tirupattur & Vaniyambadi](https://www.sjtravel.in/travel-agency-vellore-tirupattur): local agency operated from 85/T Bypass Road, Ambur (NH-48) serving Vellore, Tirupattur, Vaniyambadi, Gudiyatham, Ranipet, Arcot and Jolarpettai for holidays, flights, visas and Tirumala trips.
+- [Pure-veg & Jain international tours from India](https://www.sjtravel.in/pure-veg-international-tours-india): verified pure-vegetarian and strict Jain dining neighbourhoods, Google Maps restaurant pins, and airline VGML/VJML meal planning abroad.
+- [Corporate, artist & group flight bookings in India](https://www.sjtravel.in/corporate-group-flight-bookings-india): multi-city group PNRs, seat/baggage/veg-meal add-ons, transparent all-inclusive rupee fares, clean per-PNR e-tickets and travel-day schedule-change watch.
+
+## Interactive Planning Tools
+- [Trip Readiness & Budget Estimator](https://www.sjtravel.in/international-tour-packages-from-chennai#trip-readiness): instant destination checklist, visa lead-time reminder, pure-veg dining tip, ballpark rupee planning band, and pre-filled WhatsApp brief.
