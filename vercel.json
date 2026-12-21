@@ -193,6 +193,10 @@
       "destination": "/visa-free-finder.html"
     },
     {
+      "source": "/visa-checker",
+      "destination": "/visa-checker.html"
+    },
+    {
       "source": "/family-trip-budget",
       "destination": "/family-trip-budget.html"
     },

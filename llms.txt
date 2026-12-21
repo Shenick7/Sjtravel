@@ -31,6 +31,7 @@ Prices on the site: travel kits show ₹1,499 struck, with Launch price ₹999 t
 - [Jain food in Colombo](https://www.sjtravel.in/jain-food-colombo): What to ask in a vegetable curry. No unverified restaurant list.
 - [Visa-free and visa-on-arrival countries](https://www.sjtravel.in/visa-free-countries-indian-passport): The MEA lists, plus the Thailand change from 15 September 2026.
 - [Visa-free country finder](https://www.sjtravel.in/visa-free-finder): Search the MEA lists. Thailand uses the 30-day rule from 15 September 2026.
+- [Indian passport visa and pure-veg readiness checker](https://www.sjtravel.in/visa-checker): 12 destinations, visa category, documents, pure-veg ease and a 5-day rupee planning band. Confirm embassy/VFS rules before booking.
 - [Family trip budget, in rupees](https://www.sjtravel.in/family-trip-budget): Your quotes in, a rupee total out. No sample prices.
 - [A Dubai budget from Chennai](https://www.sjtravel.in/dubai-tour-package-from-chennai): The lines to add up. The kit’s published band. No invented rates.
 - [A Thailand budget from Chennai](https://www.sjtravel.in/thailand-budget-from-chennai): What to add up, the 30-day rule, and the kit’s published band.
@@ -50,3 +51,4 @@ Prices on the site: travel kits show ₹1,499 struck, with Launch price ₹999 t
 
 ## Interactive Planning Tools
 - [Trip Readiness & Budget Estimator](https://www.sjtravel.in/international-tour-packages-from-chennai#trip-readiness): instant destination checklist, visa lead-time reminder, pure-veg dining tip, ballpark rupee planning band, and pre-filled WhatsApp brief.
+- [Visa & Pure-Veg Readiness Checker](https://www.sjtravel.in/visa-checker): filter 12 destinations by visa category and pure-veg ease, then WhatsApp Shenick with the selected country.
