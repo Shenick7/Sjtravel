@@ -290,6 +290,12 @@ def translate_page(f, lang, st, available, alts_abs, alts_rel, live):
             for node in run:
                 node.extract()
         for el, a in list(attr_targets(soup)):
+            # Body-run translation can already replace an inline element's
+            # aria-label. If that translated value still contains a Latin
+            # brand such as WhatsApp, attr_targets sees it again; skip it
+            # unless the current text is still an English source string.
+            if sid(el[a]) not in st:
+                continue
             el[a] = BeautifulSoup(tr(el[a]), "html.parser").get_text()
     # links
     for el in soup.find_all(["a", "link", "img", "script", "source", "form", "iframe"]):
