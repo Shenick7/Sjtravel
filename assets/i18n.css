@@ -41,3 +41,11 @@ html:is([lang^="ta"],[lang^="kn"],[lang^="te"]) :is(h1,h2,h3,p,li,td,th,a){overf
 a[data-i18n-en]::after{content:"EN";display:inline-block;margin-left:6px;padding:0 5px;border:1px solid currentColor;border-radius:4px;font:700 .62rem/1.5 system-ui,sans-serif;letter-spacing:.04em;opacity:.7;vertical-align:middle;text-transform:none}
 /* Indian scripts need taller lines than the tight English ones */
 html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"],[lang^="bn"]) :is(.cookie-note p,.kicker,.crumbs,.hc-kicker,.hc-foot,.article-meta,.btn,figcaption,small){line-height:1.5!important}
+/* phones: Indian-script cookie notes run to 4-6 lines, so let the box grow
+   and put the buttons under the text instead of clipping the text at 72px */
+@media (max-width:720px){
+html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"],[lang^="bn"]) .cookie-note{max-height:none;flex-wrap:wrap;padding:8px 12px}
+html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"],[lang^="bn"]) .cookie-note p{flex:1 1 100%;font-size:13px}
+html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"],[lang^="bn"]) .cookie-note .row{width:100%;justify-content:flex-end}
+html:is([lang^="ta"],[lang^="kn"],[lang^="te"],[lang^="hi"],[lang^="mr"],[lang^="bn"]) body:has(#cookieNote:not([hidden])){padding-bottom:150px}
+}
