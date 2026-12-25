@@ -3,7 +3,7 @@
    Core pages and the new guides are cached so they open offline.
    If a page was never opened and the network is down, /offline.html is shown.
    Cache name bumps when the shell changes so old copies are dropped. */
-var CACHE = "sj-shell-v8";
+var CACHE = "sj-shell-v9";
 var CORE = [
   "/",
   "/offline.html",
@@ -20,9 +20,10 @@ var CORE = [
   "/vietnam-travel-kit",
   "/holiday-packages",
   "/visa-help",
-  "/rti-drafts",
   "/tirumala-darshan-tickets",
   "/read",
+  "/read/dubai-metro-timings-and-nol-card-tourists-india",
+  "/read/bangkok-and-pattaya-5-days-family-itinerary",
   "/irctc-tatkal-booking",
   "/irctc-waitlist-confirmation",
   "/tatkal-booking-window",
