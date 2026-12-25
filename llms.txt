@@ -18,7 +18,7 @@ Prices on the site: travel kits show ₹1,499 struck, with Launch price ₹999 t
 - [Travel guides](https://www.sjtravel.in/guides)
 - [Home](https://www.sjtravel.in/): kits, bundles, Flight Finder, visa help.
 - [Special flight fares from Chennai](https://www.sjtravel.in/deals): recently found fares. The address stays /deals.
-- [RTI and complaint drafts](https://www.sjtravel.in/rti-drafts): ₹499 per draft, ordered on WhatsApp. The page stays published. It is not in the main menu, the services lists, or the footer.
+- [Visa help](https://www.sjtravel.in/visa-help): visa guidance. The old /rti-drafts address now redirects here.
 
 ## Guides and tools
 - [Tirumala darshan tickets](https://www.sjtravel.in/tirumala-darshan-tickets): Official TTD site, the Rs.300 special-entry ticket, and the allotted time slot.

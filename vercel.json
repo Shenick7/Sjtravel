@@ -324,6 +324,24 @@
   ],
   "headers": [
     {
+      "source": "/read/_article-template",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/read/_article-template.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
       "source": "/content/(.*\\.(?:png|jpe?g|webp|avif))",
       "headers": [
         {

@@ -54,3 +54,19 @@ if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/sw.js").catch(function () {});
   });
 }
+
+(function () {
+  function addSkip() {
+    if (document.querySelector(".skip-link")) return;
+    var main = document.querySelector("main");
+    if (!main) return;
+    if (!main.id) main.id = "main";
+    var a = document.createElement("a");
+    a.className = "skip-link";
+    a.href = "#" + main.id;
+    a.textContent = "Skip to content";
+    document.body.insertBefore(a, document.body.firstChild);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addSkip);
+  else addSkip();
+})();

@@ -211,7 +211,7 @@ def inject(html, head, bar):
 
 def absolutize(href, base_file):
     """Turn a relative link into a root-relative one, as seen from base_file."""
-    if not href or href.startswith(("/", "#", "http:", "https:", "mailto:", "tel:", "data:", "javascript:", "sms:", "whatsapp:")):
+    if not href or href.startswith(("/", "#", "http:", "https:", "mailto:", "tel:", "data:", "javascript:", "sms:", "whatsapp:", "upi:")):
         return href
     base_dir = os.path.dirname(base_file)
     joined = os.path.normpath(os.path.join("/", base_dir, href)).replace(os.sep, "/")
@@ -501,6 +501,10 @@ def update_sitemap(ready):
                 alts[code] = SITE + f"/{code}" + ("" if url == "/" else url)
         links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{hl[c]}" href="{u}"/>' for c, u in alts.items())
         links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{alts["en"]}"/>'
+        # Keep the English URL in the sitemap even when it was never added to the
+        # hand-maintained base list. Language URLs stay in this generated block only.
+        if f"<loc>{alts['en']}</loc>" not in xml:
+            entries.append(f"  <url>\n    <loc>{alts['en']}</loc>{links}\n  </url>")
         for code in CODES:
             if code in alts:
                 entries.append(f"  <url>\n    <loc>{alts[code]}</loc>{links}\n  </url>")
