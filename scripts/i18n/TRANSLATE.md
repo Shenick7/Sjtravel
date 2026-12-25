@@ -37,6 +37,16 @@ publishing or editing any English page.
   command, not by editing the /ta /kn /te /hi /mr /bn pages by hand; `build`
   rewrites those pages from the strings, so hand edits there are lost.
 
+## Home page (index.html) — where a new article's card goes
+
+- Put the new article's card at the top of the "Latest from Travel Notes"
+  grid (`<div class="svc-grid" id="latest-notes">`) and keep 6 cards there.
+  Never put article cards in the "Trips we run" grid; that grid is for services.
+- Don't delete the `<!-- i18n:... -->` blocks (language bar, hreflang) by hand.
+  `build.py build` rewrites them. If build stops with "missing translations
+  for index.html/read.html", translate those strings first (steps above);
+  building without them would take that language off the whole site.
+
 ## Rules that matter
 
 - Keep every HTML tag and attribute exactly as in the English. Translate only
