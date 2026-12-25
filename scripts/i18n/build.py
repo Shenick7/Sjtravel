@@ -443,6 +443,16 @@ def rt_block(f, lang, html, st, available=()):
 def cmd_build():
     pages = load(PAGES_FILE, [])
     ready = {code: set(ready_pages(code, pages)) for code in CODES}
+    # Safety stop: if the home page or the Travel Notes index lost even one
+    # translated sentence, building now would take that language off the whole
+    # site (no language bar anywhere). Translate first: build.py todo <lang>.
+    for code in CODES:
+        if os.path.isdir(os.path.join(ROOT, code)):
+            gone = [f for f in ("index.html", "read.html") if f in pages and f not in ready[code]]
+            if gone:
+                sys.exit(f"stopped: {code} is missing translations for {', '.join(gone)}. "
+                         f"Run: python3 scripts/i18n/build.py extract; build.py todo {code}; "
+                         f"translate; build.py merge {code} <file>; then build again.")
     # every English page gets the CSS + bar; translated ones also get hreflang
     all_en = sorted(
         os.path.relpath(os.path.join(d, n), ROOT).replace(os.sep, "/")
