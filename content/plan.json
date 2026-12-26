@@ -319,7 +319,7 @@
   "intent": "commercial",
   "pillar": "itineraries",
   "best_publish_month": "November",
-  "status": "idea"
+  "status": "published"
  },
  {
   "keyword": "Singapore and Malaysia combined 7 days family itinerary",
@@ -383,7 +383,8 @@
   "intent": "informational",
   "pillar": "pilgrimage",
   "best_publish_month": "August",
-  "status": "idea"
+  "status": "published",
+  "note": "Published 26 Dec 2026 as Kashi Vishwanath darshan booking, all-India framing per founder rule."
  },
  {
   "keyword": "first international trip from Chennai documents checklist",
