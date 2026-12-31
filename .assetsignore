@@ -1,0 +1,14 @@
+scripts/
+api/
+worker/
+wrangler.jsonc
+vercel.json
+*.md
+*.xlsx
+*.py
+__pycache__/
+.git/
+node_modules/
+sponsor-*
+flyers/
+content/*.json
