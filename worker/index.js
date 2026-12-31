@@ -56,6 +56,15 @@ export default {
     if (url.pathname === "/api/airports") return addHeaders(await callApi(airportsHandler, request, env), url);
     if (url.pathname === "/api/cheapest-dates") return addHeaders(await callApi(cheapestDatesHandler, request, env), url);
     if (url.pathname.startsWith("/api/")) return addHeaders(new Response("Not found", { status: 404 }), url);
-    return addHeaders(await env.ASSETS.fetch(request), url);
+    const asset = await env.ASSETS.fetch(request);
+    if (url.pathname.startsWith("/downloads/")) {
+      const headers = new Headers(asset.headers);
+      const name = url.pathname.split("/").pop() || "download";
+      if (name.endsWith(".pdf")) headers.set("Content-Type", "application/pdf");
+      if (name.endsWith(".docx")) headers.set("Content-Type", "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
+      if (asset.ok) headers.set("Content-Disposition", `attachment; filename="${name}"`);
+      return addHeaders(new Response(asset.body, { status: asset.status, statusText: asset.statusText, headers }), url);
+    }
+    return addHeaders(asset, url);
   },
 };
