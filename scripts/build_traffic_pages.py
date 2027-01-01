@@ -176,7 +176,7 @@ def cta_html(page: dict) -> str:
     if page.get("kit"):
         name, path, msg = page["kit"]
         bits.append(
-            f'<a class="btn btn-wa" data-track="kit_cta_click" data-kit="{esc(name)}" href="{esc(wa(msg))}" target="_blank" rel="noopener">WhatsApp for the {esc(name)} kit — ₹999</a>'
+            f'<a class="btn btn-wa" data-track="kit_cta_click" data-kit="{esc(name)}" href="{esc(wa(msg))}" target="_blank" rel="noopener">WhatsApp for the {esc(name)} kit — ₹1,499</a>'
         )
     label, msg = page["wa"]
     bits.append(
@@ -271,8 +271,8 @@ FOOTER = """<footer class="site">
         <div>
           <h3>Shop</h3>
           <ul>
-            <li><a href="/travel-kits">Travel Kits — <s class="list-price">₹1,499</s> Launch price ₹999 till 31 Dec 2026</a></li>
-            <li><a href="/travel-kits#bundles">Bundles — launch prices till 31 Dec: 3 for ₹1,999 · 5 for ₹3,499 · all 6 for ₹3,999</a></li>
+            <li><a href="/travel-kits">Travel Kits — ₹1,499</a></li>
+            <li><a href="/travel-kits#bundles">Bundles — prices: 3 for ₹2,999 · 5 for ₹4,999 · all 6 for ₹5,499</a></li>
             <li><a href="/holiday-packages">Holiday Packages</a></li>
             <li><a href="/flight-finder">Flight Finder — ₹199</a></li>
           </ul>
@@ -666,8 +666,8 @@ def update_guides(pages: list[dict]) -> None:
             raise SystemExit("guides faq anchor missing")
         text = text.replace(faq_anchor, tool_block + "\n      " + faq_anchor, 1)
     text = text.replace(
-        "Free guides from our kits — the parts travellers ask us about most. Each guide ends with the full kit for that trip (₹999) if you want the complete plan.",
-        "Free guides for Indian travellers — Tirumala and Tirupati, IRCTC Tatkal and waitlists, Jain food abroad, visa rules, and budgets in rupees. The country kits (₹999) are linked where a kit exists.",
+        "Free guides from our kits — the parts travellers ask us about most. Each guide ends with the full kit for that trip (₹1,499) if you want the complete plan.",
+        "Free guides for Indian travellers — Tirumala and Tirupati, IRCTC Tatkal and waitlists, Jain food abroad, visa rules, and budgets in rupees. The country kits (₹1,499) are linked where a kit exists.",
     )
     path.write_text(text, encoding="utf-8")
 
@@ -718,7 +718,7 @@ def write_llms(pages: list[dict]) -> None:
         "",
         "> Travel kits, flight finding and plain-language guides for Indian travellers, from Ambur, Tamil Nadu. Orders and payment are handled on WhatsApp at +91 95669 77211. Shenick Jain runs the company.",
         "",
-        "The public site is https://www.sjtravel.in/. Prices on the site: travel kits ₹999 each, any 3 for ₹1,999, all 6 for ₹3,999, Flight Finder ₹199. Kit budgets are the company's own planning bands for land costs and exclude flights unless a page says otherwise.",
+        "The public site is https://www.sjtravel.in/. Prices on the site: travel kits ₹1,499 each, any 3 for ₹2,999, all 6 for ₹5,499, Flight Finder ₹199. Kit budgets are the company's own planning bands for land costs and exclude flights unless a page says otherwise.",
         "",
         "## Guides",
     ]
