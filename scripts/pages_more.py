@@ -75,7 +75,7 @@ add(
         ]},
         {"h2": "What to carry, and the kit", "p": [
             "Thepla, khakhra, roasted chana and dry snacks cover a late museum afternoon. They are a backup, not a meal plan.",
-            "The Thailand kit (₹999) is the day-by-day plan, the food notes, the visa steps and the budget worksheet. This page is the ordering rule. The kit is the rest of the trip.",
+            "The Thailand kit (₹1,499) is the day-by-day plan, the food notes, the visa steps and the budget worksheet. This page is the ordering rule. The kit is the rest of the trip.",
         ]},
     ],
     kit=("Thailand", "/thailand-travel-kit", "Hi, I want the Thailand kit (from /jain-food-bangkok)"),
@@ -86,10 +86,10 @@ add(
         ("Is jay food Jain?", "Not by itself. Ask about egg, milk, onion and garlic. The sign only tells you to start the question."),
         ("Why are there no restaurant names?", "We did not verify a current Jain menu on a restaurant’s own site on 17 Nov 2026. A closed listing is named only so you do not go to it: Govinda’s at Siyak, reported closed."),
         ("What should we carry?", "Dry snacks from home for the gap between meals. Say the full Jain sentence at the restaurant."),
-        ("Does the Thailand kit name places?", "It is the longer food and day plan, ₹999, sent on WhatsApp after you pay. This page stays inside what we could check."),
+        ("Does the Thailand kit name places?", "It is the longer food and day plan, ₹1,499, sent on WhatsApp after you pay. This page stays inside what we could check."),
     ],
     related=[
-        ("/thailand-travel-kit", "Thailand kit — ₹999", "Day plan, food notes, visa steps, budget worksheet."),
+        ("/thailand-travel-kit", "Thailand kit — ₹1,499", "Day plan, food notes, visa steps, budget worksheet."),
         ("/thailand-budget-from-chennai", "Thailand budget from Chennai", "What to add up. No invented hotel rates."),
         ("/thailand-30-day-visa-free", "30-day visa-free rule", "The September 2026 change, and the TDAC."),
         ("/jain-food-dubai", "Jain food in Dubai", "The same ordering rule, for Dubai."),
@@ -118,7 +118,7 @@ add(
         ]},
         {"h2": "Little India is the practical start", "p": [
             "Serangoon Road is where Indian grocery shops and vegetarian restaurants are concentrated. Start there for an Indian vegetarian meal, then use the sentence above. Being in Little India does not mean the default dish is Jain.",
-            "Carry thepla or khakhra for the gap. The Singapore kit (₹999) has the longer food notes and the 5-day plan.",
+            "Carry thepla or khakhra for the gap. The Singapore kit (₹1,499) has the longer food notes and the 5-day plan.",
         ]},
     ],
     kit=("Singapore", "/singapore-travel-kit", "Hi, I want the Singapore kit (from /jain-food-singapore)"),
@@ -129,10 +129,10 @@ add(
         ("Can we trust a vegetarian sign?", "It rules meat out. It does not rule out onion, garlic, egg or potato. Ask."),
         ("Which restaurant is safe?", "This page will not name one we did not verify on 17 Nov 2026. Use the sentence, and the kit if you want the longer notes."),
         ("Where should we look first?", "Serangoon Road, for Indian vegetarian food, and then ask. The street is not a guarantee."),
-        ("Is the kit the restaurant list?", "The kit is the 5-day plan, food notes, visa steps and budget worksheet, ₹999 on WhatsApp."),
+        ("Is the kit the restaurant list?", "The kit is the 5-day plan, food notes, visa steps and budget worksheet, ₹1,499 on WhatsApp."),
     ],
     related=[
-        ("/singapore-travel-kit", "Singapore kit — ₹999", "5-day plan and food notes."),
+        ("/singapore-travel-kit", "Singapore kit — ₹1,499", "5-day plan and food notes."),
         ("/singapore-5-days-family", "Singapore in 5 days", "A family pacing of the city."),
         ("/jain-food-kuala-lumpur", "Jain food in Kuala Lumpur", "Saravana Bhavan branches we could verify, and the same sentence."),
         ("/jain-food-dubai", "Jain food in Dubai", "Bur Dubai and Karama."),
@@ -168,7 +168,7 @@ add(
             "Malay and Chinese dishes that look vegetarian can still be seasoned with shrimp paste or dried fish. If you are not in an Indian vegetarian kitchen, ask what the sauce is made of before you order.",
         ]},
         {"h2": "The kit", "p": [
-            "The Malaysia kit (₹999) is the Kuala Lumpur plan, the day trips, the food notes and the budget worksheet. This page is only the food check we could source.",
+            "The Malaysia kit (₹1,499) is the Kuala Lumpur plan, the day trips, the food notes and the budget worksheet. This page is only the food check we could source.",
         ]},
     ],
     kit=("Malaysia", "/malaysia-travel-kit", "Hi, I want the Malaysia kit (from /jain-food-kuala-lumpur)"),
@@ -179,10 +179,10 @@ add(
         ("Is Saravana Bhavan Jain?", "Its Malaysia site lists it as South Indian vegetarian. It does not publish a Jain menu. Ask, every time, including for sambar and chutney."),
         ("Which branch is in Brickfields?", "The site lists 196, Jalan Tun Sambanthan. Confirm the door on their branch page the week you travel. Addresses change."),
         ("What if we are in a Malay restaurant?", "Ask whether the sauce uses shrimp paste or dried fish, even if the board says vegetable."),
-        ("Where is the rest of the plan?", "The Malaysia kit, ₹999, on WhatsApp."),
+        ("Where is the rest of the plan?", "The Malaysia kit, ₹1,499, on WhatsApp."),
     ],
     related=[
-        ("/malaysia-travel-kit", "Malaysia kit — ₹999", "Kuala Lumpur and day trips."),
+        ("/malaysia-travel-kit", "Malaysia kit — ₹1,499", "Kuala Lumpur and day trips."),
         ("/malaysia-visa-free-for-indians", "Malaysia entry for Indians", "30 days until 31 December 2026, and the MDAC."),
         ("/jain-food-singapore", "Jain food in Singapore", "The same sentence, across the causeway."),
         ("/jain-food-bangkok", "Jain food in Bangkok", "What to say, and what jay does not mean."),
@@ -209,7 +209,7 @@ add(
             "Indian vegetarian restaurants are the easier start, and you still say the Jain sentence. We are not printing names we did not check.",
         ]},
         {"h2": "Carry a backup", "p": [
-            "Thepla, khakhra and roasted chana cover a late return from a day trip. The Sri Lanka kit (₹999) has the longer food notes, the entry steps and the budget worksheet.",
+            "Thepla, khakhra and roasted chana cover a late return from a day trip. The Sri Lanka kit (₹1,499) has the longer food notes, the entry steps and the budget worksheet.",
         ]},
     ],
     kit=("Sri Lanka", "/sri-lanka-travel-kit", "Hi, I want the Sri Lanka kit (from /jain-food-colombo)"),
@@ -223,7 +223,7 @@ add(
         ("Does the kit include entry rules?", "Yes. The Sri Lanka kit includes entry steps. There is also a free entry guide on this site."),
     ],
     related=[
-        ("/sri-lanka-travel-kit", "Sri Lanka kit — ₹999", "Food notes, entry steps, budget worksheet."),
+        ("/sri-lanka-travel-kit", "Sri Lanka kit — ₹1,499", "Food notes, entry steps, budget worksheet."),
         ("/sri-lanka-entry-steps", "Sri Lanka entry steps", "ETA, documents, and the fake-website warning."),
         ("/jain-food-kuala-lumpur", "Jain food in Kuala Lumpur", "Branches we could verify."),
         ("/jain-food-dubai", "Jain food in Dubai", "Where the kitchens actually are."),
@@ -350,7 +350,7 @@ add(
     related=[
         ("/dubai-budget-from-chennai", "Dubai budget from Chennai", "What to add up, and the kit’s own band."),
         ("/thailand-budget-from-chennai", "Thailand budget from Chennai", "The 30-day rule, and the kit’s own band."),
-        ("/#kits", "Travel kits — ₹999", "The longer worksheet is inside the kit."),
+        ("/#kits", "Travel kits — ₹1,499", "The longer worksheet is inside the kit."),
         ("/flight-finder", "Flight Finder — ₹199", "We search, you type the fare in here if you want."),
     ],
     sources=[
@@ -392,11 +392,11 @@ add(
         ("What will four nights in Dubai cost?", "Whatever your flight and hotel quotes add up to. This page does not print a sample hotel rate."),
         ("What is the ₹1,07,000–₹1,59,000 figure?", "The land-cost band printed on the Dubai kit for 4 travellers, flights extra. It is the kit’s figure."),
         ("Are the buttons ads?", "Yes. Yesim is an eSIM. Klook and KKday sell tours, activities and hotels. Compensair is flight-delay compensation, not insurance. Flight search uses marker 600744. You pay the company you book with."),
-        ("Can you book it?", "A holiday package is a separate quote on WhatsApp. The kit is ₹999 if you want the worksheet and the plan to do it yourselves."),
+        ("Can you book it?", "A holiday package is a separate quote on WhatsApp. The kit is ₹1,499 if you want the worksheet and the plan to do it yourselves."),
     ],
     related=[
         ("/family-trip-budget", "Budget calculator", "Type your own quotes."),
-        ("/dubai-travel-kit", "Dubai kit — ₹999", "The plan and the published band."),
+        ("/dubai-travel-kit", "Dubai kit — ₹1,499", "The plan and the published band."),
         ("/jain-food-dubai", "Jain food in Dubai", "Bur Dubai and Karama."),
         ("/read/dubai-visa-for-indians-documents-cost", "Dubai visa article", "Documents. Re-check the official fee."),
         ("/cheapest-months-chennai-dubai", "Cheaper months, Chennai–Dubai", "When fares are usually lower, and how to check."),
@@ -445,7 +445,7 @@ add(
     ],
     related=[
         ("/family-trip-budget", "Budget calculator", "Type the quotes you have."),
-        ("/thailand-travel-kit", "Thailand kit — ₹999", "Bangkok and Phuket plan, and the published band."),
+        ("/thailand-travel-kit", "Thailand kit — ₹1,499", "Bangkok and Phuket plan, and the published band."),
         ("/thailand-30-day-visa-free", "30-day visa-free rule", "TDAC and what to carry."),
         ("/jain-food-bangkok", "Jain food in Bangkok", "The sentence to say."),
         ("/read/best-time-to-visit-thailand-family", "When to go", "Weather by month, for a family from Chennai."),
@@ -481,7 +481,7 @@ add(
             "The Malaysia Digital Arrival Card, submitted online within three days before arrival, at the immigration MDAC page. It is the government’s form. A site that charges you to “process” it is not the form.",
         ]},
         {"h2": "After you land", "p": [
-            "Kuala Lumpur food for a Jain family is a separate page: Saravana Bhavan branches we could verify, and the sentence you still have to say. The Malaysia kit is the day plan and the budget worksheet, ₹999.",
+            "Kuala Lumpur food for a Jain family is a separate page: Saravana Bhavan branches we could verify, and the sentence you still have to say. The Malaysia kit is the day plan and the budget worksheet, ₹1,499.",
             "Stay, tours and an eSIM are affiliate links below if you want to book them yourself. They are not part of the visa rule.",
         ]},
     ],
@@ -496,7 +496,7 @@ add(
         ("Where is the MDAC?", "https://imigresen-online.imi.gov.my/mdac/main — the immigration department’s form, within three days before you arrive."),
     ],
     related=[
-        ("/malaysia-travel-kit", "Malaysia kit — ₹999", "Kuala Lumpur plan and budget worksheet."),
+        ("/malaysia-travel-kit", "Malaysia kit — ₹1,499", "Kuala Lumpur plan and budget worksheet."),
         ("/jain-food-kuala-lumpur", "Jain food in Kuala Lumpur", "Verified branches, and the sentence to say."),
         ("/visa-free-finder", "Visa-free finder", "Other countries on the MEA lists."),
         ("/visa-help", "Visa help", "If your trip is not this waiver."),

@@ -53,8 +53,8 @@ FOOTER = """<footer class="site">
         <div>
           <h3>Shop</h3>
           <ul>
-            <li><a href="/travel-kits">Travel Kits — <s class="list-price">₹1,499</s> Launch price ₹999 till 31 Dec 2026</a></li>
-            <li><a href="/travel-kits#bundles">Bundles — launch prices till 31 Dec: 3 for ₹1,999 · 5 for ₹3,499 · all 6 for ₹3,999</a></li>
+            <li><a href="/travel-kits">Travel Kits — ₹1,499</a></li>
+            <li><a href="/travel-kits#bundles">Bundles — prices: 3 for ₹2,999 · 5 for ₹4,999 · all 6 for ₹5,499</a></li>
             <li><a href="/holiday-packages">Holiday Packages</a></li>
             <li><a href="/flight-finder">Flight Finder — ₹199</a></li>
           </ul>
@@ -325,7 +325,7 @@ COMMON_PROOF = [
     ),
     (
         "Transparent tools & travel kits",
-        "Use our free [Trip Readiness Estimator](#trip-readiness), [Rupee Budget Calculator](/family-trip-budget), [Flight Search](/flights), or ₹999 [Country Travel Kits](/travel-kits) before committing to a full package.",
+        "Use our free [Trip Readiness Estimator](#trip-readiness), [Rupee Budget Calculator](/family-trip-budget), [Flight Search](/flights), or ₹1,499 [Country Travel Kits](/travel-kits) before committing to a full package.",
     ),
 ]
 
@@ -346,7 +346,7 @@ PAGES = [
             ("Direct MAA family routing", "We shortlist non-stop Chennai flights first, then add hotel, visa lead time and pure-veg pins around that arrival window."),
             ("After-tax rupee quotes", "Chennai package quotes are shared as final after-tax amounts, with live fares flagged until ticketing."),
             ("WhatsApp planning with Shenick Jain", "Most Chennai clients confirm dates, meals and transfers on WhatsApp (+91 95669 77211) without visiting the Ambur office."),
-            ("Tools before you commit", "Use the estimator on this page, the [Rupee Budget Calculator](/family-trip-budget), or a ₹999 [Country Travel Kit](/travel-kits) before locking a full package."),
+            ("Tools before you commit", "Use the estimator on this page, the [Rupee Budget Calculator](/family-trip-budget), or a ₹1,499 [Country Travel Kit](/travel-kits) before locking a full package."),
         ],
         "blocks": [
             {
@@ -406,7 +406,7 @@ PAGES = [
             ("/dubai-tour-package-from-chennai", "Dubai Tour Package from Chennai", "Detailed 5-day Dubai plan with MAA flights, Karama pure-veg dining and visa steps."),
             ("/cheapest-months-chennai-dubai", "Cheapest Months to Fly Chennai to Dubai", "Month-by-month fare patterns from MAA to DXB."),
             ("/pure-veg-international-tours-india", "Pure-Veg & Jain International Tours", "How we plan stress-free pure-veg holidays abroad."),
-            ("/travel-kits", "Self-Guided Country Travel Kits (₹999)", "Full day-by-day plans for Dubai, Thailand, Singapore, Malaysia, Vietnam & Sri Lanka."),
+            ("/travel-kits", "Self-Guided Country Travel Kits (₹1,499)", "Full day-by-day plans for Dubai, Thailand, Singapore, Malaysia, Vietnam & Sri Lanka."),
         ],
     },
     {
@@ -628,7 +628,7 @@ PAGES = [
             ("/jain-food-dubai", "Jain & Pure-Veg Food in Dubai", "Neighbourhoods, restaurants and practical tips."),
             ("/jain-food-singapore", "Jain & Pure-Veg Food in Singapore", "Little India and Sentosa dining notes."),
             ("/jain-food-bangkok", "Jain & Pure-Veg Food in Bangkok", "Where to eat pure-veg in central Bangkok."),
-            ("/travel-kits", "Country Travel Kits (₹999)", "Self-guided pure-veg friendly country plans."),
+            ("/travel-kits", "Country Travel Kits (₹1,499)", "Self-guided pure-veg friendly country plans."),
         ],
     },
     {

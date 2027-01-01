@@ -266,3 +266,23 @@ window.SJ_PRICES = {
     rewritePrices();
   }
 })();
+
+/* Footer copyright year. Static HTML keeps 2027 so crawlers and visitors
+   without JavaScript see the current year. This script then sets the year
+   from the visitor's clock, so the footer stays current after 2027. */
+(function () {
+  function setCopyrightYear() {
+    var year = String(new Date().getFullYear());
+    var notes = document.querySelectorAll(".foot-note");
+    for (var i = 0; i < notes.length; i++) {
+      if (notes[i].innerHTML.indexOf("© ") !== -1) {
+        notes[i].innerHTML = notes[i].innerHTML.replace(/© \d{4}/, "© " + year);
+      }
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setCopyrightYear);
+  } else {
+    setCopyrightYear();
+  }
+})();
