@@ -1,0 +1,92 @@
+/* Travel disruption check — Okabe-Ito status colours plus text labels. */
+.disruption-check .disruption-card{
+  margin-top:28px;
+  border:1px solid var(--line,#e3e7ee);
+  border-radius:var(--radius,12px);
+  padding:20px 16px;
+  background:#fff;
+}
+@media (min-width:720px){
+  .disruption-check .disruption-card{padding:28px}
+}
+.disruption-status{
+  margin:0 0 16px;
+  font-weight:700;
+  color:var(--ink,#14181a);
+}
+.disruption-check h3{
+  font-family:"Newsreader",Georgia,serif;
+  font-size:1.25rem;
+  margin:20px 0 10px;
+}
+.disruption-airports,
+.disruption-alert-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:10px;
+}
+@media (min-width:720px){
+  .disruption-airports{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .disruption-airports{grid-template-columns:1fr 1fr 1fr}
+}
+.disruption-airport,
+.disruption-alert{
+  border:1px solid var(--line,#e3e7ee);
+  border-left-width:6px;
+  border-radius:10px;
+  padding:12px 14px;
+  background:#fff;
+}
+.disruption-airport-head{
+  display:flex;
+  gap:8px;
+  align-items:baseline;
+  flex-wrap:wrap;
+}
+.disruption-code{
+  font-weight:800;
+  letter-spacing:.04em;
+  color:var(--accent,#0A2A52);
+}
+.disruption-city{font-weight:700}
+.disruption-label{
+  margin:6px 0 0;
+  font-weight:800;
+  font-size:.95rem;
+}
+.disruption-facts,
+.disruption-obs,
+.disruption-empty,
+.disruption-meta p{
+  margin:4px 0 0;
+  color:var(--muted,#5a6573);
+  font-size:.9rem;
+}
+.disruption-alert-title{margin:0;font-weight:700}
+.disruption-meta{margin-top:18px}
+.disruption-fresh{font-weight:800}
+.disruption-fresh.is-fresh{color:#0072B2}
+.disruption-fresh.is-stale{color:#D55E00}
+.tone-good{border-left-color:#009E73}
+.tone-good .disruption-label{color:#00664A}
+.tone-reduced{border-left-color:#E69F00}
+.tone-reduced .disruption-label{color:#8A5A00}
+.tone-low{border-left-color:#D55E00}
+.tone-low .disruption-label{color:#9A3D00}
+.tone-severe{border-left-color:#CC79A7}
+.tone-severe .disruption-label{color:#8A3D68}
+.tone-unknown{border-left-color:#0072B2}
+.tone-unknown .disruption-label{color:#0072B2}
+.disruption-alert{border-left-color:#E69F00}
+.disruption-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:20px;
+}
+.disruption-actions .btn{min-height:2.75rem}
+.disruption-actions .btn:disabled{opacity:.6;cursor:wait}

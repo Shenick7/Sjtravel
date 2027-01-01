@@ -181,6 +181,7 @@
       #dhoniTribute .tribute-foot{font-size:12px;margin-top:24px;opacity:.75;}
     </style>
 <link href="/assets/look2-classic-trust.css?v=20261123-4" rel="stylesheet"/>
+    <link rel="stylesheet" href="/assets/disruption-check.css?v=20270101-1" />
 <script defer="" src="/_vercel/insights/script.js"></script>
 <meta content="kn_IN" property="og:locale"/><!-- i18n:head -->
 <link rel="stylesheet" href="/assets/i18n.css?v=20261216-1">
@@ -354,6 +355,32 @@
 </div>
 </div>
 </div>
+<section class="block disruption-check" id="travel-disruption" data-disruption-check aria-labelledby="disruption-heading">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="disruption-heading">ಪ್ರಯಾಣ ಅಡಚಣೆ ಪರಿಶೀಲನೆ</h2>
+      <p>METAR ವೀಕ್ಷಣೆಗಳಿಂದ ಇತ್ತೀಚಿನ ವಿಮಾನ ನಿಲ್ದಾಣ ಗೋಚರತೆ, ಮತ್ತು ಪ್ರಸ್ತುತ NDMA ವಿಪತ್ತು ಎಚ್ಚರಿಕೆಗಳು. ಇವು ನೇರ ವೀಕ್ಷಣೆಗಳು; ವಿಳಂಬದ ಭವಿಷ್ಯವಾಣಿ ಅಲ್ಲ. ಪ್ರಯಾಣಕ್ಕೂ ಮುನ್ನ ನಿಮ್ಮ ವಿಮಾನ ಸಂಸ್ಥೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>
+    </div>
+    <article class="disruption-card">
+      <p class="disruption-status" data-disruption-status role="status" aria-live="polite">ನೇರ ವಿಮಾನ ನಿಲ್ದಾಣ ಮತ್ತು ಎಚ್ಚರಿಕೆ ದತ್ತಾಂಶ ಲೋಡ್ ಆಗುತ್ತಿದೆ…</p>
+      <h3>ವಿಮಾನ ನಿಲ್ದಾಣ ಗೋಚರತೆ</h3>
+      <ul class="disruption-airports" data-disruption-airports></ul>
+      <h3>NDMA ವಿಪತ್ತು ಎಚ್ಚರಿಕೆಗಳು</h3>
+      <div data-disruption-alerts></div>
+      <div class="disruption-meta" data-disruption-meta>
+        <p>ಮೂಲ: NOAA AviationWeather METAR</p>
+        <p>ಮೂಲ: NDMA SACHET</p>
+      </div>
+      <div class="disruption-actions">
+        <button type="button" class="btn btn-accent" data-disruption-share>WhatsApp ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ</button>
+        <button type="button" class="btn btn-ghost" data-disruption-refresh>ರಿಫ್ರೆಶ್</button>
+      </div>
+      <noscript>
+        <p>ನೇರ ವಿಮಾನ ನಿಲ್ದಾಣ ಗೋಚರತೆ ಮತ್ತು NDMA ಎಚ್ಚರಿಕೆಗಳಿಗೆ JavaScript ಬೇಕು. ನೇರ ಫೀಡ್ ಇಲ್ಲದೆ ಇಲ್ಲಿ ಅಂಕಿಗಳನ್ನು ತೋರಿಸುವುದಿಲ್ಲ.</p>
+      </noscript>
+    </article>
+  </div>
+</section>
 <section class="block" id="about-shenick">
 <div class="wrap">
 <div class="from-shenick">
@@ -1013,6 +1040,7 @@
       })();
     </script>
 <script defer="" src="/assets/flight-search.js?v=20261124-2"></script>
+    <script src="/assets/disruption-check.js?v=20270101-1" defer></script>
 <script defer="" src="/assets/payment-config.js?v=20261124-1"></script>
 <script defer="" src="/assets/pay.js?v=20261123-1"></script>
 <script defer="" src="/assets/site.js?v=20261120-1"></script>

@@ -181,6 +181,7 @@
       #dhoniTribute .tribute-foot{font-size:12px;margin-top:24px;opacity:.75;}
     </style>
 <link href="/assets/look2-classic-trust.css?v=20261123-4" rel="stylesheet"/>
+    <link rel="stylesheet" href="/assets/disruption-check.css?v=20270101-1" />
 <script defer="" src="/_vercel/insights/script.js"></script>
 <meta content="mr_IN" property="og:locale"/><!-- i18n:head -->
 <link rel="stylesheet" href="/assets/i18n.css?v=20261216-1">
@@ -354,6 +355,32 @@
 </div>
 </div>
 </div>
+<section class="block disruption-check" id="travel-disruption" data-disruption-check aria-labelledby="disruption-heading">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="disruption-heading">प्रवास अडथळा तपासणी</h2>
+      <p>METAR निरीक्षणांमधून विमानतळावरील ताजी दृश्यमानता, आणि सध्याचे NDMA आपत्ती इशारे. ही थेट निरीक्षणे आहेत; विलंबाचा अंदाज नाही. प्रवासापूर्वी आपल्या विमान कंपनीकडे खात्री करा.</p>
+    </div>
+    <article class="disruption-card">
+      <p class="disruption-status" data-disruption-status role="status" aria-live="polite">थेट विमानतळ आणि इशारा डेटा लोड होत आहे…</p>
+      <h3>विमानतळ दृश्यमानता</h3>
+      <ul class="disruption-airports" data-disruption-airports></ul>
+      <h3>NDMA आपत्ती इशारे</h3>
+      <div data-disruption-alerts></div>
+      <div class="disruption-meta" data-disruption-meta>
+        <p>स्रोत: NOAA AviationWeather METAR</p>
+        <p>स्रोत: NDMA SACHET</p>
+      </div>
+      <div class="disruption-actions">
+        <button type="button" class="btn btn-accent" data-disruption-share>WhatsApp वर शेअर करा</button>
+        <button type="button" class="btn btn-ghost" data-disruption-refresh>रिफ्रेश</button>
+      </div>
+      <noscript>
+        <p>थेट विमानतळ दृश्यमानता आणि NDMA इशाऱ्यांसाठी JavaScript हवा. थेट फीडशिवाय येथे आकडे दाखवले जात नाहीत.</p>
+      </noscript>
+    </article>
+  </div>
+</section>
 <section class="block" id="about-shenick">
 <div class="wrap">
 <div class="from-shenick">
@@ -1013,6 +1040,7 @@
       })();
     </script>
 <script defer="" src="/assets/flight-search.js?v=20261124-2"></script>
+    <script src="/assets/disruption-check.js?v=20270101-1" defer></script>
 <script defer="" src="/assets/payment-config.js?v=20261124-1"></script>
 <script defer="" src="/assets/pay.js?v=20261123-1"></script>
 <script defer="" src="/assets/site.js?v=20261120-1"></script>

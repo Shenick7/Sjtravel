@@ -104,6 +104,7 @@
 }
     </script>
 <link href="/assets/look2-classic-trust.css?v=20261123-4" rel="stylesheet"/>
+    <link rel="stylesheet" href="/assets/disruption-check.css?v=20270101-1" />
 <script defer="" src="/_vercel/insights/script.js"></script>
 <meta content="bn_IN" property="og:locale"/><!-- i18n:head -->
 <link rel="stylesheet" href="/assets/i18n.css?v=20261216-1">
@@ -192,6 +193,30 @@
 <a class="btn btn-ghost" href="https://wa.me/919566977211?text=Hi%20SJ%20Tours%2C%20I%20need%20help%20booking%20a%20flight%2C%20a%20group%20fare%20or%20Jain%20meals." rel="noopener" target="_blank">বুকিং, গ্রুপ ভাড়া বা জৈন খাবারের জন্য সাহায্য লাগবে? WhatsApp করুন</a>
 </div>
 </form>
+<section class="block disruption-check" id="travel-disruption" data-disruption-check aria-labelledby="disruption-heading">
+  <div class="sec-head">
+    <h2 id="disruption-heading">ভ্রমণ বিঘ্ন যাচাই</h2>
+    <p>METAR পর্যবেক্ষণ থেকে বিমানবন্দরের সাম্প্রতিক দৃশ্যমানতা, এবং বর্তমান NDMA দুর্যোগ সতর্কতা। এগুলো লাইভ পর্যবেক্ষণ; দেরির পূর্বাভাস নয়। ভ্রমণের আগে আপনার এয়ারলাইনের কাছে নিশ্চিত করুন।</p>
+  </div>
+  <article class="disruption-card">
+    <p class="disruption-status" data-disruption-status role="status" aria-live="polite">লাইভ বিমানবন্দর ও সতর্কতার তথ্য লোড হচ্ছে…</p>
+    <h3>বিমানবন্দরের দৃশ্যমানতা</h3>
+    <ul class="disruption-airports" data-disruption-airports></ul>
+    <h3>NDMA দুর্যোগ সতর্কতা</h3>
+    <div data-disruption-alerts></div>
+    <div class="disruption-meta" data-disruption-meta>
+      <p>উৎস: NOAA AviationWeather METAR</p>
+      <p>উৎস: NDMA SACHET</p>
+    </div>
+    <div class="disruption-actions">
+      <button type="button" class="btn btn-accent" data-disruption-share>WhatsApp-এ শেয়ার করুন</button>
+      <button type="button" class="btn btn-ghost" data-disruption-refresh>রিফ্রেশ</button>
+    </div>
+    <noscript>
+      <p>লাইভ বিমানবন্দর দৃশ্যমানতা ও NDMA সতর্কতার জন্য JavaScript লাগে। লাইভ ফিড ছাড়া এখানে কোনো সংখ্যা দেখানো হয় না।</p>
+    </noscript>
+  </article>
+</section>
 <section class="block" id="cheapest-dates">
 <div class="sec-head">
 <h2>সবচেয়ে সস্তা তারিখ</h2>
@@ -358,6 +383,7 @@
 </footer>
 <a aria-label="WhatsApp-এ মেসেজ করুন" class="wa-float" href="https://wa.me/919566977211?text=Hi%20SJ%20Tours%2C%20I%20need%20help%20with%20a%20flight." rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg><span>WhatsApp করুন</span></a>
 <script defer="" src="/assets/flight-search.js?v=20261124-2"></script>
+    <script src="/assets/disruption-check.js?v=20270101-1" defer></script>
 <script defer="" src="/assets/site.js?v=20261120-1"></script>
 <script>
       document.addEventListener("DOMContentLoaded", function () {

@@ -180,6 +180,7 @@
       #dhoniTribute .tribute-foot{font-size:12px;margin-top:24px;opacity:.75;}
     </style>
 <link rel="stylesheet" href="/assets/look2-classic-trust.css?v=20261123-4" />
+    <link rel="stylesheet" href="/assets/disruption-check.css?v=20270101-1" />
   <script defer src="/_vercel/insights/script.js"></script>
 <!-- i18n:head -->
 <link rel="stylesheet" href="/assets/i18n.css?v=20261216-1">
@@ -372,7 +373,32 @@
         </div>
       </div>
 
-
+      <section class="block disruption-check" id="travel-disruption" data-disruption-check aria-labelledby="disruption-heading">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 id="disruption-heading">Travel disruption check</h2>
+            <p>Latest airport visibility from METAR observations, and current NDMA disaster alerts. These are live observations, not delay predictions. Confirm with your airline before you travel.</p>
+          </div>
+          <article class="disruption-card">
+            <p class="disruption-status" data-disruption-status role="status" aria-live="polite">Loading live airport and alert data…</p>
+            <h3>Airport visibility</h3>
+            <ul class="disruption-airports" data-disruption-airports></ul>
+            <h3>NDMA disaster alerts</h3>
+            <div data-disruption-alerts></div>
+            <div class="disruption-meta" data-disruption-meta>
+              <p>Source: NOAA AviationWeather METAR</p>
+              <p>Source: NDMA SACHET</p>
+            </div>
+            <div class="disruption-actions">
+              <button type="button" class="btn btn-accent" data-disruption-share>Share on WhatsApp</button>
+              <button type="button" class="btn btn-ghost" data-disruption-refresh>Refresh</button>
+            </div>
+            <noscript>
+              <p>Live airport visibility and NDMA alerts need JavaScript. No figures are shown here without the live feed.</p>
+            </noscript>
+          </article>
+        </div>
+      </section>
 
       <section class="block" id="about-shenick">
         <div class="wrap">
@@ -1052,6 +1078,7 @@
       })();
     </script>
     <script src="assets/flight-search.js?v=20261124-2" defer></script>
+    <script src="assets/disruption-check.js?v=20270101-1" defer></script>
     <script src="assets/payment-config.js?v=20261124-1" defer></script>
     <script src="assets/pay.js?v=20261123-1" defer></script>
     <script src="assets/site.js?v=20261120-1" defer></script>
