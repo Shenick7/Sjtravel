@@ -187,6 +187,15 @@ footer.site a:visited{color:var(--cream,#FBF7EE)}
 footer.site a:hover,
 footer.site a:focus,
 footer.site a:focus-visible{color:var(--gold-light,#E8C95A)}
+.more-free-tools{max-width:1160px;margin:0 auto;padding:0 24px 28px}
+.more-free-tools summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.more-free-tools nav{margin-top:12px}
+.more-free-tools ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.more-free-tools li{font-size:0.93rem;line-height:1.45}
+.more-free-tools a{font-weight:700}
+@media (min-width:720px){.more-free-tools ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}}
+@media (min-width:1000px){.more-free-tools ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){footer.site .more-free-tools{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}}
 .fs-card a:not(.btn):link,
 .fs-card a:not(.btn):visited,
 .flight-form a:not(.btn):link,

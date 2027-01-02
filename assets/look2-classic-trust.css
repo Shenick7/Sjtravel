@@ -245,6 +245,9 @@ footer a{color:var(--cream)}
 footer a:hover{color:var(--gold-light)}
 footer a .ig-icon{color:var(--gold)}
 .foot-note{border-top-color:rgba(245,237,216,.25);color:#93A3B8}
+footer.site .more-free-tools,footer.site .more-free-tools li{color:#D8E0EC}
+footer.site .more-free-tools summary{color:var(--cream)}
+footer.site .more-free-tools{border-top:1px solid rgba(245,237,216,.25);padding-top:16px}
 .install-btn{background:transparent;color:var(--cream);border-color:var(--gold);border-radius:4px}
 .install-btn:hover{border-color:var(--gold-light);color:var(--gold-light)}
 /* Mobile footer: no cream strip between the footer and the sticky
